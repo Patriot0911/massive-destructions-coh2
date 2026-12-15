@@ -646,7 +646,7 @@
 				<group name="spawn_item">
 					<int name="ui_position" value="11" />
 					<instance_reference name="entity" value="" />
-					<instance_reference name="squad" value="sbps\races\german\soldiers\pioneer_squad\pioneer_squad_mp" />
+					<instance_reference name="squad" value="sbps\races\german\soldiers\pioneer_squad\pioneer_squad_mp" mod="489734de300f43daa2a6009a01be016a" />
 					<bool name="spawn_at_map_entry_point" value="False" />
 				</group>
 				<group name="spawn_item">
@@ -696,12 +696,6 @@
 				<instance_reference name="upgrade" value="upgrade\german\research\battle_phase_2_mp" />
 				<instance_reference name="upgrade" value="upgrade\german\research\battle_phase_3_mp" />
 				<instance_reference name="upgrade" value="upgrade\german\research\battle_phase_4_mp" />
-				<instance_reference name="upgrade" value="upgrade\md\research\md_logistics_1_mp" mod="489734de300f43daa2a6009a01be016a" />
-				<instance_reference name="upgrade" value="upgrade\md\research\md_logistics_2_mp" mod="489734de300f43daa2a6009a01be016a" />
-				<instance_reference name="upgrade" value="upgrade\md\research\md_logistics_3_mp" mod="489734de300f43daa2a6009a01be016a" />
-				<instance_reference name="upgrade" value="upgrade\md\research\md_manpower_1_mp" mod="489734de300f43daa2a6009a01be016a" />
-				<instance_reference name="upgrade" value="upgrade\md\research\md_manpower_2_mp" mod="489734de300f43daa2a6009a01be016a" />
-				<instance_reference name="upgrade" value="upgrade\md\research\md_manpower_3_mp" mod="489734de300f43daa2a6009a01be016a" />
 			</list>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\demolishable_ext">

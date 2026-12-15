@@ -425,12 +425,6 @@
 					<instance_reference name="squad" value="sbps\races\british\soldiers\brit_medic_squad\brit_medic_squad_mp" />
 					<bool name="spawn_at_map_entry_point" value="False" />
 				</group>
-				<group name="spawn_item">
-					<int name="ui_position" value="21" />
-					<instance_reference name="entity" value="" />
-					<instance_reference name="squad" value="sbps\races\german\vehicles\opel_blitz_supply_squad\opel_blitz_supply_squad" />
-					<bool name="spawn_at_map_entry_point" value="True" />
-				</group>
 			</list>
 			<list name="bonus_xp_from_hold_list">
 			</list>
@@ -450,12 +444,6 @@
 				<instance_reference name="upgrade" value="upgrade\british\research\tommy_mills_bomb_mp" />
 				<instance_reference name="upgrade" value="upgrade\british\research\tech_structure_1_mp" />
 				<instance_reference name="upgrade" value="upgrade\british\research\tech_structure_2_mp" />
-				<instance_reference name="upgrade" value="upgrade\md\research\md_logistics_1_mp" mod="489734de300f43daa2a6009a01be016a" />
-				<instance_reference name="upgrade" value="upgrade\md\research\md_logistics_2_mp" mod="489734de300f43daa2a6009a01be016a" />
-				<instance_reference name="upgrade" value="upgrade\md\research\md_logistics_3_mp" mod="489734de300f43daa2a6009a01be016a" />
-				<instance_reference name="upgrade" value="upgrade\md\research\md_manpower_1_mp" mod="489734de300f43daa2a6009a01be016a" />
-				<instance_reference name="upgrade" value="upgrade\md\research\md_manpower_2_mp" mod="489734de300f43daa2a6009a01be016a" />
-				<instance_reference name="upgrade" value="upgrade\md\research\md_manpower_3_mp" mod="489734de300f43daa2a6009a01be016a" />
 			</list>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\repair_station_ext">
