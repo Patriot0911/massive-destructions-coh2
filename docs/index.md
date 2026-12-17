@@ -13,6 +13,8 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 | [Forward Airfield](buildings/forward-airfield.md) | США, Британія | Авіаудари, десант і постачання з будівлі. У розробці |
 | [War Factory](buildings/war-factory.md) | Ostheer | Дохід амуніції та палива, режими виробництва, Goliath, Pioneers, ремонт техніки. 2 на гравця. У розробці |
 | [Observation Tower](buildings/observation-tower.md) | Ostheer, СРСР | Вежа з оглядом 70 і гарнізоном на 1 загін. До 3 на гравця. У розробці |
+| [Repair Bay](buildings/repair-bay.md) | OKW | Майстерня, що ремонтує техніку поруч. 1 на гравця. У розробці |
+| [Anti-Tank Bunker](buildings/at-bunker.md) | OKW | 2000 здоров'я, гарнізон на 4 загони, пробиття ×2.5 і дальність ×0.65, лікування всередині. 2 на гравця. У розробці |
 
 ## Дослідження
 

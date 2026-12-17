@@ -1076,6 +1076,14 @@
 							<instance_reference name="ebp" value="ebps\races\buildings\base_building\md_logistics_hub_mp" mod="489734de300f43daa2a6009a01be016a" />
 							<int name="ui_position" value="24" />
 						</group>
+						<group name="construction_item">
+							<instance_reference name="ebp" value="ebps\races\west_german\buildings\defensive_structures\md_repair_bay_mp" mod="489734de300f43daa2a6009a01be016a" />
+							<int name="ui_position" value="13" />
+						</group>
+						<group name="construction_item">
+							<instance_reference name="ebp" value="ebps\races\west_german\buildings\defensive_structures\md_at_bunker_mp" mod="489734de300f43daa2a6009a01be016a" />
+							<int name="ui_position" value="22" />
+						</group>
 					</list>
 					<enum name="construction_type" value="tp_construction_soviet_engineer_basic" />
 				</group>
