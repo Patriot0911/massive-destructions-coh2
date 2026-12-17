@@ -838,6 +838,10 @@
 							<instance_reference name="ebp" value="ebps\races\german\buildings\defensive_structure\bunker\concrete_repair_bunker_commander_mp" />
 							<int name="ui_position" value="31" />
 						</group>
+						<group name="construction_item">
+							<instance_reference name="ebp" value="ebps\races\buildings\defensive_structures\md_observation_tower_mp" mod="489734de300f43daa2a6009a01be016a" />
+							<int name="ui_position" value="34" />
+						</group>
 					</list>
 					<enum name="construction_type" value="tp_construction_german_pioneer_basic" />
 				</group>

@@ -12,6 +12,7 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 | [Logistics Hub](buildings/logistics-hub.md) | усі | Економічні дослідження та виклик вантажівок постачання. 1 на гравця |
 | [Forward Airfield](buildings/forward-airfield.md) | США, Британія | Авіаудари, десант і постачання з будівлі. У розробці |
 | [War Factory](buildings/war-factory.md) | Ostheer | Дохід амуніції та палива, режими виробництва, Goliath, Pioneers, ремонт техніки. 2 на гравця. У розробці |
+| [Observation Tower](buildings/observation-tower.md) | Ostheer, СРСР | Вежа з оглядом 70 і гарнізоном на 1 загін. До 3 на гравця. У розробці |
 
 ## Дослідження
 

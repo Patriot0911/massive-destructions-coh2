@@ -817,6 +817,10 @@
 							<instance_reference name="ebp" value="ebps\races\soviet\buildings\defensive_structures\soviet_rally_point_airbourne_mp" />
 							<int name="ui_position" value="13" />
 						</group>
+						<group name="construction_item">
+							<instance_reference name="ebp" value="ebps\races\buildings\defensive_structures\md_observation_tower_mp" mod="489734de300f43daa2a6009a01be016a" />
+							<int name="ui_position" value="34" />
+						</group>
 					</list>
 					<enum name="construction_type" value="tp_construction_soviet_engineer_basic" />
 				</group>
