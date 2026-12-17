@@ -10,6 +10,7 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 |---|---|---|
 | [Apartment Block](buildings/apartment-block.md) | СРСР | +10 до ліміту армії, два покращення по +5. До 4 на гравця |
 | [Logistics Hub](buildings/logistics-hub.md) | усі | Економічні дослідження та виклик вантажівок постачання. 1 на гравця |
+| [Forward Airfield](buildings/forward-airfield.md) | США, Британія (тест: СРСР) | Авіаудари, десант і постачання з будівлі. У розробці |
 
 ## Дослідження
 
@@ -38,7 +39,6 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 
 | Ідея | Фракції | Опис |
 |---|---|---|
-| Forward Airfield: авіаудари з будівлі. Розпочато: є заготовка [md_airfield_aef_mp.xml](../instances/ebps/races/aef/buildings/base_building/md_airfield_aef_mp.xml), поки копія Logistics Hub | USF, UKF | [todos/air.md](../todos/air.md) |
 | War Factory: дохід амуніції та палива | Ostheer | [todos/factory.md](../todos/factory.md) |
 | Vehicle Demolition: підрив власної техніки | СРСР | [todos/destructive_trucks_todo.md](../todos/destructive_trucks_todo.md) |
 
