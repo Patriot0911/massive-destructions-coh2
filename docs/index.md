@@ -10,7 +10,7 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 |---|---|---|
 | [Apartment Block](buildings/apartment-block.md) | СРСР | +10 до ліміту армії, два покращення по +5. До 4 на гравця |
 | [Logistics Hub](buildings/logistics-hub.md) | усі | Економічні дослідження та виклик вантажівок постачання. 1 на гравця |
-| [Forward Airfield](buildings/forward-airfield.md) | США, Британія (тест: СРСР) | Авіаудари, десант і постачання з будівлі. У розробці |
+| [Forward Airfield](buildings/forward-airfield.md) | США, Британія | Авіаудари, десант і постачання з будівлі. У розробці |
 
 ## Дослідження
 

@@ -20,15 +20,15 @@
 
 ## Хто будує
 
-В усіх загонах хаб стоїть на позиції 24.
+СРСР, Ostheer і OKW мають хаб на позиції 24 звичайного меню. У США й Британії він на позиції 11 окремої вкладки Build Support Structures ([md_structures.xml](../../instances/construction_menu/md_structures.xml)).
 
 | Фракція | Загін |
 |---|---|
 | СРСР | Combat Engineers (меню `advanced`) |
 | Ostheer | Pioneers (меню `advanced`) |
 | OKW | Assault Pioneers (`assault_pioneer_squad_mp`) |
-| USF | Rear Echelon |
-| UKF | Sappers |
+| USF | Rear Echelon (меню `md_structures`) |
+| UKF | Sappers (меню `md_structures`) |
 
 ## Можливості
 
@@ -44,5 +44,6 @@
 
 - Будівля: [md_logistics_hub_mp.xml](../../instances/ebps/races/buildings/base_building/md_logistics_hub_mp.xml)
 - Меню будівництва: [combat_engineer_squad_mp.xml](../../instances/sbps/races/soviet/soldiers/combat_engineer_squad/combat_engineer_squad_mp.xml), [pioneer_squad_mp.xml](../../instances/sbps/races/german/soldiers/pioneer_squad/pioneer_squad_mp.xml), [assault_pioneer_squad_mp.xml](../../instances/sbps/races/west_german/soldiers/assault_pioneer_squad/assault_pioneer_squad_mp.xml), [rear_echelon_squad_mp.xml](../../instances/sbps/races/aef/soldiers/rear_echelon_squad/rear_echelon_squad_mp.xml), [sapper_squad_mp.xml](../../instances/sbps/races/british/soldiers/sapper_squad/sapper_squad_mp.xml)
-- Найм змінених інженерів у штабах: [hq_mp.xml](../../instances/ebps/races/soviet/buildings/base_building/hq/hq_mp.xml), [german_hq_mp.xml](../../instances/ebps/races/german/buildings/base_building/hq/german_hq_mp.xml), [west_german_hq_mp.xml](../../instances/ebps/races/west_german/buildings/base_building/hq/west_german_hq_mp.xml), [rifle_command_mp.xml](../../instances/ebps/races/aef/buildings/base_building/rifle_command_mp.xml)
+- Найм змінених інженерів у штабах: [hq_mp.xml](../../instances/ebps/races/soviet/buildings/base_building/hq/hq_mp.xml), [german_hq_mp.xml](../../instances/ebps/races/german/buildings/base_building/hq/german_hq_mp.xml), [west_german_hq_mp.xml](../../instances/ebps/races/west_german/buildings/base_building/hq/west_german_hq_mp.xml), [rifle_command_mp.xml](../../instances/ebps/races/aef/buildings/base_building/rifle_command_mp.xml), [british_building_1_mp.xml](../../instances/ebps/races/british/buildings/base_building/british_building_1_mp.xml)
+- Стартові інженери: [soviet.xml](../../instances/army/soviet.xml), [aef.xml](../../instances/army/aef.xml)
 - Тексти: рядки 64–73 у [english.ucs](../../locale/english/english.ucs)

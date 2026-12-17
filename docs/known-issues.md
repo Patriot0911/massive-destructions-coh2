@@ -41,8 +41,8 @@
 |---|---|---|
 | [md_logistics_hub_mp.xml](../instances/ebps/races/buildings/base_building/md_logistics_hub_mp.xml) | `opel_blitz_supply_squad` | Вантажівка буде без покращень і ліміту 3 |
 | Ліміт в [opel_blitz_supply_squad.xml](../instances/sbps/races/german/vehicles/opel_blitz_supply_squad/opel_blitz_supply_squad.xml) | `opel_blitz_supply_squad` | Рахуватимуться не ті вантажівки |
-| Ванільні файли UKF (армія та `british_building_1_mp`) | `sapper_squad_mp` | Sappers не матимуть Logistics Hub у меню |
-| Ванільні файли армій Ostheer, OKW і USF | стартові інженери | Стартовий загін не матиме хаба в меню, а найнятий у штабі — матиме |
+| Ванільні `tommy_increased_squad_size_mp` і виклик `brit_hq_engineer_call_in` | `sapper_squad_mp` | Покращення розміру загону не подіє на Sappers; викликані Sappers не матимуть будівель мода |
+| Ванільні файли армій Ostheer і OKW | стартові інженери | Стартовий загін не матиме хаба в меню, а найнятий у штабі — матиме |
 
 У [massive_destructions.xml](../massive_destructions.xml) увімкнено `override_instances`, тому підміна може працювати. Перевірка: викликати вантажівку з хаба й подивитися, чи є в неї покращення.
 

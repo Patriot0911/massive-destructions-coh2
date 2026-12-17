@@ -778,12 +778,22 @@
 							<instance_reference name="ebp" value="ebps\races\british\buildings\emplacements\brit_17_pounder_pit_mp" />
 							<int name="ui_position" value="21" />
 						</group>
-						<group name="construction_item">
-							<instance_reference name="ebp" value="ebps\races\buildings\base_building\md_logistics_hub_mp" mod="489734de300f43daa2a6009a01be016a" />
-							<int name="ui_position" value="24" />
-						</group>
 					</list>
 					<enum name="construction_type" value="tp_construction_soviet_engineer_basic" />
+				</group>
+				<group name="construction_group">
+					<instance_reference name="construction_menu" value="construction_menu\md_structures" mod="489734de300f43daa2a6009a01be016a" />
+					<list name="construction_items">
+						<group name="construction_item">
+							<instance_reference name="ebp" value="ebps\races\buildings\base_building\md_logistics_hub_mp" mod="489734de300f43daa2a6009a01be016a" />
+							<int name="ui_position" value="11" />
+						</group>
+						<group name="construction_item">
+							<instance_reference name="ebp" value="ebps\races\british\buildings\base_building\md_airfield_british_mp" mod="489734de300f43daa2a6009a01be016a" />
+							<int name="ui_position" value="12" />
+						</group>
+					</list>
+					<enum name="construction_type" value="tp_construction_soviet_engineer" />
 				</group>
 			</list>
 		</template_reference>
