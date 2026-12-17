@@ -17,6 +17,7 @@
 			<list name="abilities">
 				<instance_reference name="ability" value="abilities\german\toggle_ability\commander_ability\supply_truck_lockdown" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="ability" value="abilities\german\always_on_ability\opel_supply_territory_check" />
+				<instance_reference name="ability" value="abilities\md\soviet\md_vehicle_demolition_mp" mod="489734de300f43daa2a6009a01be016a" />
 			</list>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\action_apply_ext">

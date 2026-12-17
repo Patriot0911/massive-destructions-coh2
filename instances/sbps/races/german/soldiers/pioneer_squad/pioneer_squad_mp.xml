@@ -876,6 +876,10 @@
 							<instance_reference name="ebp" value="ebps\races\buildings\base_building\md_logistics_hub_mp" mod="489734de300f43daa2a6009a01be016a" />
 							<int name="ui_position" value="24" />
 						</group>
+						<group name="construction_item">
+							<instance_reference name="ebp" value="ebps\races\german\buildings\base_building\md_factory_mp" mod="489734de300f43daa2a6009a01be016a" />
+							<int name="ui_position" value="23" />
+						</group>
 					</list>
 					<enum name="construction_type" value="tp_construction_german_pioneer_advanced" />
 				</group>

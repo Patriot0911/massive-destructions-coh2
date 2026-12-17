@@ -11,6 +11,7 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 | [Apartment Block](buildings/apartment-block.md) | СРСР | +10 до ліміту армії, два покращення по +5. До 4 на гравця |
 | [Logistics Hub](buildings/logistics-hub.md) | усі | Економічні дослідження та виклик вантажівок постачання. 1 на гравця |
 | [Forward Airfield](buildings/forward-airfield.md) | США, Британія | Авіаудари, десант і постачання з будівлі. У розробці |
+| [War Factory](buildings/war-factory.md) | Ostheer | Дохід амуніції та палива, режими виробництва, Goliath. 2 на гравця. У розробці |
 
 ## Дослідження
 
@@ -24,6 +25,7 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 | Нововведення | Фракції | Коротко |
 |---|---|---|
 | [Supply Truck](units/supply-truck.md) | усі | Вантажівка з чотирма покращеннями доходу палива та амуніції. До 3 на гравця |
+| [Vehicle Demolition](units/vehicle-demolition.md) | СРСР | Підрив легкого транспорту й вантажівка-бомба. У розробці |
 
 ## Зміни фракцій
 
@@ -37,10 +39,7 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 
 ## Заплановано або в роботі
 
-| Ідея | Фракції | Опис |
-|---|---|---|
-| War Factory: дохід амуніції та палива | Ostheer | [todos/factory.md](../todos/factory.md) |
-| Vehicle Demolition: підрив власної техніки | СРСР | [todos/destructive_trucks_todo.md](../todos/destructive_trucks_todo.md) |
+Зараз порожньо. Початкові нотатки лежать у [todos/](../todos/).
 
 ## Як додати нове нововведення
 
