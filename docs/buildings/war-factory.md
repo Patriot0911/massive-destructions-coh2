@@ -2,7 +2,7 @@
 
 [← До переліку нововведень](../index.md)
 
-Завод Ostheer, який дає амуніцію й паливо, займає ліміт армії та складає Goliath. Коли його знищують, він вибухає.
+Завод Ostheer, який дає амуніцію й паливо, займає ліміт армії, складає Goliath, тренує Pioneers і після покращення ремонтує техніку. Коли його знищують, він вибухає.
 
 > **Стан: у розробці, у грі не перевірено.**
 
@@ -34,8 +34,14 @@
 |---|---|---|
 | 11 | Expanded Production, окремо для кожного заводу | 200 manpower, 45 с |
 | 12 | Goliath, не більше 2 заводських одночасно | 100 амуніції, 20 с |
+| 13 | Загін Pioneers, такий самий, як у штабі | 200 manpower |
 | 21 | Munitions Priority | — |
 | 22 | Fuel Priority | — |
+| 23 | Repair Bay, окремо для кожного заводу | 150 manpower, 25 fuel, 40 с |
+
+## Repair Bay
+
+Після покращення біля заводу чергують три ремонтники. Вони самі лагодять свою й союзну техніку в радіусі 30, якщо вона не в бою. Механіка взята з ванільного ремонтного бункера Ostheer.
 
 ## Вибух
 
@@ -45,16 +51,17 @@
 
 1. Дохід з'являється лише після завершення будівництва і зникає разом із заводом.
 2. Під час перемикання режимів дохід змінюється за таблицею.
-3. Goliath виходить із заводу й не застрягає в моделі.
+3. Goliath і Pioneers виходять із заводу й не застрягають у моделі.
 4. Третій завод збудувати не можна.
 5. Покращення одного заводу не блокує інший.
 6. Завод вибухає один раз. Окремо перевірте недобудований завод і самостійне знесення.
+7. До Repair Bay ремонтників немає, після покращення вони з'являються й лагодять пошкоджену техніку.
 
 ## Файли
 
 - Будівля: [md_factory_mp.xml](../../instances/ebps/races/german/buildings/base_building/md_factory_mp.xml)
-- Покращення: [md_factory_1_mp.xml](../../instances/upgrade/md/research/german/md_factory_1_mp.xml)
+- Покращення: [md_factory_1_mp.xml](../../instances/upgrade/md/research/german/md_factory_1_mp.xml), [md_factory_repair_mp.xml](../../instances/upgrade/md/research/german/md_factory_repair_mp.xml)
 - Режими: [instances/abilities/md/german/](../../instances/abilities/md/german/)
 - Goliath: [md_goliath_mp.xml](../../instances/sbps/races/german/vehicles/md_goliath/md_goliath_mp.xml)
 - Меню: [pioneer_squad_mp.xml](../../instances/sbps/races/german/soldiers/pioneer_squad/pioneer_squad_mp.xml)
-- Тексти: рядки 137–152 у [english.ucs](../../locale/english/english.ucs)
+- Тексти: рядки 137–152 і 164–166 у [english.ucs](../../locale/english/english.ucs)
