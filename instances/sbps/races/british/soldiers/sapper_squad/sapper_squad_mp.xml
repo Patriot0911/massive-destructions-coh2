@@ -793,6 +793,10 @@
 							<instance_reference name="ebp" value="ebps\races\british\buildings\base_building\md_airfield_british_mp" mod="489734de300f43daa2a6009a01be016a" />
 							<int name="ui_position" value="12" />
 						</group>
+						<group name="construction_item">
+							<instance_reference name="ebp" value="ebps\races\british\buildings\defensive_structures\md_fob_british_mp" mod="489734de300f43daa2a6009a01be016a" />
+							<int name="ui_position" value="13" />
+						</group>
 					</list>
 					<enum name="construction_type" value="tp_construction_soviet_engineer" />
 				</group>
