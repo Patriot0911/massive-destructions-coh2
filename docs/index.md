@@ -16,6 +16,7 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 | [Repair Bay](buildings/repair-bay.md) | OKW | Майстерня, що ремонтує техніку поруч. 1 на гравця. У розробці |
 | [Anti-Tank Bunker](buildings/at-bunker.md) | OKW | 2000 здоров'я, гарнізон на 4 загони, пробиття ×2.5 і дальність ×0.65, лікування всередині. 2 на гравця. У розробці |
 | [Flak Emplacement](buildings/flak-emplacement.md) | OKW | Статична зенітка з дальністю 45, як у мобільного ППО. До 3 на гравця. У розробці |
+| [Waffen-SS Kaserne](buildings/waffen-ss-kaserne.md) | OKW | Еліта для кінця гри: дослідження відкривають 3 SS-загони й SS Panther, по одному одночасно. Газові Goliath і газові війська з імунітетом. 1 на гравця. У розробці |
 
 ## Дослідження
 
