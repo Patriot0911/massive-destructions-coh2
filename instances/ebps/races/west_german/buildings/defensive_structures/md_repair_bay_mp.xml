@@ -343,7 +343,7 @@
 				<group name="race_data">
 					<instance_reference name="ext_key" value="racebps\aef" />
 					<group name="info">
-						<instance_reference name="engineer_to_spawn" value="ebps\races\soviet\soldiers\combat_engineer\repair_engineer" />
+						<instance_reference name="engineer_to_spawn" value="ebps\races\aef\soldiers\vehicle_crew_troop\vehicle_crew_troop_repair_station_mp" />
 						<float name="number_of_engineers" value="4" />
 						<float name="repair_radius" value="40" />
 						<group name="target_info">
