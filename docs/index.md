@@ -36,6 +36,7 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 | Нововведення | Фракції | Коротко |
 |---|---|---|
 | [Capture Bunker](abilities/capture-bunker.md) | усі | Інженери захоплюють порожній ворожий бункер за 30 с, бронебійний за 60 с. Лише поза боєм. У розробці |
+| [Lay Minefield](abilities/carrier-minefield.md) | Британія | Universal Carrier за 26 с закладає 6 протипіхотних і 2 протитанкові міни довкола вибраної точки. 75 амуніції. У розробці |
 
 ## Зміни фракцій
 
