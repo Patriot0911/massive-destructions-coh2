@@ -11,6 +11,7 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 | [Apartment Block](buildings/apartment-block.md) | СРСР | +10 до ліміту армії, два покращення по +5. До 4 на гравця |
 | [Logistics Hub](buildings/logistics-hub.md) | усі | Економічні дослідження та виклик вантажівок постачання. 1 на гравця |
 | [Forward Airfield](buildings/forward-airfield.md) | США, Британія | Авіаудари, десант і постачання з будівлі. У розробці |
+| [Luftwaffe Radio Station](buildings/luftwaffe-station.md) | Ostheer | Stuka з будівлі: розвідка, дим, кулеметні обстріли, слабша протитанкова Stuka. Висотний дим не збивається. 1 на гравця. У розробці |
 | [War Factory](buildings/war-factory.md) | Ostheer | Дохід амуніції та палива, режими виробництва, Goliath, Pioneers, ремонт техніки. 2 на гравця. У розробці |
 | [Observation Tower](buildings/observation-tower.md) | Ostheer, СРСР | Вежа з оглядом 70 і гарнізоном на 1 загін. До 3 на гравця. У розробці |
 | [Repair Bay](buildings/repair-bay.md) | OKW | Майстерня, що ремонтує техніку поруч. 1 на гравця. У розробці |
