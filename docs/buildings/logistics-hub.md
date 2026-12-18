@@ -20,13 +20,13 @@
 
 ## Хто будує
 
-СРСР, Ostheer і OKW мають хаб на позиції 24 звичайного меню. У США й Британії він на позиції 11 окремої вкладки Build Support Structures ([md_structures.xml](../../instances/construction_menu/md_structures.xml)).
+СРСР і Ostheer мають хаб на позиції 24 звичайного меню. OKW — на позиції 11 окремої вкладки Build OKW Support Structures ([md_structures_okw.xml](../../instances/construction_menu/md_structures_okw.xml)). У США й Британії він на позиції 11 окремої вкладки Build Support Structures ([md_structures.xml](../../instances/construction_menu/md_structures.xml)).
 
 | Фракція | Загін |
 |---|---|
 | СРСР | Combat Engineers (меню `advanced`) |
 | Ostheer | Pioneers (меню `advanced`) |
-| OKW | Assault Pioneers (`assault_pioneer_squad_mp`) |
+| OKW | Assault Pioneers (меню `md_structures_okw`, позиція 11) |
 | USF | Rear Echelon (меню `md_structures`) |
 | UKF | Sappers (меню `md_structures`) |
 
