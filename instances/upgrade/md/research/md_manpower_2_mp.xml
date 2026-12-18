@@ -19,12 +19,12 @@
 			<group name="cost">
 				<float name="action" value="0" />
 				<float name="command" value="0" />
-				<float name="fuel" value="0" />
-				<float name="manpower" value="1100" />
+				<float name="fuel" value="60" />
+				<float name="manpower" value="500" />
 				<float name="munition" value="0" />
 				<float name="popcap" value="0" />
 			</group>
-			<float name="time_seconds" value="60" />
+			<float name="time_seconds" value="75" />
 		</group>
 		<bool name="ui_event_cue" value="True" />
 		<enum name="ui_group" value="command_panel" />
@@ -52,7 +52,7 @@
 						<string name="modifier_id" value="" />
 						<string name="target_type_name" value="" />
 						<enum name="usage_type" value="addition" />
-						<float name="value" value="0.2604167" />
+						<float name="value" value="0.2083333" />
 						<instance_reference name="tooltip" value="modifier_tooltip\income_manpower_player_modifier" />
 					</template_reference>
 				</list>

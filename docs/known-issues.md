@@ -6,10 +6,6 @@
 
 ## Числа й тексти
 
-### Reduce upkeep cost III: текст і число не збігаються
-
-Підказка (рядок 10) каже «from 1.0 to 0.65 multiplier», але в [md_logistics_3_mp.xml](../instances/upgrade/md/research/md_logistics_3_mp.xml) стоїть `0.8`, що дає 0.8. Треба або поставити `0.65`, або виправити текст.
-
 ### Підказки вантажівки без чисел
 
 Рядки 28–45 описують бонус без значення, наприклад «yields a further munitions». Фактичні числа є в [описі вантажівки](units/supply-truck.md#покращення).
@@ -23,15 +19,6 @@
 `icon_name` у [md_apartment_mp.xml](../instances/ebps/races/soviet/buildings/base_building/md_apartment_mp.xml) вказує на стійку з базуками USF (`Icons_portraits_building_aef_weapon_rack_m9_bazooka_s_portrait`). Схоже на тимчасову іконку.
 
 ## Перевірити в грі
-
-### Покращення будинків і `global_max_limit`
-
-В обох покращеннях [Apartment Block](buildings/apartment-block.md) стоїть `global_max_limit = 1` і `permanent = True`. Імовірні наслідки:
-
-- кожне покращення можна купити лише раз на гравця, а не в кожному будинку;
-- бонус +5 лишається після знищення будинку.
-
-Запропоноване виправлення: `0` і `False`. Його вже описано в [todos/factory.md](../todos/factory.md).
 
 ### Посилання без GUID мода
 

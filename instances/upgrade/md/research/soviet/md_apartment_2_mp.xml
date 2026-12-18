@@ -1,7 +1,7 @@
 <instance description="Increase pop cap limit" template="upgrade">
 	<group name="upgrade_bag">
 		<bool name="enable_in_hold" value="False" />
-		<float name="global_max_limit" value="1" />
+		<float name="global_max_limit" value="0" />
 		<bool name="has_speech_code" value="False" />
 		<float name="local_max_limit" value="1" />
 		<enum name="owner_type" value="self" />
@@ -19,12 +19,12 @@
 			<group name="cost">
 				<float name="action" value="0" />
 				<float name="command" value="0" />
-				<float name="fuel" value="0" />
-				<float name="manpower" value="300" />
+				<float name="fuel" value="15" />
+				<float name="manpower" value="200" />
 				<float name="munition" value="0" />
 				<float name="popcap" value="0" />
 			</group>
-			<float name="time_seconds" value="30" />
+			<float name="time_seconds" value="40" />
 		</group>
 		<bool name="ui_event_cue" value="True" />
 		<enum name="ui_group" value="command_panel" />
@@ -44,7 +44,7 @@
 		<list name="actions">
 			<template_reference name="action" value="action\apply_modifiers_action">
 				<float name="duration" value="0" />
-				<bool name="permanent" value="True" />
+				<bool name="permanent" value="False" />
 				<list name="modifiers">
 					<template_reference name="modifier" value="modifiers\personnel_cap_player_modifier">
 						<enum name="application_type" value="apply_to_player" />

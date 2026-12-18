@@ -19,8 +19,8 @@
 			<group name="cost">
 				<float name="action" value="0" />
 				<float name="command" value="0" />
-				<float name="fuel" value="0" />
-				<float name="manpower" value="800" />
+				<float name="fuel" value="30" />
+				<float name="manpower" value="350" />
 				<float name="munition" value="0" />
 				<float name="popcap" value="0" />
 			</group>
@@ -52,7 +52,7 @@
 						<string name="modifier_id" value="" />
 						<string name="target_type_name" value="" />
 						<enum name="usage_type" value="addition" />
-						<float name="value" value="0.2083333" />
+						<float name="value" value="0.15625" />
 						<instance_reference name="tooltip" value="modifier_tooltip\income_manpower_player_modifier" />
 					</template_reference>
 				</list>

@@ -22,7 +22,7 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 | Нововведення | Де | Коротко |
 |---|---|---|
 | [Reduce upkeep cost I–III](research/logistics.md) | Logistics Hub | Зменшує витрати на утримання армії |
-| [Increasing Manpower income I–III](research/manpower.md) | Logistics Hub | +100, +125 і +150 manpower за хвилину |
+| [Increasing Manpower income I–III](research/manpower.md) | Logistics Hub | +75, +100 і +150 manpower за хвилину |
 
 ## Техніка
 
