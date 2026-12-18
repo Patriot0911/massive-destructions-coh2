@@ -1028,6 +1028,10 @@
 							<instance_reference name="ebp" value="ebps\races\west_german\buildings\defensive_structures\md_repair_bay_mp" mod="489734de300f43daa2a6009a01be016a" />
 							<int name="ui_position" value="13" />
 						</group>
+						<group name="construction_item">
+							<instance_reference name="ebp" value="ebps\races\aef\buildings\base_building\md_research_center_aef_mp" mod="489734de300f43daa2a6009a01be016a" />
+							<int name="ui_position" value="14" />
+						</group>
 					</list>
 					<enum name="construction_type" value="tp_construction_soviet_engineer" />
 				</group>
