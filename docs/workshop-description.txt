@@ -1,0 +1,107 @@
+[h1]Massive Destructions[/h1]
+
+A tuning pack that expands the economy, army size and late game of Company of Heroes 2. Every faction gets new buildings, research, units and call-ins, built by its own engineers.
+
+[b]Note:[/b] the mod is under active development. Features marked [i](WIP)[/i] are new and still being tested and balanced. Bug reports and feedback are welcome in the comments.
+
+[h2]For all factions[/h2]
+
+[b]Logistics Hub[/b]
+A supply centre in your base sector (1 per player, 200 MP). Research stays after the hub is destroyed.
+[list]
+[*][b]Reduce Upkeep Cost I–III[/b]: army upkeep drops by about 47% in total.
+[*][b]Increasing Manpower Income I–III[/b]: +75, +100 and +150 manpower per minute (+325 in total). Costs fuel, so economy competes with tech.
+[*][b]Call in a Supply Truck[/b] (250 MP, up to 3 per player).
+[/list]
+
+[b]Supply Truck[/b]
+The Opel Blitz supply truck is now available to every faction. Deploy it in a sector with a resource point for fuel and munitions. Four upgrades per truck:
+[list]
+[*]Munitions Unloading Crew / Munitions Depot Equipment: up to +6 munitions per minute.
+[*]Fuel Unloading Crew / Fuel Depot Equipment: up to +4 fuel per minute.
+[/list]
+
+[b]Capture Bunker[/b] [i](WIP)[/i]
+Engineers of any faction can take over an empty enemy bunker: 30 seconds, or 60 for the Anti-Tank Bunker. The squad must stay out of combat. If enemy infantry gets inside first, the capture fails.
+
+[h2]Soviet Union[/h2]
+
+[b]Apartment Block[/b]
++10 population cap each, plus two Housing Expansion upgrades for +5 each. Up to 4 per player, for a population cap of up to 180. The Soviet cap limit is raised so this bonus works.
+
+[b]Vehicle Demolition[/b] [i](WIP)[/i]
+HQ research. The M3A1 Scout Car, M5 Halftrack and Supply Truck can blow themselves up after a 3-second countdown (50 munitions). Also unlocks the [b]Demolition Truck[/b], a truck bomb with a Goliath-sized blast.
+
+[b]Observation Tower[/b] [i](WIP)[/i]
+Shared with Ostheer. Wooden tower with 70 sight range, detects camouflage nearby and holds one squad. Up to 3 per player.
+
+[h2]Ostheer[/h2]
+
+[b]War Factory[/b] [i](WIP)[/i]
+Generates munitions and fuel, with Munitions Priority and Fuel Priority modes and an Expanded Production upgrade. Also builds Goliaths and Pioneers. A Repair Bay upgrade adds repair crews for nearby vehicles. Uses 4 population cap and explodes when destroyed. 2 per player.
+
+[b]Luftwaffe Radio Station[/b] [i](WIP)[/i]
+Stuka support anywhere on the map: recon, smoke bomb, 1- or 3-pass strafing runs, and a cheaper single-plane anti-tank Stuka.
+[list]
+[*][b]High-Altitude Drop[/b]: the smoke Stuka flies too high to be shot down.
+[*][b]Schwarm[/b]: two Stukas fly the 3-pass strafing run.
+[/list]
+
+[h2]Oberkommando West[/h2]
+
+New tab: [b]Build OKW Support Structures[/b].
+
+[b]Anti-Tank Bunker[/b] [i](WIP)[/i]
+Buried concrete bunker with 2000 HP and room for 4 squads. Garrisoned weapons get ×2.5 penetration but ×0.65 range, and infantry inside heals out of combat. 2 per player.
+
+[b]Flak Emplacement[/b] [i](WIP)[/i]
+The 20 mm flak emplacement, available without a commander, with range raised to 45 to match mobile AA. Up to 3 per player.
+
+[b]Repair Bay[/b] [i](WIP)[/i]
+Field workshop: 4 repair pioneers fix friendly vehicles within 40 m. 1 per player.
+
+[b]Waffen-SS Kaserne[/b] [i](WIP)[/i]
+Late-game elite barracks, requires the Schwerer Panzer HQ. Research each unit, then call it in. Only one of each can be on the field at a time.
+[list]
+[*][b]SS-Sturmgruppe[/b]: assault squad with StG 44s and an MG 34, veteran 1.
+[*][b]SS-Panzerjäger[/b]: anti-tank squad with Panzerschrecks and camouflage, veteran 1.
+[*][b]SS-Gastruppe[/b]: gas troops, immune to gas, with a gas grenade, veteran 1.
+[*][b]SS Panther[/b]: 1120 HP, better gun accuracy and reload, veteran 2.
+[*][b]Gas Goliath[/b]: leaves a gas cloud for 20 seconds that damages infantry and disables vehicle weapons.
+[/list]
+
+[h2]US Forces[/h2]
+
+New tab: [b]Build Support Structures[/b].
+
+[b]Forward Airfield[/b] [i](WIP)[/i]
+Call air support anywhere on the map: P-47 recon, strafing and rockets, a Supply Drop, Paratroopers, a veteran Airborne Support Squad and Pathfinders, and a Gas Strike. Unlocked through Air Operations I–II and Veteran Airborne upgrades.
+
+[b]Manhattan Research Center[/b] [i](WIP)[/i]
+Four expensive research steps (Uranium Committee → Uranium Enrichment → Plutonium Production → Trinity Test) unlock the [b]atomic bomb[/b]:
+[list]
+[*]3600 damage at the centre, 40 m radius, penetrates any armour and hits your own units too.
+[*]600 munitions and 150 fuel. The bomb takes 15 minutes to build after each strike.
+[*]The enemy sees a smoke marker and hears a siren before impact.
+[*]The bomber can be shot down before the drop. [b]Silverplate Bombers[/b] research makes it immune to AA.
+[/list]
+
+[h2]British Forces[/h2]
+
+[b]Forward Airfield[/b] [i](WIP)[/i]
+Typhoon recon, strafing and rockets, Leaflet Raid (enemy infantry takes more hits), a Commando glider landing, and the [b]Tallboy[/b] (1200 damage, 16 m radius, pinpoint accuracy). Choose one Commando Doctrine: Raiders or Tank Hunters.
+
+[b]Forward Operating Base[/b] [i](WIP)[/i]
+A forward base outside your HQ sector. It trains Infantry Sections and Sappers, reinforces nearby squads, and can add a Weapon Rack or a Defensive Position aura. Each base picks one specialisation:
+[list]
+[*][b]Logistics[/b]: Supply Depot (+30 MP/min) and Ammunition Dump (+8 MU/min). Income only flows while connected to your HQ.
+[*][b]Medical[/b]: Field Hospital and Forward Retreat Point.
+[*][b]Engineering[/b]: REME Workshop with repair crews.
+[/list]
+2 per player, at least 70 m apart, uses 5 population cap. Can be demolished for a partial refund.
+
+[b]Lay Minefield[/b] [i](WIP)[/i]
+The Universal Carrier mines an area in 26 seconds: 6 anti-personnel mines in a ring and 2 anti-tank mines in the centre, for 75 munitions.
+
+[h2]Compatibility[/h2]
+This is a tuning pack: select it in the Tuning Pack menu when you set up a custom game. All players in the match need the mod.
