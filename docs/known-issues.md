@@ -30,6 +30,7 @@
 | Ліміт в [opel_blitz_supply_squad.xml](../instances/sbps/races/german/vehicles/opel_blitz_supply_squad/opel_blitz_supply_squad.xml) | `opel_blitz_supply_squad` | Рахуватимуться не ті вантажівки |
 | Ванільні `tommy_increased_squad_size_mp` і виклик `brit_hq_engineer_call_in` | `sapper_squad_mp` | Покращення розміру загону не подіє на Sappers; викликані Sappers не матимуть будівель мода |
 | Ванільні файли армій Ostheer і OKW | стартові інженери | Стартовий загін не матиме хаба в меню, а найнятий у штабі — матиме |
+| Ванільні штаб і будівлі Ostheer | Grenadiers, Panzergrenadiers, MG42, міномет, снайпер | [Veteranenkader](buildings/heeres-versuchsanstalt.md#veteranenkader) не подіє: загони з'являтимуться без зірки |
 
 У [massive_destructions.xml](../massive_destructions.xml) увімкнено `override_instances`, тому підміна може працювати. Перевірка: викликати вантажівку з хаба й подивитися, чи є в неї покращення.
 

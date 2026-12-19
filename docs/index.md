@@ -20,6 +20,7 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 | [Manhattan Research Center](buildings/research-center.md) | США | Манхеттенський проєкт: 4 дорогі дослідження відкривають атомну бомбу (радіус 40, 3600 шкоди). Silverplate робить бомбардувальник недосяжним для ППО. 1 на гравця. У розробці |
 | [Forward Operating Base](buildings/forward-operating-base.md) | Британія | Передова база поза сектором штабу: найм піхоти, поповнення, одна спеціалізація (дохід, лікування й відступ або ремонт). Дохід лише при зв'язку зі штабом. 2 на гравця, 5 ліміту армії. У розробці |
 | [Waffen-SS Kaserne](buildings/waffen-ss-kaserne.md) | OKW | Еліта для кінця гри: дослідження відкривають 3 SS-загони й SS Panther, по одному одночасно. Газові Goliath і газові війська з імунітетом. 1 на гравця. У розробці |
+| [Heeres-Versuchsanstalt](buildings/heeres-versuchsanstalt.md) | Ostheer | Дослідження вишколу окремих загонів піхоти. Після Battle Phase 4 — одна з двох доктрин: піхота з'являється ветеранами або танки отримують бонуси й дим. 1 на гравця. У розробці |
 
 ## Дослідження
 
