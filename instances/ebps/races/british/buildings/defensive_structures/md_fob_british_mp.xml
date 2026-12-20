@@ -901,12 +901,28 @@
 				<instance_reference name="upgrade" value="upgrade\md\research\british\md_fob_field_hospital_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="upgrade" value="upgrade\md\research\british\md_fob_retreat_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="upgrade" value="upgrade\md\research\british\md_fob_reme_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="upgrade" value="upgrade\md\research\british\md_fob_spec_logistics_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="upgrade" value="upgrade\md\research\british\md_fob_spec_medical_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="upgrade" value="upgrade\md\research\british\md_fob_spec_engineering_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="upgrade" value="upgrade\md\research\british\md_fob_spec_artillery_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="upgrade" value="upgrade\md\research\british\md_fob_spec_antitank_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="upgrade" value="upgrade\md\research\british\md_fob_spec_infantry_mp" mod="489734de300f43daa2a6009a01be016a" />
 			</list>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\ability_ext">
 			<list name="abilities">
 				<instance_reference name="ability" value="abilities\md\british\md_fob_retreat_point_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="ability" value="abilities\md\british\md_fob_demolish_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="ability" value="abilities\md\british\md_fob_build_mortar_pit_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="ability" value="abilities\md\british\md_fob_build_bofors_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="ability" value="abilities\md\british\md_fob_build_25pdr_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="ability" value="abilities\md\british\md_fob_build_17pdr_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="ability" value="abilities\md\british\md_fob_coordinated_fire_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="ability" value="abilities\md\british\md_fob_build_mg_nest_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="ability" value="abilities\md\british\md_fob_build_repair_station_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="ability" value="abilities\md\british\md_fob_lay_minefield_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="ability" value="abilities\md\british\md_fob_build_fuel_dump_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="ability" value="abilities\md\british\md_fob_build_ccs_mp" mod="489734de300f43daa2a6009a01be016a" />
 			</list>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\combat_ext">

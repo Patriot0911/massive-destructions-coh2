@@ -28,7 +28,7 @@
 		</group>
 		<bool name="ui_event_cue" value="True" />
 		<enum name="ui_group" value="command_panel" />
-		<int name="ui_position" value="23" />
+		<int name="ui_position" value="21" />
 		<group name="ui_info">
 			<locstring name="extra_text" value="0" />
 			<locstring name="help_text" value="292" mod="489734de300f43daa2a6009a01be016a" />
@@ -52,44 +52,12 @@
 			</template_reference>
 		</list>
 		<list name="requirements">
-			<template_reference name="required" value="requirements\required_not">
-				<enum name="reason" value="usage" />
-				<locstring name="ui_name" value="301" mod="489734de300f43daa2a6009a01be016a" />
-				<list name="requirement_table">
-					<template_reference name="required" value="requirements\required_entity_upgrade">
-						<enum name="reason" value="usage" />
-						<locstring name="ui_name" value="0" />
-						<bool name="is_present" value="True" />
-						<instance_reference name="upgrade_name" value="upgrade\md\research\british\md_fob_supply_depot_mp" mod="489734de300f43daa2a6009a01be016a" />
-						<bool name="include_queued" value="True" />
-					</template_reference>
-				</list>
-			</template_reference>
-			<template_reference name="required" value="requirements\required_not">
-				<enum name="reason" value="usage" />
-				<locstring name="ui_name" value="301" mod="489734de300f43daa2a6009a01be016a" />
-				<list name="requirement_table">
-					<template_reference name="required" value="requirements\required_entity_upgrade">
-						<enum name="reason" value="usage" />
-						<locstring name="ui_name" value="0" />
-						<bool name="is_present" value="True" />
-						<instance_reference name="upgrade_name" value="upgrade\md\research\british\md_fob_ammo_dump_mp" mod="489734de300f43daa2a6009a01be016a" />
-						<bool name="include_queued" value="True" />
-					</template_reference>
-				</list>
-			</template_reference>
-			<template_reference name="required" value="requirements\required_not">
-				<enum name="reason" value="usage" />
-				<locstring name="ui_name" value="301" mod="489734de300f43daa2a6009a01be016a" />
-				<list name="requirement_table">
-					<template_reference name="required" value="requirements\required_entity_upgrade">
-						<enum name="reason" value="usage" />
-						<locstring name="ui_name" value="0" />
-						<bool name="is_present" value="True" />
-						<instance_reference name="upgrade_name" value="upgrade\md\research\british\md_fob_reme_mp" mod="489734de300f43daa2a6009a01be016a" />
-						<bool name="include_queued" value="True" />
-					</template_reference>
-				</list>
+			<template_reference name="required" value="requirements\required_entity_upgrade">
+				<enum name="reason" value="usage_and_display" />
+				<locstring name="ui_name" value="0" />
+				<bool name="is_present" value="True" />
+				<instance_reference name="upgrade_name" value="upgrade\md\research\british\md_fob_spec_medical_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<bool name="include_queued" value="False" />
 			</template_reference>
 		</list>
 		<icon name="ui_kicker_icon_name" value="" />

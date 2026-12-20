@@ -2,9 +2,10 @@
 
 [← До переліку нововведень](../index.md)
 
-Передова база на своїй території поза сектором штабу. Тренує піхоту, поповнює загони поруч і бере одну спеціалізацію: Logistics, Medical або Engineering.
+Передова база на своїй території поза сектором штабу. Тренує піхоту, поповнює загони поруч бере одну з шести спеціалізацій і сама будує укріплення поруч (модулі).
 
-> **Стан: у розробці, у грі не перевірено.**
+> **Стан: у розробці.** Будівництво мінометної позиції перевірено в грі 2026-12-21. Спеціалізації, Bofors, 25-pounder, 17-pounder і Coordinated Fire перевірено в грі 2026-12-21. Infantry, Vickers MG Nest, Field Repair Station, Lay Minefield, бонуси Infantry й Engineering, нові ціни з амуніцією, Fuel Dump, Casualty Clearing Station і бонуси Artillery та Anti-Tank додано 2026-12-21, у грі не перевірено.
+
 
 ## Параметри
 
@@ -33,31 +34,89 @@
 
 ## Панель
 
-| Поз. | Що | Ціна | Час | Примітка |
+Кнопки рознесено по двох панелях. Вибір спеціалізації стоїть в окремій панелі покращень (`unit_upgrade_panel`), як у ванільного Forward HQ британського командира. Командна панель (`command_panel`) — найм, модулі й покращення вибраної спеціалізації.
+
+### Панель спеціалізацій
+
+| Поз. | Що | Ціна | Час |
+|---|---|---|---|
+| 1 | Logistics Specialization | 100 mp, 25 mu | 10 с |
+| 2 | Medical Specialization | 100 mp, 25 mu | 10 с |
+| 3 | Engineering Specialization | 100 mp, 25 mu | 10 с |
+| 4 | Artillery Specialization | 100 mp, 25 mu | 10 с |
+| 5 | Anti-Tank Specialization | 100 mp, 25 mu | 10 с |
+| 6 | Infantry Specialization | 100 mp, 25 mu | 10 с |
+
+Доступні після того, як база пройшла перевірку відстані. Щойно одну вибрано або поставлено в чергу, решта зникають.
+
+### Командна панель
+
+| Поз. | Що | Ціна | Час | Коли видно |
 |---|---|---|---|---|
-| 11 | Infantry Section | як у штабі | — | Лише при з'єднанні зі штабом |
-| 12 | Sappers | як у штабі | — | Лише при з'єднанні зі штабом |
-| 13 | Weapon Rack | 100 mp | 20 с | Стійки Bren і PIAT біля бази. Потрібне ванільне дослідження стійок у штабі |
-| 14 | Defensive Position | 150 mp, 50 mu | 40 с | Ваша піхота в радіусі 25 отримує +25% броні. Аура з радянського Forward HQ |
-| 21 | Supply Depot | 200 mp | 45 с | Logistics: +30 manpower за хвилину |
+| 11 | Infantry Section | як у штабі | — | Завжди. Найм лише при з'єднанні зі штабом |
+| 12 | Sappers | як у штабі | — | Завжди. Найм лише при з'єднанні зі штабом |
+| 13 | Weapon Rack | 60 mp, 25 mu | 20 с | Завжди. Потрібне ванільне дослідження стійок у штабі |
+| 14 | Defensive Position | 150 mp, 50 mu | 40 с | Завжди. Ваша піхота в радіусі 25 отримує +25% броні |
+| 21 | Supply Depot | 150 mp, 25 mu | 45 с | Logistics: +30 manpower за хвилину |
+| 21 | Field Hospital | 60 mu | 25 с | Medical: 3 медики лікують піхоту поза боєм у радіусі 20 |
+| 21 | REME Workshop | 150 mp, 25 fuel, 30 mu | 30 с | Engineering: 3 ремонтні сапери лагодять техніку поза боєм у радіусі 20 |
 | 22 | Ammunition Dump | 200 mp, 20 fuel | 45 с | Logistics: +8 munitions за хвилину |
-| 23 | Field Hospital | 60 mu | 25 с | Medical: 3 медики лікують піхоту поза боєм у радіусі 20 |
-| 24 | Forward Retreat Point | 200 mp | 30 с | Medical: відкриває перемикач точки відступу |
-| 31 | REME Workshop | 200 mp, 25 fuel | 30 с | Engineering: 3 ремонтні сапери лагодять техніку поза боєм у радіусі 20 |
-| 32 | Retreat Point (перемикач) | — | — | Загони відступають до цієї бази. Ванільна механіка Forward Assembly |
-| 34 | Demolish Base | — | 10 с | Вибух через 10 с, повертає 150 manpower. Повторне натискання скасовує |
+| 22 | Forward Retreat Point | 150 mp, 30 mu | 30 с | Medical: відкриває перемикач точки відступу |
+| 23 | 25-pounder Emplacement | 250 mp, 25 fuel, 60 mu | 90 с | Artillery, модуль |
+| 23 | 17-pounder Emplacement | 340 mp, 60 fuel, 50 mu | 75 с | Anti-Tank, модуль |
+| 23 | Vickers MG Nest | 200 mp, 40 mu | 40 с | Infantry, модуль |
+| 23 | Field Repair Station | 150 mp, 45 mu | 40 с | Engineering, модуль |
+| 23 | Fuel Dump | 200 mp, 40 mu | 40 с | Logistics, модуль |
+| 23 | Casualty Clearing Station | 150 mp, 50 mu | 40 с | Medical, модуль |
+| 24 | Coordinated Fire | 45 mu, перезарядка 80 с | — | Artillery |
+| 24 | Lay Minefield | 60 mu, перезарядка 60 с | 27 с | Anti-Tank |
+| 31 | Bofors Emplacement | 240 mp, 20 fuel, 35 mu | 60 с | Завжди, модуль |
+| 32 | Retreat Point (перемикач) | — | — | Після Forward Retreat Point. Загони відступають до цієї бази |
+| 33 | Mortar Emplacement | 300 mp, 35 mu | 45 с | Завжди, модуль |
+| 34 | Demolish Base | — | 10 с | Завжди. Вибух через 10 с, повертає 150 manpower. Повторне натискання скасовує |
+
+Позиції 21–24 ділять кнопки різних спеціалізацій: видно лише кнопки вибраної, тож вони не накладаються.
+
+## Модулі
+
+База сама будує укріплення поруч, сапери не потрібні. Гравець натискає кнопку модуля й клацає по точці в радіусі 30 від бази. Модуль з'являється там як недобудова і будується сам. Повний план модулів і нових спеціалізацій: [todos/fob_modules.md](../../todos/fob_modules.md).
+
+> Mortar, Bofors, 25-pounder і 17-pounder перевірено в грі. Vickers MG Nest, Field Repair Station, Fuel Dump і Casualty Clearing Station зроблено так само, у грі не перевірено.
+
+| Модуль | Ціна | Будується | Яка база | Основа |
+|---|---|---|---|---|
+| Mortar Emplacement | 300 mp, 35 mu | 45 с | будь-яка база | Мінометна позиція британського командира (`brit_3_inch_mortar_emplacement_commander_mp`) |
+| Bofors Emplacement | 240 mp, 20 fuel, 35 mu | 60 с | будь-яка база | `brit_bofors_40mm_autocannon_mp` |
+| 25-pounder Emplacement | 250 mp, 25 fuel, 60 mu | 90 с | Artillery | `brit_25_pounder_howitzer_mp`. Має всі ванільні здібності 25-фунтовки |
+| 17-pounder Emplacement | 340 mp, 60 fuel, 50 mu | 75 с | Anti-Tank | `brit_17_pounder_pit_mp` разом із гарматою `brit_17_pounder_gun_mp` |
+| Vickers MG Nest | 200 mp, 40 mu | 40 с | Infantry | Британське кулеметне гніздо зі старту гри (`british_bunker_starting_position_mp`) |
+| Field Repair Station | 150 mp, 45 mu | 40 с | Engineering | Радянська ремонтна станція (`repair_station_mp`): 4 ремонтники лагодять техніку в радіусі 40. Додано британський варіант з ремонтними саперами |
+| Fuel Dump | 200 mp, 40 mu | 40 с | Logistics | Модель армійського паливного складу (`armies\common\structures\fuel_dump`) з ванільних постів пального. +8 fuel за хвилину, поки склад стоїть на території, з'єднаній зі штабом. Коли його знищено: 3 вибухи (шкода 200, радіус 8) і 4 запалювальні снаряди (`fire_artillery_weapon_mp`) довкола |
+| Casualty Clearing Station | 150 mp, 50 mu | 40 с | Medical | Модель медпункту з кампанії (`gameplay\resource_points\medic_point`). Аура радіусом 25: поранена союзна піхота відновлює 0.2 здоров'я за секунду, і в бою теж. Аура — спрощена копія аури санітарної машини USF (`ambulance_healing_aura_mp`): без вимоги «поза боєм», без вимкнення зброї, лише піхота |
+
+Fuel Dump і Casualty Clearing Station зроблено на основі радянської ремонтної станції: інша модель, без ремонтників, сектор не захоплюють. Частину manpower і fuel у ванільних цінах замінено на амуніцію, щоб гравцеві було куди її витрачати. Час будівництва скорочено проти ванільного (120 / 120 / 240 / 160 / 60 / 60 с), бо модулі будуються самі. Кожного модуля — по одному на базу. Усі модулі — копії ванільних без вимог командира чи дослідження.
+
+Як це працює:
+- Кнопка — здібність з ціллю, дальність 30. Її дія `construct_action` ставить модуль у точці цілі. Механіку взято з ванільної здібності `hq_build_anvil_1_mp`, яка у ванілі ніде не підключена.
+- Ціну платить здібність. Модуль сам по собі коштує 0, щоб гравець не заплатив двічі.
+- Ліміт: кнопка неактивна, поки в радіусі 35 від бази стоїть такий самий модуль мода, разом із недобудованим. Коли модуль знищено, кнопка знову активна. Маркери не потрібні.
+- Кнопка доступна лише після того, як база пройшла перевірку відстані (`md_fob_established_mp`).
+- Модуль лишається, навіть коли база загине.
 
 ## Спеціалізації
 
-Кожна база вибирає одну спеціалізацію. Покращення однієї родини блокують інші родини на цій базі, разом із тими, що стоять у черзі. Друга база може вибрати іншу.
+Кожна база вибирає одну спеціалізацію в панелі спеціалізацій. Вибір — це прихований маркер на базі (`md_fob_spec_*_mp`). Він відкриває покращення, здібності й унікальний модуль своєї спеціалізації. Їхні кнопки до вибору сховані. Змінити спеціалізацію не можна: для цього базу треба підірвати й поставити нову. Друга база може вибрати іншу.
 
-| Спеціалізація | Покращення |
+| Спеціалізація | Що відкриває |
 |---|---|
-| Logistics | Supply Depot, Ammunition Dump (обидва можна взяти) |
-| Medical | Field Hospital, Forward Retreat Point (обидва можна взяти) |
-| Engineering | REME Workshop |
+| Logistics | Supply Depot, Ammunition Dump (обидва можна взяти), Fuel Dump |
+| Medical | Field Hospital, Forward Retreat Point (обидва можна взяти), Casualty Clearing Station |
+| Engineering | REME Workshop, Field Repair Station. Бонус: модулі цієї бази (Mortar, Bofors, Field Repair Station) коштують на 50% менше амуніції |
+| Artillery | 25-pounder Emplacement; Coordinated Fire: усі ваші 25-фунтовки стріляють по точці в радіусі 120 від бази. Здібність ванільного Forward HQ (`qf_25lb_coordinated_fire_order_fwd_hq_mp`) |. Бонус: мінометна позиція в радіусі 35 від бази Artillery має +25% дальності автоматичного вогню й загороджувальних обстрілів (димових теж)
+| Anti-Tank | 17-pounder Emplacement; Lay Minefield: 6 протипіхотних мін кільцем і 2 протитанкові в центрі точки в радіусі 30 від бази, як у [Universal Carrier](../abilities/carrier-minefield.md) |. Бонус: ворожа техніка в радіусі 30 від бази рухається на 20% повільніше (аура `md_fob_at_slow_aura_mp`, у техніки з'являється значок «Anti-Tank Defences»)
+| Infantry | Vickers MG Nest. Бонус: база поповнює загони в радіусі 35 замість 20 |
 
-Weapon Rack і Defensive Position не належать до жодної спеціалізації.
+Weapon Rack, Defensive Position, Mortar Emplacement і Bofors доступні будь-якій базі. Усі пункти плану зроблено. Нотатки: [todos/fob_modules.md](../../todos/fob_modules.md).
 
 ## Дохід лише при зв'язку зі штабом
 
@@ -74,7 +133,11 @@ Weapon Rack і Defensive Position не належать до жодної спе
    - чи повертаються ресурси й чи не повертаються вони двічі.
 5. База займає 5 місць ліміту армії, upkeep не зростає.
 6. Дохід з'являється після Supply Depot / Ammunition Dump і зникає, коли сектор відрізано від штабу.
-7. Після одного покращення спеціалізації покращення інших родин недоступні.
+7. Спеціалізації:
+   - до вибору в панелі спеціалізацій 6 кнопок, а в командній панелі на 21–24 порожньо;
+   - після вибору (і вже коли вибір у черзі) інші 5 кнопок зникають;
+   - на 21–24 з'являються лише кнопки вибраної спеціалізації, нічого не накладається;
+   - друга база може вибрати іншу спеціалізацію.
 8. Field Hospital: з'являються медики й лікують піхоту.
 9. REME Workshop: з'являються ремонтні сапери й лагодять техніку.
 10. Forward Retreat Point: з'являється перемикач, і загони відступають до бази.
@@ -82,6 +145,25 @@ Weapon Rack і Defensive Position не належать до жодної спе
 12. Defensive Position: піхота поруч отримує бонус.
 13. Demolish: вибух через 10 с, повертається 150 manpower, повторне натискання скасовує.
 14. Infantry Section і Sappers виходять із бази й не застрягають.
+15. **Mortar Emplacement** (найризиковіше в модулях):
+    - під курсором видно «привид» позиції;
+    - модуль ставиться лише в радіусі 30, на нерівному чи зайнятому місці ставити не дає;
+    - модуль з'являється як недобудова, будується сам за 45 с і після цього має обслугу й стріляє;
+    - списується рівно 350 manpower; якщо поставити не вдалося, ресурси не зникають;
+    - другу позицію поставити не можна, після знищення першої можна.
+16. Bofors, 25-pounder, 17-pounder: ставляться й будуються так само, з обслугою. У 17-pounder поруч з окопом з'являється гармата. 25-pounder і 17-pounder видно лише в базі своєї спеціалізації.
+17. Coordinated Fire: видно лише в Artillery; 25-фунтовка бази (і інші ваші 25-фунтовки) стріляють по точці.
+18. Retreat Point (перемикач) видно лише після Forward Retreat Point.
+19. Vickers MG Nest (Infantry): з'являється з кулеметником і стріляє сам.
+20. Field Repair Station (Engineering): з'являються ремонтники й лагодять техніку. За Британію — ремонтні сапери, за СРСР — радянські інженери.
+21. Lay Minefield (Anti-Tank): міни з'являються в точці цілі, а не біля бази, по черзі за 27 с.
+22. Бонус Infantry: загони поповнюються в радіусі 35 від бази.
+23. Бонус Engineering: модулі Mortar, Bofors і Field Repair Station коштують удвічі менше амуніції (наприклад, Mortar — 17,5 mu замість 35; як гра округлить, видно в підказці).
+24. Fuel Dump (Logistics): модель складу видно й під курсором, і після будівництва; дохід пального з'являється і зникає, коли сектор відрізано від штабу.
+25. Fuel Dump, коли його знищено: вибухи й вогонь з'являються на місці складу. Якщо їх немає, `off_map_artillery` у `death_actions` не працює, і треба інший спосіб.
+26. Casualty Clearing Station (Medical): модель з кампанії є в мультиплеєрі (якщо замість неї порожнеча чи помилка, замінимо на намет `aef_supplytent`); поранена піхота поруч лікується і в бою; техніка не лікується.
+27. Бонус Artillery: дальність міномета на базі Artillery більша, ніж на інших базах.
+28. Бонус Anti-Tank: ворожа техніка біля бази Anti-Tank повільніша й має значок; своя й союзна техніка не сповільнюється; після загибелі бази ефект зникає.
 
 ## Файли
 
@@ -89,4 +171,8 @@ Weapon Rack і Defensive Position не належать до жодної спе
 - Покращення: [instances/upgrade/md/research/british/](../../instances/upgrade/md/research/british/)
 - Здібності: [md_fob_retreat_point_mp.xml](../../instances/abilities/md/british/md_fob_retreat_point_mp.xml), [md_fob_demolish_mp.xml](../../instances/abilities/md/british/md_fob_demolish_mp.xml)
 - Меню: [sapper_squad_mp.xml](../../instances/sbps/races/british/soldiers/sapper_squad/sapper_squad_mp.xml)
-- Тексти: рядки 281–306 у [english.ucs](../../locale/english/english.ucs)
+- Спеціалізації: `md_fob_spec_*_mp` у [instances/upgrade/md/research/british/](../../instances/upgrade/md/research/british/)
+- Модулі: здібності `md_fob_build_*_mp` у [instances/abilities/md/british/](../../instances/abilities/md/british/), укріплення `md_fob_*_mp` у [emplacements/](../../instances/ebps/races/british/buildings/emplacements/), обслуга в [team_weapons/md_fob/](../../instances/sbps/races/british/team_weapons/md_fob/)
+- Coordinated Fire: [md_fob_coordinated_fire_mp.xml](../../instances/abilities/md/british/md_fob_coordinated_fire_mp.xml)
+- Аури: Casualty Clearing Station [md_fob_ccs_aura_mp.xml](../../instances/aura/md/md_fob_ccs_aura_mp.xml), Anti-Tank [md_fob_at_slow_aura_mp.xml](../../instances/aura/md/md_fob_at_slow_aura_mp.xml)
+- Тексти: рядки 281–306 і 397–438 у [english.ucs](../../locale/english/english.ucs)

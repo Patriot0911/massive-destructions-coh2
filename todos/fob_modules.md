@@ -1,6 +1,6 @@
 # Forward Operating Base: модулі та спеціалізації (план)
 
-> Стан: план, нічого не реалізовано. Поточна FOB описана в [docs/buildings/forward-operating-base.md](../docs/buildings/forward-operating-base.md).
+> Стан на 2026-12-21: зроблено кроки 1–6, з кроку 7 — Field Repair Station (Engineering). Modules Mortar/Bofors/25-pounder/17-pounder і спеціалізації перевірено в грі. Infantry має замість ветеранства бонус радіуса поповнення (35 замість 20) і Vickers MG Nest замість бункера з гарнізоном. Бонус Engineering — модулі коштують на 50% менше амуніції (замість 30% manpower: для амуніції є ванільний модифікатор `ability_cost_munition_multiplier`, для manpower прецедентів немає). Ціни переведено частково на амуніцію. Fuel Dump (модель `armies\common\structures\fuel_dump`), Casualty Clearing Station (модель `gameplay\resource_points\medic_point`, своя аура) і бонус дальності міномета Artillery зроблено, у грі не перевірено. Бонус Anti-Tank (за згодою користувача 2026-12-21): замість дальності PIAT/гармат — аура, що сповільнює ворожу техніку на 20% у радіусі 30 від бази. План виконано повністю; тестові значення прибрано 2026-12-21, лишається перевірка в грі з релізними цінами. Поточний стан: [docs/buildings/forward-operating-base.md](../docs/buildings/forward-operating-base.md).
 
 FOB сама розбудовує себе: гравець клацає кнопку на панелі бази й указує точку поруч, і там з'являється укріплення (модуль). Сапери для цього не потрібні.
 
