@@ -262,7 +262,7 @@
 								<float name="z" value="3" />
 							</group>
 							<enum name="type" value="default" />
-							<instance_reference name="weapon" value="weapon\md\aef\md_atomic_bomb_mp" mod="489734de300f43daa2a6009a01be016a" />
+							<instance_reference name="weapon" value="weapon\md\aef\md_atomic_bomb_trigger_mp" mod="489734de300f43daa2a6009a01be016a" />
 						</group>
 					</list>
 					<bool name="receives_attack_commands" value="False" />
