@@ -22,6 +22,7 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 | [Waffen-SS Kaserne](buildings/waffen-ss-kaserne.md) | OKW | Еліта для кінця гри: дослідження відкривають 3 SS-загони й SS Panther, по одному одночасно. Газові Goliath і газові війська з імунітетом. 1 на гравця. У розробці |
 | [Heeres-Versuchsanstalt](buildings/heeres-versuchsanstalt.md) | Ostheer | Дослідження вишколу окремих загонів піхоти. Після Battle Phase 4 — одна з двох доктрин: піхота з'являється ветеранами або танки отримують бонуси й дим. 1 на гравця. У розробці |
 | [Mobilization Office](buildings/mobilization-office.md) | СРСР | Мобілізація (більші й швидші загони Conscripts, Engineers, Penal) і пропаганда (піхоту важче придушити). Після Tank Depot — доктрина Human Wave або Order No. 227 з Комісаром і здібністю Hold at All Costs. 1 на гравця. У розробці |
+| [OSS Headquarters](buildings/oss-headquarters.md) | США | Штаб спецпризначенців: Devil's Brigade, Jedburgh Team (лише парашутом будь-де поза ворожою базою) і Alamo Scouts. По одному загону кожного типу. Табір довкола будівлі. 1 на гравця. У розробці |
 
 ## Дослідження
 

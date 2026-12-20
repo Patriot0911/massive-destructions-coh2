@@ -3,7 +3,7 @@
 		<template_reference name="exts" value="ebpextensions\entity_blueprint_ext">
 			<string name="alternate_sua" value="" />
 			<bool name="always_revealed_in_fow" value="False" />
-			<file name="animator" value="environment\buildings\eastern_industrial\buildings\wood_3x2_barracks_01\wood_3x2_barracks_01\wood_3x2_barracks_01" />
+			<file name="animator" value="armies\german\structures\base_building_1\base_building_1" />
 			<bool name="is_visible_in_game" value="True" />
 			<float name="precise_size" value="-1" />
 		</template_reference>
@@ -36,6 +36,254 @@
 			<bool name="ui_can_scuttle" value="True" />
 			<instance_reference name="wreck_entity" value="" />
 			<list name="death_actions">
+				<template_reference name="action" value="action\target">
+					<group name="area_info">
+						<float name="angle_left" value="0" />
+						<float name="angle_right" value="0" />
+						<enum name="area_type" value="circle" />
+						<float name="radius" value="30" />
+					</group>
+					<bool name="die_with_creator" value="True" />
+					<bool name="do_recalc_targets" value="False" />
+					<float name="duration" value="0" />
+					<bool name="entity_targets" value="True" />
+					<instance_reference name="entity_types_to_choose" value="ebps\races\west_german\buildings\md_ss\props\md_ss_sandbag_01" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="stationary" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<enum name="unit_type" value="" />
+					<list name="subactions">
+						<template_reference name="action" value="action\make_dead">
+							<enum name="death_intensity" value="death_intensity_high" />
+							<bool name="ignore_invulnerability" value="True" />
+							<bool name="destroy" value="False" />
+							<list name="death_reaction_table">
+							</list>
+							<uniqueid name="id" value="1073771345" />
+						</template_reference>
+					</list>
+					<uniqueid name="id" value="1073771346" />
+					<bool name="any_subaction" value="False" />
+				</template_reference>
+				<template_reference name="action" value="action\target">
+					<group name="area_info">
+						<float name="angle_left" value="0" />
+						<float name="angle_right" value="0" />
+						<enum name="area_type" value="circle" />
+						<float name="radius" value="30" />
+					</group>
+					<bool name="die_with_creator" value="True" />
+					<bool name="do_recalc_targets" value="False" />
+					<float name="duration" value="0" />
+					<bool name="entity_targets" value="True" />
+					<instance_reference name="entity_types_to_choose" value="ebps\races\west_german\buildings\md_ss\props\md_ss_sandbag_02" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="stationary" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<enum name="unit_type" value="" />
+					<list name="subactions">
+						<template_reference name="action" value="action\make_dead">
+							<enum name="death_intensity" value="death_intensity_high" />
+							<bool name="ignore_invulnerability" value="True" />
+							<bool name="destroy" value="False" />
+							<list name="death_reaction_table">
+							</list>
+							<uniqueid name="id" value="1073771347" />
+						</template_reference>
+					</list>
+					<uniqueid name="id" value="1073771348" />
+					<bool name="any_subaction" value="False" />
+				</template_reference>
+				<template_reference name="action" value="action\target">
+					<group name="area_info">
+						<float name="angle_left" value="0" />
+						<float name="angle_right" value="0" />
+						<enum name="area_type" value="circle" />
+						<float name="radius" value="30" />
+					</group>
+					<bool name="die_with_creator" value="True" />
+					<bool name="do_recalc_targets" value="False" />
+					<float name="duration" value="0" />
+					<bool name="entity_targets" value="True" />
+					<instance_reference name="entity_types_to_choose" value="ebps\races\west_german\buildings\md_ss\props\md_ss_crates_01" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="stationary" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<enum name="unit_type" value="" />
+					<list name="subactions">
+						<template_reference name="action" value="action\make_dead">
+							<enum name="death_intensity" value="death_intensity_high" />
+							<bool name="ignore_invulnerability" value="True" />
+							<bool name="destroy" value="False" />
+							<list name="death_reaction_table">
+							</list>
+							<uniqueid name="id" value="1073771349" />
+						</template_reference>
+					</list>
+					<uniqueid name="id" value="1073771350" />
+					<bool name="any_subaction" value="False" />
+				</template_reference>
+				<template_reference name="action" value="action\target">
+					<group name="area_info">
+						<float name="angle_left" value="0" />
+						<float name="angle_right" value="0" />
+						<enum name="area_type" value="circle" />
+						<float name="radius" value="30" />
+					</group>
+					<bool name="die_with_creator" value="True" />
+					<bool name="do_recalc_targets" value="False" />
+					<float name="duration" value="0" />
+					<bool name="entity_targets" value="True" />
+					<instance_reference name="entity_types_to_choose" value="ebps\races\west_german\buildings\md_ss\props\md_ss_crates_02" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="stationary" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<enum name="unit_type" value="" />
+					<list name="subactions">
+						<template_reference name="action" value="action\make_dead">
+							<enum name="death_intensity" value="death_intensity_high" />
+							<bool name="ignore_invulnerability" value="True" />
+							<bool name="destroy" value="False" />
+							<list name="death_reaction_table">
+							</list>
+							<uniqueid name="id" value="1073771351" />
+						</template_reference>
+					</list>
+					<uniqueid name="id" value="1073771352" />
+					<bool name="any_subaction" value="False" />
+				</template_reference>
+				<template_reference name="action" value="action\target">
+					<group name="area_info">
+						<float name="angle_left" value="0" />
+						<float name="angle_right" value="0" />
+						<enum name="area_type" value="circle" />
+						<float name="radius" value="30" />
+					</group>
+					<bool name="die_with_creator" value="True" />
+					<bool name="do_recalc_targets" value="False" />
+					<float name="duration" value="0" />
+					<bool name="entity_targets" value="True" />
+					<instance_reference name="entity_types_to_choose" value="ebps\races\west_german\buildings\md_ss\props\md_ss_generator" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="stationary" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<enum name="unit_type" value="" />
+					<list name="subactions">
+						<template_reference name="action" value="action\make_dead">
+							<enum name="death_intensity" value="death_intensity_high" />
+							<bool name="ignore_invulnerability" value="True" />
+							<bool name="destroy" value="False" />
+							<list name="death_reaction_table">
+							</list>
+							<uniqueid name="id" value="1073771353" />
+						</template_reference>
+					</list>
+					<uniqueid name="id" value="1073771354" />
+					<bool name="any_subaction" value="False" />
+				</template_reference>
+				<template_reference name="action" value="action\target">
+					<group name="area_info">
+						<float name="angle_left" value="0" />
+						<float name="angle_right" value="0" />
+						<enum name="area_type" value="circle" />
+						<float name="radius" value="30" />
+					</group>
+					<bool name="die_with_creator" value="True" />
+					<bool name="do_recalc_targets" value="False" />
+					<float name="duration" value="0" />
+					<bool name="entity_targets" value="True" />
+					<instance_reference name="entity_types_to_choose" value="ebps\races\west_german\buildings\md_ss\props\md_ss_barrel" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="stationary" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<enum name="unit_type" value="" />
+					<list name="subactions">
+						<template_reference name="action" value="action\make_dead">
+							<enum name="death_intensity" value="death_intensity_high" />
+							<bool name="ignore_invulnerability" value="True" />
+							<bool name="destroy" value="False" />
+							<list name="death_reaction_table">
+							</list>
+							<uniqueid name="id" value="1073771355" />
+						</template_reference>
+					</list>
+					<uniqueid name="id" value="1073771356" />
+					<bool name="any_subaction" value="False" />
+				</template_reference>
+				<template_reference name="action" value="action\target">
+					<group name="area_info">
+						<float name="angle_left" value="0" />
+						<float name="angle_right" value="0" />
+						<enum name="area_type" value="circle" />
+						<float name="radius" value="30" />
+					</group>
+					<bool name="die_with_creator" value="True" />
+					<bool name="do_recalc_targets" value="False" />
+					<float name="duration" value="0" />
+					<bool name="entity_targets" value="True" />
+					<instance_reference name="entity_types_to_choose" value="ebps\races\west_german\buildings\md_ss\props\md_ss_flagpole" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="stationary" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<enum name="unit_type" value="" />
+					<list name="subactions">
+						<template_reference name="action" value="action\make_dead">
+							<enum name="death_intensity" value="death_intensity_high" />
+							<bool name="ignore_invulnerability" value="True" />
+							<bool name="destroy" value="False" />
+							<list name="death_reaction_table">
+							</list>
+							<uniqueid name="id" value="1073771357" />
+						</template_reference>
+					</list>
+					<uniqueid name="id" value="1073771358" />
+					<bool name="any_subaction" value="False" />
+				</template_reference>
+				<template_reference name="action" value="action\target">
+					<group name="area_info">
+						<float name="angle_left" value="0" />
+						<float name="angle_right" value="0" />
+						<enum name="area_type" value="circle" />
+						<float name="radius" value="30" />
+					</group>
+					<bool name="die_with_creator" value="True" />
+					<bool name="do_recalc_targets" value="False" />
+					<float name="duration" value="0" />
+					<bool name="entity_targets" value="True" />
+					<instance_reference name="entity_types_to_choose" value="ebps\races\west_german\buildings\md_ss\props\md_ss_searchlight" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="stationary" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<enum name="unit_type" value="" />
+					<list name="subactions">
+						<template_reference name="action" value="action\make_dead">
+							<enum name="death_intensity" value="death_intensity_high" />
+							<bool name="ignore_invulnerability" value="True" />
+							<bool name="destroy" value="False" />
+							<list name="death_reaction_table">
+							</list>
+							<uniqueid name="id" value="1073771359" />
+						</template_reference>
+					</list>
+					<uniqueid name="id" value="1073771360" />
+					<bool name="any_subaction" value="False" />
+				</template_reference>
 			</list>
 			<float name="armor" value="0" />
 			<float name="rear_armor" value="0" />
@@ -100,7 +348,7 @@
 		<template_reference name="exts" value="ebpextensions\marker_ext">
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\site_ext">
-			<float name="extra_build_test_footprint" value="2" />
+			<float name="extra_build_test_footprint" value="4" />
 			<bool name="require_all_cells_clear" value="True" />
 			<bool name="snap_to_terrain" value="False" />
 			<bool name="ignore_impass" value="False" />
@@ -176,7 +424,167 @@
 							<float name="value" value="0.5" />
 							<instance_reference name="tooltip" value="modifier_tooltip\received_damage_modifier" />
 						</template_reference>
+						<template_reference name="action" value="action\spawn_entity">
+					<float name="duration" value="0" />
+					<instance_reference name="entity_blueprint" value="ebps\races\west_german\buildings\md_ss\props\md_ss_sandbag_01" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="permanent" value="True" />
+					<bool name="player_owned" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<uniqueid name="id" value="1073771117" />
+					<template_reference name="spawn_attached_option" value="options\none">
+					</template_reference>
+					<list name="spawned_entity_actions">
 					</list>
+					<group name="offset">
+						<float name="x" value="-12" />
+						<float name="y" value="0" />
+						<float name="z" value="9" />
+					</group>
+				</template_reference>
+				<template_reference name="action" value="action\spawn_entity">
+					<float name="duration" value="0" />
+					<instance_reference name="entity_blueprint" value="ebps\races\west_german\buildings\md_ss\props\md_ss_sandbag_02" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="permanent" value="True" />
+					<bool name="player_owned" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<uniqueid name="id" value="1073771118" />
+					<template_reference name="spawn_attached_option" value="options\none">
+					</template_reference>
+					<list name="spawned_entity_actions">
+					</list>
+					<group name="offset">
+						<float name="x" value="12" />
+						<float name="y" value="0" />
+						<float name="z" value="9" />
+					</group>
+				</template_reference>
+				<template_reference name="action" value="action\spawn_entity">
+					<float name="duration" value="0" />
+					<instance_reference name="entity_blueprint" value="ebps\races\west_german\buildings\md_ss\props\md_ss_crates_01" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="permanent" value="True" />
+					<bool name="player_owned" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<uniqueid name="id" value="1073771119" />
+					<template_reference name="spawn_attached_option" value="options\none">
+					</template_reference>
+					<list name="spawned_entity_actions">
+					</list>
+					<group name="offset">
+						<float name="x" value="-14" />
+						<float name="y" value="0" />
+						<float name="z" value="-4" />
+					</group>
+				</template_reference>
+				<template_reference name="action" value="action\spawn_entity">
+					<float name="duration" value="0" />
+					<instance_reference name="entity_blueprint" value="ebps\races\west_german\buildings\md_ss\props\md_ss_crates_02" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="permanent" value="True" />
+					<bool name="player_owned" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<uniqueid name="id" value="1073771340" />
+					<template_reference name="spawn_attached_option" value="options\none">
+					</template_reference>
+					<list name="spawned_entity_actions">
+					</list>
+					<group name="offset">
+						<float name="x" value="14" />
+						<float name="y" value="0" />
+						<float name="z" value="-4" />
+					</group>
+				</template_reference>
+				<template_reference name="action" value="action\spawn_entity">
+					<float name="duration" value="0" />
+					<instance_reference name="entity_blueprint" value="ebps\races\west_german\buildings\md_ss\props\md_ss_generator" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="permanent" value="True" />
+					<bool name="player_owned" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<uniqueid name="id" value="1073771341" />
+					<template_reference name="spawn_attached_option" value="options\none">
+					</template_reference>
+					<list name="spawned_entity_actions">
+					</list>
+					<group name="offset">
+						<float name="x" value="-10" />
+						<float name="y" value="0" />
+						<float name="z" value="-10" />
+					</group>
+				</template_reference>
+				<template_reference name="action" value="action\spawn_entity">
+					<float name="duration" value="0" />
+					<instance_reference name="entity_blueprint" value="ebps\races\west_german\buildings\md_ss\props\md_ss_barrel" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="permanent" value="True" />
+					<bool name="player_owned" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<uniqueid name="id" value="1073771342" />
+					<template_reference name="spawn_attached_option" value="options\none">
+					</template_reference>
+					<list name="spawned_entity_actions">
+					</list>
+					<group name="offset">
+						<float name="x" value="10" />
+						<float name="y" value="0" />
+						<float name="z" value="-10" />
+					</group>
+				</template_reference>
+				<template_reference name="action" value="action\spawn_entity">
+					<float name="duration" value="0" />
+					<instance_reference name="entity_blueprint" value="ebps\races\west_german\buildings\md_ss\props\md_ss_flagpole" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="permanent" value="True" />
+					<bool name="player_owned" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<uniqueid name="id" value="1073771343" />
+					<template_reference name="spawn_attached_option" value="options\none">
+					</template_reference>
+					<list name="spawned_entity_actions">
+					</list>
+					<group name="offset">
+						<float name="x" value="-5" />
+						<float name="y" value="0" />
+						<float name="z" value="13" />
+					</group>
+				</template_reference>
+				<template_reference name="action" value="action\spawn_entity">
+					<float name="duration" value="0" />
+					<instance_reference name="entity_blueprint" value="ebps\races\west_german\buildings\md_ss\props\md_ss_searchlight" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="permanent" value="True" />
+					<bool name="player_owned" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<uniqueid name="id" value="1073771344" />
+					<template_reference name="spawn_attached_option" value="options\none">
+					</template_reference>
+					<list name="spawned_entity_actions">
+					</list>
+					<group name="offset">
+						<float name="x" value="6" />
+						<float name="y" value="0" />
+						<float name="z" value="12" />
+					</group>
+				</template_reference>
+			</list>
 					<uniqueid name="id" value="1073770814" />
 				</template_reference>
 			</list>

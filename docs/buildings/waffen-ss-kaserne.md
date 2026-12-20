@@ -17,9 +17,21 @@
 | Ліміт | 1 на гравця, разом із недобудованою |
 | Де можна ставити | Своя територія з постачанням |
 | Вимога | Збудований Schwerer Panzer HQ (ванільне покращення гравця `building_3`) |
-| Модель | Дерев'яний барак `wood_3x2_barracks_01`. Це модель оточення, тож стадій будівництва немає |
+| Модель | Казарма Ostheer `armies\german\structures\base_building_1` (як Bereich Festung), зі стадіями будівництва. Довкола — табір, див. [Табір](#табір) |
+| Місце під будівництво | `extra_build_test_footprint` 4 (було 2), щоб табору вистачило місця |
 
 Основа — [War Factory](war-factory.md), але без доходу, ремонту, режимів і вибуху.
+
+## Табір
+
+Коли будівництво завершено, довкола казарми з'являються декорації: мішки з піском, ящики, генератор, бочка, флагшток і прожектор. Це копії реквізиту штабу OKW та об'єктів оточення, тому вони не мають власника і дають укриття всім. Коли казарму знищено, декорації в радіусі 30 м руйнуються разом із нею.
+
+| Декорація | Зсув x, z (м) |
+|---|---|
+| Мішки з піском 1 / 2 | −12, 9 / 12, 9 |
+| Ящики 1 / 2 | −14, −4 / 14, −4 |
+| Генератор / бочка | −10, −10 / 10, −10 |
+| Флагшток / прожектор | −5, 13 / 6, 12 |
 
 ## Дослідження
 
@@ -86,9 +98,13 @@
 7. Газова граната лишає хмару, яка шкодить.
 8. Як і в Obersoldaten, після набуття ветеранства 1 у бійців з'являється димова граната Blendkörper. Перевірте, чи в газових військ не плутаються дві схожі кнопки.
 
+9. **Табір:** декорації стоять довкола казарми, а не всередині неї і не на дорогах. Зсуви в `on_construction_actions` будівлі можна підправити.
+10. Після знищення казарми декорації табору зникають.
+
 ## Файли
 
 - Будівля: [md_ss_kaserne_mp.xml](../../instances/ebps/races/west_german/buildings/base_building/md_ss_kaserne_mp.xml)
+- Декорації табору: [instances/ebps/races/west_german/buildings/md_ss/props/](../../instances/ebps/races/west_german/buildings/md_ss/props/)
 - Дослідження: [instances/upgrade/md/research/west_german/](../../instances/upgrade/md/research/west_german/)
 - Бійці: [instances/ebps/races/west_german/soldiers/md_ss/](../../instances/ebps/races/west_german/soldiers/md_ss/)
 - Загони: [instances/sbps/races/west_german/soldiers/md_ss/](../../instances/sbps/races/west_german/soldiers/md_ss/)
