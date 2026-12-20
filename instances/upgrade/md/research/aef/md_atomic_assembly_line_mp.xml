@@ -1,0 +1,93 @@
+<instance description="" template="upgrade">
+	<group name="upgrade_bag">
+		<bool name="enable_in_hold" value="False" />
+		<float name="global_max_limit" value="1" />
+		<bool name="has_speech_code" value="True" />
+		<float name="local_max_limit" value="1" />
+		<enum name="owner_type" value="player" />
+		<group name="speech_code_2">
+			<string name="code_1" value="" />
+			<string name="code_2" value="" />
+			<string name="code_3" value="" />
+		</group>
+		<group name="speech_code_3">
+			<string name="code_1" value="bp2" />
+			<string name="code_2" value="" />
+			<string name="code_3" value="" />
+		</group>
+		<group name="time_cost">
+			<group name="cost">
+				<float name="action" value="0" />
+				<float name="command" value="0" />
+				<float name="fuel" value="250" />
+				<float name="manpower" value="500" />
+				<float name="munition" value="0" />
+				<float name="popcap" value="0" />
+			</group>
+			<float name="time_seconds" value="420" />
+		</group>
+		<bool name="ui_event_cue" value="True" />
+		<enum name="ui_group" value="unit_upgrade_panel" />
+		<int name="ui_position" value="6" />
+		<group name="ui_info">
+			<locstring name="extra_text" value="361" mod="489734de300f43daa2a6009a01be016a" />
+			<locstring name="help_text" value="361" mod="489734de300f43daa2a6009a01be016a" />
+			<string name="hotkey_name" value="" />
+			<icon name="icon_name" value="Icons_research_german_battle_phase_04" />
+			<bool name="reveal_for_decryption" value="True" />
+			<locstring name="screen_name" value="360" mod="489734de300f43daa2a6009a01be016a" />
+			<locstring name="brief_text" value="361" mod="489734de300f43daa2a6009a01be016a" />
+			<locstring name="screen_name_short" value="360" mod="489734de300f43daa2a6009a01be016a" />
+			<enum name="ui_style" value="default" />
+		</group>
+		<bool name="validate_actions" value="False" />
+		<list name="actions">
+			<template_reference name="action" value="action\player_target_action">
+				<bool name="allies" value="False" />
+				<bool name="enemies" value="False" />
+				<bool name="neutral" value="False" />
+				<bool name="self" value="True" />
+				<list name="subactions">
+					<template_reference name="action" value="action\apply_modifiers_action">
+						<float name="duration" value="0" />
+						<bool name="permanent" value="True" />
+						<list name="modifiers">
+							<template_reference name="modifier" value="modifiers\ability_recharge_time_modifier">
+								<enum name="application_type" value="apply_to_ability" />
+								<bool name="exclusive" value="False" />
+								<string name="modifier_id" value="" />
+								<enum name="usage_type" value="multiplication" />
+								<float name="value" value="0.66667" />
+								<instance_reference name="tooltip" value="modifier_tooltip\ability_recharge_time_modifier" />
+								<instance_reference name="target_type_name" value="abilities\md\aef\md_atomic_bomb_mp" mod="489734de300f43daa2a6009a01be016a" />
+							</template_reference>
+						</list>
+						<uniqueid name="id" value="1073771048" />
+					</template_reference>
+				</list>
+				<uniqueid name="id" value="1073771049" />
+			</template_reference>
+		</list>
+		<list name="requirements">
+			<template_reference name="required" value="requirements\required_player_upgrade">
+				<enum name="reason" value="usage" />
+				<locstring name="ui_name" value="256" mod="489734de300f43daa2a6009a01be016a" />
+				<bool name="is_present" value="True" />
+				<float name="max_completed" value="1" />
+				<float name="min_completed" value="1" />
+				<instance_reference name="upgrade_name" value="upgrade\md\research\aef\md_manhattan_4_mp" mod="489734de300f43daa2a6009a01be016a" />
+			</template_reference>
+		</list>
+		<icon name="ui_kicker_icon_name" value="" />
+		<locstring name="ui_squad_name_override" value="0" />
+		<locstring name="ui_squad_help_text_override" value="0" />
+		<locstring name="ui_squad_extra_text_override" value="0" />
+		<list name="ui_preview">
+		</list>
+		<list name="on_cancel_actions">
+		</list>
+		<list name="on_begin_actions">
+		</list>
+	</group>
+	<uniqueid name="pbgid" value="1073771047" />
+</instance>
