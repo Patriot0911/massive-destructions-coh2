@@ -52,8 +52,8 @@
 					<float name="action" value="0" />
 					<float name="command" value="0" />
 					<float name="fuel" value="0" />
-					<float name="manpower" value="96" />
-					<float name="munition" value="0" />
+					<float name="manpower" value="120" />
+					<float name="munition" value="15" />
 					<float name="popcap" value="0" />
 				</group>
 				<float name="time_seconds" value="9" />
@@ -66,7 +66,7 @@
 			<float name="death_seconds" value="30" />
 			<bool name="delete_when_dead" value="True" />
 			<bool name="force_attacker_memory" value="False" />
-			<float name="hitpoints" value="100" />
+			<float name="hitpoints" value="115" />
 			<bool name="is_invincible" value="False" />
 			<bool name="is_salvagable_wreck" value="False" />
 			<bool name="keep_wreck_ownership" value="False" />
@@ -807,8 +807,17 @@
 					<string name="modifier_id" value="" />
 					<string name="target_type_name" value="" />
 					<enum name="usage_type" value="multiplication" />
-					<float name="value" value="0.85" />
+					<float name="value" value="0.8" />
 					<instance_reference name="tooltip" value="modifier_tooltip\received_accuracy_modifier" />
+				</template_reference>
+				<template_reference name="modifier" value="modifiers\accuracy_weapon_modifier">
+					<enum name="application_type" value="apply_to_weapon" />
+					<bool name="exclusive" value="False" />
+					<string name="modifier_id" value="" />
+					<string name="target_type_name" value="hardpoint_01" />
+					<enum name="usage_type" value="multiplication" />
+					<float name="value" value="1.15" />
+					<instance_reference name="tooltip" value="modifier_tooltip\accuracy_weapon_modifier" />
 				</template_reference>
 			</list>
 		</template_reference>

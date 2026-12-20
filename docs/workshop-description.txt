@@ -63,9 +63,9 @@ Field workshop: 4 repair pioneers fix friendly vehicles within 40 m. 1 per playe
 [b]Waffen-SS Kaserne[/b] [i](WIP)[/i]
 Late-game elite barracks, requires the Schwerer Panzer HQ. Research each unit, then call it in. Only one of each can be on the field at a time.
 [list]
-[*][b]SS-Sturmgruppe[/b]: assault squad with StG 44s and an MG 34, veteran 1.
-[*][b]SS-Panzerjäger[/b]: anti-tank squad with Panzerschrecks and camouflage, veteran 1.
-[*][b]SS-Gastruppe[/b]: gas troops, immune to gas, with a gas grenade, veteran 1.
+[*][b]SS-Sturmgruppe[/b]: assault squad with StG 44s and an MG 34, tougher and more accurate than regular infantry.
+[*][b]SS-Panzerjäger[/b]: anti-tank squad with Panzerschrecks and camouflage, tougher and more accurate than regular infantry.
+[*][b]SS-Gastruppe[/b]: gas troops, immune to gas, with a gas grenade, extra health.
 [*][b]SS Panther[/b]: 1120 HP, better gun accuracy and reload, veteran 2.
 [*][b]Gas Goliath[/b]: leaves a gas cloud for 20 seconds that damages infantry and disables vehicle weapons.
 [/list]

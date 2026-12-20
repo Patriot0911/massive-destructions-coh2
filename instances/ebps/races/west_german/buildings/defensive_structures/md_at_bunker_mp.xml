@@ -314,6 +314,13 @@
 			<string name="skin_summer" value="" />
 			<string name="skin_winter" value="" />
 		</template_reference>
+		<template_reference name="exts" value="ebpextensions\upgrade_ext">
+			<bool name="must_be_in_supply" value="False" />
+			<float name="number_of_standard_slots" value="-1" />
+			<list name="standard_upgrades">
+				<instance_reference name="upgrade" value="upgrade\md\items\md_at_bunker_armor_mp" mod="489734de300f43daa2a6009a01be016a" />
+			</list>
+		</template_reference>
 		<template_reference name="exts" value="ebpextensions\requirement_ext">
 			<list name="requirement_table">
 				<template_reference name="required" value="requirements\required_not">
