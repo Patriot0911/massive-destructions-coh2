@@ -152,6 +152,20 @@
 							</list>
 							<bool name="enable_landing" value="False" />
 						</template_reference>
+						<template_reference name="action" value="action\player_target_action">
+							<bool name="allies" value="False" />
+							<bool name="enemies" value="False" />
+							<bool name="neutral" value="False" />
+							<bool name="self" value="True" />
+							<list name="subactions">
+								<template_reference name="action" value="action\upgrade_remove">
+									<bool name="apply_to_entities_in_squad" value="False" />
+									<instance_reference name="upgrade" value="upgrade\md\research\aef\md_silverplate_mp" mod="489734de300f43daa2a6009a01be016a" />
+									<uniqueid name="id" value="1073771634" />
+								</template_reference>
+							</list>
+							<uniqueid name="id" value="1073771635" />
+						</template_reference>
 					</list>
 					<uniqueid name="id" value="1073770837" />
 					<bool name="fire_and_forget_non_global" value="False" />

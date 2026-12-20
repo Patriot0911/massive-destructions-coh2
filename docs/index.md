@@ -11,13 +11,13 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 | [Apartment Block](buildings/apartment-block.md) | СРСР | +10 до ліміту армії, два покращення по +5. До 4 на гравця |
 | [Logistics Hub](buildings/logistics-hub.md) | усі | Економічні дослідження та виклик вантажівок постачання. 1 на гравця |
 | [Forward Airfield](buildings/forward-airfield.md) | США, Британія | Авіаудари, десант і постачання з будівлі. У розробці |
-| [Luftwaffe Radio Station](buildings/luftwaffe-station.md) | Ostheer | Stuka з будівлі: розвідка, дим, кулеметні обстріли, слабша протитанкова Stuka. Висотний дим не збивається. 1 на гравця. У розробці |
+| [Luftwaffe Radio Station](buildings/luftwaffe-station.md) | Ostheer | Stuka з будівлі: розвідка, дим, кулеметні обстріли, слабша протитанкова Stuka. Висотний дим не збивається. Після Battle Phase 4 — килимове бомбардування (4 бомбардувальники, ~96 бомб на ділянку ~45 м); висота від ППО — одноразове дослідження. 1 на гравця. У розробці |
 | [War Factory](buildings/war-factory.md) | Ostheer | Дохід амуніції та палива, режими виробництва, Goliath, Pioneers, ремонт техніки. 2 на гравця. У розробці |
 | [Observation Tower](buildings/observation-tower.md) | Ostheer, СРСР | Вежа з оглядом 70 і гарнізоном на 1 загін. До 3 на гравця. У розробці |
 | [Repair Bay](buildings/repair-bay.md) | OKW | Майстерня, що ремонтує техніку поруч. 1 на гравця. У розробці |
 | [Anti-Tank Bunker](buildings/at-bunker.md) | OKW | 2000 здоров'я, гарнізон на 4 загони, пробиття ×2.5 і дальність ×0.65, лікування всередині. 2 на гравця. У розробці |
 | [Flak Emplacement](buildings/flak-emplacement.md) | OKW | Статична зенітка з дальністю 45, як у мобільного ППО. До 3 на гравця. У розробці |
-| [Manhattan Research Center](buildings/research-center.md) | США | Манхеттенський проєкт: 4 дорогі дослідження відкривають атомну бомбу (радіус 40, 3600 шкоди). Silverplate робить бомбардувальник недосяжним для ППО. 1 на гравця. У розробці |
+| [Manhattan Research Center](buildings/research-center.md) | США | Манхеттенський проєкт: 4 дорогі дослідження відкривають атомну бомбу (радіус 40, 3600 шкоди). Silverplate (одноразове) робить бомбардувальник недосяжним для ППО. 1 на гравця. У розробці |
 | [Forward Operating Base](buildings/forward-operating-base.md) | Британія | Передова база поза сектором штабу: найм піхоти, поповнення, одна спеціалізація (дохід, лікування й відступ або ремонт). Дохід лише при зв'язку зі штабом. 2 на гравця, 5 ліміту армії. У розробці |
 | [Waffen-SS Kaserne](buildings/waffen-ss-kaserne.md) | OKW | Еліта для кінця гри: дослідження відкривають 3 SS-загони й SS Panther, по одному одночасно. Газові Goliath і газові війська з імунітетом. 1 на гравця. У розробці |
 | [Heeres-Versuchsanstalt](buildings/heeres-versuchsanstalt.md) | Ostheer | Дослідження вишколу окремих загонів піхоти. Після Battle Phase 4 — одна з двох доктрин: піхота з'являється ветеранами або танки отримують бонуси й дим. 1 на гравця. У розробці |

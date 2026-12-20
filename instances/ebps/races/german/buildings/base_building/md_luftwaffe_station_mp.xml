@@ -339,6 +339,7 @@
 				<instance_reference name="ability" value="abilities\md\air\md_air_strafe_ger_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="ability" value="abilities\md\air\md_air_cas_ger_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="ability" value="abilities\md\air\md_air_at_stuka_ger_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="ability" value="abilities\md\air\md_air_carpet_bombing_ger_mp" mod="489734de300f43daa2a6009a01be016a" />
 			</list>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\upgrade_ext">
@@ -349,6 +350,7 @@
 				<instance_reference name="upgrade" value="upgrade\md\air\research\md_luft_ops_2_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="upgrade" value="upgrade\md\air\research\md_luft_high_drop_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="upgrade" value="upgrade\md\air\research\md_luft_schwarm_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="upgrade" value="upgrade\md\air\research\md_luft_high_bomber_mp" mod="489734de300f43daa2a6009a01be016a" />
 			</list>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\demolishable_ext">
