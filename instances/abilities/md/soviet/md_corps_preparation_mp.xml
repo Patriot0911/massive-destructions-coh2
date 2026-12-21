@@ -35,7 +35,7 @@
 							</group>
 							<float name="num_salvo" value="24" />
 							<float name="use_hardpoint" value="2" />
-							<bool name="face_to_target" value="False" />
+							<bool name="face_to_target" value="True" />
 							<uniqueid name="id" value="1073774969" />
 							<bool name="target_override_direction_times_max_range" value="False" />
 						</template_reference>
@@ -74,7 +74,7 @@
 							</group>
 							<float name="num_salvo" value="30" />
 							<float name="use_hardpoint" value="2" />
-							<bool name="face_to_target" value="False" />
+							<bool name="face_to_target" value="True" />
 							<uniqueid name="id" value="1073774971" />
 							<bool name="target_override_direction_times_max_range" value="False" />
 						</template_reference>
@@ -119,7 +119,7 @@
 		<bool name="engage_combat" value="True" />
 		<float name="entity_busy_time" value="0" />
 		<float name="facing_angle" value="5" />
-		<bool name="facing_ignore" value="True" />
+		<bool name="facing_ignore" value="False" />
 		<float name="final_close_in_distance" value="0" />
 		<bool name="fire_and_forget" value="False" />
 		<bool name="garrison_target" value="False" />
@@ -178,19 +178,7 @@
 		<list name="global_self_actions">
 		</list>
 		<list name="requirements">
-			<template_reference name="required" value="requirements\required_not">
-				<enum name="reason" value="usage" />
-				<locstring name="ui_name" value="460" mod="489734de300f43daa2a6009a01be016a" />
-				<list name="requirement_table">
-					<template_reference name="required" value="requirements\required_entity_upgrade">
-						<enum name="reason" value="usage" />
-						<locstring name="ui_name" value="0" />
-						<bool name="is_present" value="True" />
-						<instance_reference name="upgrade_name" value="upgrade\md\items\md_corps_counter_active_mp" mod="489734de300f43daa2a6009a01be016a" />
-						<bool name="include_queued" value="False" />
-					</template_reference>
-				</list>
-			</template_reference>			<template_reference name="required" value="requirements\required_player_upgrade">
+			<template_reference name="required" value="requirements\required_player_upgrade">
 				<enum name="reason" value="usage_and_display" />
 				<locstring name="ui_name" value="462" mod="489734de300f43daa2a6009a01be016a" />
 				<bool name="is_present" value="True" />

@@ -431,10 +431,10 @@
 			<float name="fire_cone_angle" value="10" />
 			<group name="normal">
 				<float name="max_down" value="-90" />
-				<float name="max_left" value="-5" />
-				<float name="max_right" value="5" />
+				<float name="max_left" value="-180" />
+				<float name="max_right" value="180" />
 				<float name="max_up" value="90" />
-				<float name="speed_horizontal" value="25" />
+				<float name="speed_horizontal" value="1000" />
 				<float name="speed_vertical" value="25" />
 			</group>
 			<float name="pivot_end_time" value="0" />

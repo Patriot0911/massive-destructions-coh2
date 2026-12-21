@@ -17,7 +17,7 @@
 					</group>
 					<float name="num_salvo" value="4" />
 					<float name="use_hardpoint" value="4" />
-					<bool name="face_to_target" value="False" />
+					<bool name="face_to_target" value="True" />
 					<uniqueid name="id" value="1073774966" />
 					<bool name="target_override_direction_times_max_range" value="False" />
 				</template_reference>
@@ -54,7 +54,7 @@
 		<bool name="engage_combat" value="True" />
 		<float name="entity_busy_time" value="0" />
 		<float name="facing_angle" value="5" />
-		<bool name="facing_ignore" value="True" />
+		<bool name="facing_ignore" value="False" />
 		<float name="final_close_in_distance" value="0" />
 		<bool name="fire_and_forget" value="False" />
 		<bool name="garrison_target" value="False" />
