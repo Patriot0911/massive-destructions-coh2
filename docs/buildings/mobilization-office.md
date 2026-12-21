@@ -54,10 +54,28 @@
 
 | Поз. | Доктрина | Ефект | Ціна, час |
 |---|---|---|---|
-| 11 | Human Wave | Боєць Conscripts ще ×0.75 manpower, найм Conscripts ×0.5 часу, +20 до ліміту армії | 400 mp, 120 fuel, 90 с |
+| 11 | Human Wave | Боєць Conscripts ще ×0.75 manpower, найм Conscripts ×0.5 часу, +20 до ліміту армії. Безкоштовні загони Penal (нижче) | 400 mp, 120 fuel, 90 с |
 | 12 | Order No. 227 | Відкриває найм Комісара (позиція 13) і здібність Hold at All Costs (позиція 21) | 400 mp, 120 fuel, 90 с |
 
 З усіма знижками боєць Conscripts коштує ×0.6375 від ванільної ціни (0.85 × 0.75).
+
+### Нескінченний штрафбат (Human Wave)
+
+Кожні 120 с до Mobilization Office безкоштовно приходить загін Penal Battalion.
+
+| Умова | Значення |
+|---|---|
+| Перший загін | Одразу після завершення доктрини |
+| Одночасно живих | До 4 безкоштовних загонів; куплені Penal не рахуються |
+| Ліміт армії | Потрібно 8 вільного ліміту, інакше цей виклик пропускається |
+| Будівля | Потрібен добудований Mobilization Office. Знищено будівлю — загони не приходять, доки не збудують нову |
+| Утримання | Як у звичайного Penal: безкоштовний лише найм |
+
+Загін — окрема копія ванільного `penal_battalion_mp` з назвою «Penal Battalion (Human Wave)», щоб рахувати ліміт у 4 окремо від куплених. Universal Military Training додає і йому +1 бійця.
+
+Як зроблено: у гравцевому покращенні `md_mob_human_wave_mp` стоїть `interval_action` на 120 с. Кожен такт перевіряє ліміт (`required_squad`, `max_squad_cap = 4`, як у Комісара `1` = «не більше одного») і наявність будівлі. Потім `filter_action` знаходить офіс за міткою `pe_munitions_recharge` у його `unit_type_list` і викликає загін через `reinforcements_action`. Схему спавну взято з ванільного виклику офіцерів USF (`captain_dispatched_upgrade_mp`).
+
+`pe_munitions_recharge` — ванільний тип, який ніде не використовується. Мод уже так перепрофілює типи: `coho_raid_4` позначає бункери.
 
 ### Комісар
 
@@ -85,6 +103,9 @@
 7. Hold at All Costs: після 60 с відступ повертається, а придушення, швидкість і темп стрільби стають звичайними. У ванілі `enable_player_issue_retreat` використовується лише як постійний модифікатор, тож тут найбільший ризик.
 8. Комісар наймається лише після Order No. 227, лише один, а його здібності працюють без командира.
 9. `Motor Pool` у вимогах посилається на версію мода (`motorpool_mp` перевизначено), решта тірів — на ванільні.
+10. Штрафбат: `interval_action` у гравцевому покращенні справді повторюється кожні 120 с. Перший загін приходить одразу. Звідки він з'являється: з краю мапи чи біля будівлі, і чи йде до офісу.
+11. Штрафбат: п'ятий загін не приходить, поки живі чотири. Якщо `max_squad_cap` рахує інакше, ніж у Комісара, загонів буде 3 або 5.
+12. Штрафбат: після знищення офісу загони перестають приходити, а після будівництва нового — знову приходять.
 
 ## Файли
 
@@ -92,5 +113,6 @@
 - Дослідження й доктрини: `md_mob_*` у [instances/upgrade/md/research/soviet/](../../instances/upgrade/md/research/soviet/)
 - Здібність: [md_mob_hold_at_all_costs_mp.xml](../../instances/abilities/md/soviet/md_mob_hold_at_all_costs_mp.xml)
 - Комісар: [md_commissar_squad_mp.xml](../../instances/sbps/races/soviet/soldiers/md_mobilization_office/md_commissar_squad_mp.xml)
+- Безкоштовний Penal: [md_penal_free_squad_mp.xml](../../instances/sbps/races/soviet/soldiers/md_mobilization_office/md_penal_free_squad_mp.xml)
 - Меню: [combat_engineer_squad_mp.xml](../../instances/sbps/races/soviet/soldiers/combat_engineer_squad/combat_engineer_squad_mp.xml)
-- Тексти: рядки 328–357 у [english.ucs](../../locale/english/english.ucs)
+- Тексти: рядки 328–357, 439–440 у [english.ucs](../../locale/english/english.ucs)
