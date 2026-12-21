@@ -865,6 +865,10 @@
 							<instance_reference name="ebp" value="ebps\races\soviet\buildings\base_building\md_mobilization_office_mp" mod="489734de300f43daa2a6009a01be016a" />
 							<int name="ui_position" value="31" />
 						</group>
+						<group name="construction_item">
+							<instance_reference name="ebp" value="ebps\races\soviet\buildings\base_building\md_artillery_corps_mp" mod="489734de300f43daa2a6009a01be016a" />
+							<int name="ui_position" value="32" />
+						</group>
 					</list>
 					<enum name="construction_type" value="tp_construction_soviet_engineer" />
 				</group>
