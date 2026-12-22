@@ -384,6 +384,7 @@
 				<instance_reference name="upgrade" value="upgrade\md\research\soviet\md_corps_firing_tables_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="upgrade" value="upgrade\md\research\soviet\md_corps_second_battery_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="upgrade" value="upgrade\md\research\soviet\md_corps_breakthrough_corps_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="upgrade" value="upgrade\md\research\soviet\md_corps_topographic_survey_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="upgrade" value="upgrade\md\research\soviet\md_corps_sound_ranging_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="upgrade" value="upgrade\md\research\soviet\md_corps_camouflage_nets_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="upgrade" value="upgrade\md\research\soviet\md_corps_long_range_charges_mp" mod="489734de300f43daa2a6009a01be016a" />
