@@ -1,0 +1,98 @@
+<instance description="Communal apartments: multiply pop cap of this house" template="upgrade">
+	<group name="upgrade_bag">
+		<bool name="enable_in_hold" value="False" />
+		<float name="global_max_limit" value="0" />
+		<bool name="has_speech_code" value="False" />
+		<float name="local_max_limit" value="1" />
+		<enum name="owner_type" value="self" />
+		<group name="speech_code_2">
+			<string name="code_1" value="" />
+			<string name="code_2" value="" />
+			<string name="code_3" value="" />
+		</group>
+		<group name="speech_code_3">
+			<string name="code_1" value="bp2" />
+			<string name="code_2" value="" />
+			<string name="code_3" value="" />
+		</group>
+		<group name="time_cost">
+			<group name="cost">
+				<float name="action" value="0" />
+				<float name="command" value="0" />
+				<float name="fuel" value="60" />
+				<float name="manpower" value="350" />
+				<float name="munition" value="0" />
+				<float name="popcap" value="0" />
+			</group>
+			<float name="time_seconds" value="75" />
+		</group>
+		<bool name="ui_event_cue" value="True" />
+		<enum name="ui_group" value="command_panel" />
+		<int name="ui_position" value="13" />
+		<group name="ui_info">
+			<locstring name="extra_text" value="518" mod="489734de300f43daa2a6009a01be016a" />
+			<locstring name="help_text" value="519" mod="489734de300f43daa2a6009a01be016a" />
+			<string name="hotkey_name" value="" />
+			<icon name="icon_name" value="Icons_upgrades_conscript_squad_size" />
+			<bool name="reveal_for_decryption" value="True" />
+			<locstring name="screen_name" value="515" mod="489734de300f43daa2a6009a01be016a" />
+			<locstring name="brief_text" value="517" mod="489734de300f43daa2a6009a01be016a" />
+			<locstring name="screen_name_short" value="516" mod="489734de300f43daa2a6009a01be016a" />
+			<enum name="ui_style" value="default" />
+		</group>
+		<bool name="validate_actions" value="False" />
+		<list name="actions">
+			<template_reference name="action" value="action\apply_modifiers_action">
+				<float name="duration" value="0" />
+				<bool name="permanent" value="False" />
+				<list name="modifiers">
+					<template_reference name="modifier" value="modifiers\personnel_cap_player_modifier">
+						<enum name="application_type" value="apply_to_player" />
+						<bool name="exclusive" value="False" />
+						<string name="modifier_id" value="" />
+						<string name="target_type_name" value="" />
+						<enum name="usage_type" value="addition" />
+						<float name="value" value="40" />
+						<instance_reference name="tooltip" value="modifier_tooltip\personnel_cap_player_modifier" />
+					</template_reference>
+				</list>
+				<uniqueid name="id" value="1073775201" />
+			</template_reference>
+		</list>
+		<list name="requirements">
+			<template_reference name="required" value="requirements\required_entity_upgrade">
+				<enum name="reason" value="usage_and_display" />
+				<locstring name="ui_name" value="357" mod="489734de300f43daa2a6009a01be016a" />
+				<bool name="is_present" value="True" />
+				<instance_reference name="upgrade_name" value="upgrade\md\research\soviet\md_apartment_2_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<bool name="include_queued" value="False" />
+			</template_reference>
+			<template_reference name="required" value="requirements\required_entity_upgrade">
+				<enum name="reason" value="usage_and_display" />
+				<locstring name="ui_name" value="530" mod="489734de300f43daa2a6009a01be016a" />
+				<bool name="is_present" value="False" />
+				<instance_reference name="upgrade_name" value="upgrade\md\research\soviet\md_apartment_workshop_1_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<bool name="include_queued" value="True" />
+			</template_reference>
+			<template_reference name="required" value="requirements\required_structure">
+				<enum name="reason" value="usage_and_display" />
+				<locstring name="ui_name" value="352" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="structure_name" value="ebps\races\soviet\buildings\base_building\tank_depot_mp" />
+				<int name="required_structure_count" value="1" />
+				<bool name="check_team" value="False" />
+				<bool name="require_construction_complete" value="True" />
+			</template_reference>
+		</list>
+		<icon name="ui_kicker_icon_name" value="" />
+		<locstring name="ui_squad_name_override" value="0" />
+		<locstring name="ui_squad_help_text_override" value="0" />
+		<locstring name="ui_squad_extra_text_override" value="0" />
+		<list name="ui_preview">
+		</list>
+		<list name="on_cancel_actions">
+		</list>
+		<list name="on_begin_actions">
+		</list>
+	</group>
+	<uniqueid name="pbgid" value="1073775200" />
+</instance>

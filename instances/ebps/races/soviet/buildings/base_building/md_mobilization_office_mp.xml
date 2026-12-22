@@ -3,7 +3,7 @@
 		<template_reference name="exts" value="ebpextensions\entity_blueprint_ext">
 			<string name="alternate_sua" value="" />
 			<bool name="always_revealed_in_fow" value="False" />
-			<file name="animator" value="environment\buildings\eastern_industrial\buildings\brick01_3x1_hangar_01\brick01_3x1_hangar_01\brick01_3x1_hangar_01" />
+			<file name="animator" value="armies\soviet\structures\base_building_1\base_building_1" />
 			<bool name="is_visible_in_game" value="True" />
 			<float name="precise_size" value="-1" />
 		</template_reference>
@@ -36,6 +36,223 @@
 			<bool name="ui_can_scuttle" value="True" />
 			<instance_reference name="wreck_entity" value="" />
 			<list name="death_actions">
+				<template_reference name="action" value="action\target">
+					<group name="area_info">
+						<float name="angle_left" value="0" />
+						<float name="angle_right" value="0" />
+						<enum name="area_type" value="circle" />
+						<float name="radius" value="30" />
+					</group>
+					<bool name="die_with_creator" value="True" />
+					<bool name="do_recalc_targets" value="False" />
+					<float name="duration" value="0" />
+					<bool name="entity_targets" value="True" />
+					<instance_reference name="entity_types_to_choose" value="ebps\races\soviet\buildings\md_mob\props\md_mob_flag" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="stationary" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<enum name="unit_type" value="" />
+					<list name="subactions">
+						<template_reference name="action" value="action\make_dead">
+							<enum name="death_intensity" value="death_intensity_high" />
+							<bool name="ignore_invulnerability" value="True" />
+							<bool name="destroy" value="False" />
+							<list name="death_reaction_table">
+							</list>
+							<uniqueid name="id" value="1073775249" />
+						</template_reference>
+					</list>
+					<uniqueid name="id" value="1073775250" />
+					<bool name="any_subaction" value="False" />
+				</template_reference>
+				<template_reference name="action" value="action\target">
+					<group name="area_info">
+						<float name="angle_left" value="0" />
+						<float name="angle_right" value="0" />
+						<enum name="area_type" value="circle" />
+						<float name="radius" value="30" />
+					</group>
+					<bool name="die_with_creator" value="True" />
+					<bool name="do_recalc_targets" value="False" />
+					<float name="duration" value="0" />
+					<bool name="entity_targets" value="True" />
+					<instance_reference name="entity_types_to_choose" value="ebps\races\soviet\buildings\md_mob\props\md_mob_poster_column" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="stationary" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<enum name="unit_type" value="" />
+					<list name="subactions">
+						<template_reference name="action" value="action\make_dead">
+							<enum name="death_intensity" value="death_intensity_high" />
+							<bool name="ignore_invulnerability" value="True" />
+							<bool name="destroy" value="False" />
+							<list name="death_reaction_table">
+							</list>
+							<uniqueid name="id" value="1073775251" />
+						</template_reference>
+					</list>
+					<uniqueid name="id" value="1073775252" />
+					<bool name="any_subaction" value="False" />
+				</template_reference>
+				<template_reference name="action" value="action\target">
+					<group name="area_info">
+						<float name="angle_left" value="0" />
+						<float name="angle_right" value="0" />
+						<enum name="area_type" value="circle" />
+						<float name="radius" value="30" />
+					</group>
+					<bool name="die_with_creator" value="True" />
+					<bool name="do_recalc_targets" value="False" />
+					<float name="duration" value="0" />
+					<bool name="entity_targets" value="True" />
+					<instance_reference name="entity_types_to_choose" value="ebps\races\soviet\buildings\md_mob\props\md_mob_sandbag" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="stationary" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<enum name="unit_type" value="" />
+					<list name="subactions">
+						<template_reference name="action" value="action\make_dead">
+							<enum name="death_intensity" value="death_intensity_high" />
+							<bool name="ignore_invulnerability" value="True" />
+							<bool name="destroy" value="False" />
+							<list name="death_reaction_table">
+							</list>
+							<uniqueid name="id" value="1073775253" />
+						</template_reference>
+					</list>
+					<uniqueid name="id" value="1073775254" />
+					<bool name="any_subaction" value="False" />
+				</template_reference>
+				<template_reference name="action" value="action\target">
+					<group name="area_info">
+						<float name="angle_left" value="0" />
+						<float name="angle_right" value="0" />
+						<enum name="area_type" value="circle" />
+						<float name="radius" value="30" />
+					</group>
+					<bool name="die_with_creator" value="True" />
+					<bool name="do_recalc_targets" value="False" />
+					<float name="duration" value="0" />
+					<bool name="entity_targets" value="True" />
+					<instance_reference name="entity_types_to_choose" value="ebps\races\soviet\buildings\md_mob\props\md_mob_tent" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="stationary" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<enum name="unit_type" value="" />
+					<list name="subactions">
+						<template_reference name="action" value="action\make_dead">
+							<enum name="death_intensity" value="death_intensity_high" />
+							<bool name="ignore_invulnerability" value="True" />
+							<bool name="destroy" value="False" />
+							<list name="death_reaction_table">
+							</list>
+							<uniqueid name="id" value="1073775255" />
+						</template_reference>
+					</list>
+					<uniqueid name="id" value="1073775256" />
+					<bool name="any_subaction" value="False" />
+				</template_reference>
+				<template_reference name="action" value="action\target">
+					<group name="area_info">
+						<float name="angle_left" value="0" />
+						<float name="angle_right" value="0" />
+						<enum name="area_type" value="circle" />
+						<float name="radius" value="30" />
+					</group>
+					<bool name="die_with_creator" value="True" />
+					<bool name="do_recalc_targets" value="False" />
+					<float name="duration" value="0" />
+					<bool name="entity_targets" value="True" />
+					<instance_reference name="entity_types_to_choose" value="ebps\races\soviet\buildings\md_mob\props\md_mob_crates" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="stationary" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<enum name="unit_type" value="" />
+					<list name="subactions">
+						<template_reference name="action" value="action\make_dead">
+							<enum name="death_intensity" value="death_intensity_high" />
+							<bool name="ignore_invulnerability" value="True" />
+							<bool name="destroy" value="False" />
+							<list name="death_reaction_table">
+							</list>
+							<uniqueid name="id" value="1073775257" />
+						</template_reference>
+					</list>
+					<uniqueid name="id" value="1073775258" />
+					<bool name="any_subaction" value="False" />
+				</template_reference>
+				<template_reference name="action" value="action\target">
+					<group name="area_info">
+						<float name="angle_left" value="0" />
+						<float name="angle_right" value="0" />
+						<enum name="area_type" value="circle" />
+						<float name="radius" value="30" />
+					</group>
+					<bool name="die_with_creator" value="True" />
+					<bool name="do_recalc_targets" value="False" />
+					<float name="duration" value="0" />
+					<bool name="entity_targets" value="True" />
+					<instance_reference name="entity_types_to_choose" value="ebps\races\soviet\buildings\md_mob\props\md_mob_ammo_stack" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="stationary" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<enum name="unit_type" value="" />
+					<list name="subactions">
+						<template_reference name="action" value="action\make_dead">
+							<enum name="death_intensity" value="death_intensity_high" />
+							<bool name="ignore_invulnerability" value="True" />
+							<bool name="destroy" value="False" />
+							<list name="death_reaction_table">
+							</list>
+							<uniqueid name="id" value="1073775259" />
+						</template_reference>
+					</list>
+					<uniqueid name="id" value="1073775260" />
+					<bool name="any_subaction" value="False" />
+				</template_reference>
+				<template_reference name="action" value="action\target">
+					<group name="area_info">
+						<float name="angle_left" value="0" />
+						<float name="angle_right" value="0" />
+						<enum name="area_type" value="circle" />
+						<float name="radius" value="30" />
+					</group>
+					<bool name="die_with_creator" value="True" />
+					<bool name="do_recalc_targets" value="False" />
+					<float name="duration" value="0" />
+					<bool name="entity_targets" value="True" />
+					<instance_reference name="entity_types_to_choose" value="ebps\races\soviet\buildings\md_mob\props\md_mob_logstack" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="stationary" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<enum name="unit_type" value="" />
+					<list name="subactions">
+						<template_reference name="action" value="action\make_dead">
+							<enum name="death_intensity" value="death_intensity_high" />
+							<bool name="ignore_invulnerability" value="True" />
+							<bool name="destroy" value="False" />
+							<list name="death_reaction_table">
+							</list>
+							<uniqueid name="id" value="1073775261" />
+						</template_reference>
+					</list>
+					<uniqueid name="id" value="1073775262" />
+					<bool name="any_subaction" value="False" />
+				</template_reference>
 			</list>
 			<float name="armor" value="0" />
 			<float name="rear_armor" value="0" />
@@ -73,7 +290,7 @@
 			</list>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\hit_object_ext">
-			<instance_reference name="hit_material" value="hit_material\stone" />
+			<instance_reference name="hit_material" value="hit_material\sandbag" />
 			<bool name="hit_non_neutral" value="True" />
 			<float name="hit_percentage" value="1" />
 			<bool name="pass_through" value="False" />
@@ -100,7 +317,7 @@
 		<template_reference name="exts" value="ebpextensions\marker_ext">
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\site_ext">
-			<float name="extra_build_test_footprint" value="2" />
+			<float name="extra_build_test_footprint" value="4" />
 			<bool name="require_all_cells_clear" value="True" />
 			<bool name="snap_to_terrain" value="False" />
 			<bool name="ignore_impass" value="False" />
@@ -178,6 +395,186 @@
 						</template_reference>
 					</list>
 					<uniqueid name="id" value="1073771038" />
+				</template_reference>
+				<template_reference name="action" value="action\spawn_entity">
+					<float name="duration" value="0" />
+					<instance_reference name="entity_blueprint" value="ebps\races\soviet\buildings\md_mob\props\md_mob_flag" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="permanent" value="True" />
+					<bool name="player_owned" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<uniqueid name="id" value="1073775240" />
+					<template_reference name="spawn_attached_option" value="options\none">
+					</template_reference>
+					<list name="spawned_entity_actions">
+					</list>
+					<group name="offset">
+						<float name="x" value="-5" />
+						<float name="y" value="0" />
+						<float name="z" value="13" />
+					</group>
+				</template_reference>
+				<template_reference name="action" value="action\spawn_entity">
+					<float name="duration" value="0" />
+					<instance_reference name="entity_blueprint" value="ebps\races\soviet\buildings\md_mob\props\md_mob_poster_column" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="permanent" value="True" />
+					<bool name="player_owned" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<uniqueid name="id" value="1073775241" />
+					<template_reference name="spawn_attached_option" value="options\none">
+					</template_reference>
+					<list name="spawned_entity_actions">
+					</list>
+					<group name="offset">
+						<float name="x" value="6" />
+						<float name="y" value="0" />
+						<float name="z" value="13" />
+					</group>
+				</template_reference>
+				<template_reference name="action" value="action\spawn_entity">
+					<float name="duration" value="0" />
+					<instance_reference name="entity_blueprint" value="ebps\races\soviet\buildings\md_mob\props\md_mob_sandbag" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="permanent" value="True" />
+					<bool name="player_owned" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<uniqueid name="id" value="1073775242" />
+					<template_reference name="spawn_attached_option" value="options\none">
+					</template_reference>
+					<list name="spawned_entity_actions">
+					</list>
+					<group name="offset">
+						<float name="x" value="-12" />
+						<float name="y" value="0" />
+						<float name="z" value="9" />
+					</group>
+				</template_reference>
+				<template_reference name="action" value="action\spawn_entity">
+					<float name="duration" value="0" />
+					<instance_reference name="entity_blueprint" value="ebps\races\soviet\buildings\md_mob\props\md_mob_sandbag" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="permanent" value="True" />
+					<bool name="player_owned" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<uniqueid name="id" value="1073775243" />
+					<template_reference name="spawn_attached_option" value="options\none">
+					</template_reference>
+					<list name="spawned_entity_actions">
+					</list>
+					<group name="offset">
+						<float name="x" value="12" />
+						<float name="y" value="0" />
+						<float name="z" value="9" />
+					</group>
+				</template_reference>
+				<template_reference name="action" value="action\spawn_entity">
+					<float name="duration" value="0" />
+					<instance_reference name="entity_blueprint" value="ebps\races\soviet\buildings\md_mob\props\md_mob_tent" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="permanent" value="True" />
+					<bool name="player_owned" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<uniqueid name="id" value="1073775244" />
+					<template_reference name="spawn_attached_option" value="options\none">
+					</template_reference>
+					<list name="spawned_entity_actions">
+					</list>
+					<group name="offset">
+						<float name="x" value="-15" />
+						<float name="y" value="0" />
+						<float name="z" value="-3" />
+					</group>
+				</template_reference>
+				<template_reference name="action" value="action\spawn_entity">
+					<float name="duration" value="0" />
+					<instance_reference name="entity_blueprint" value="ebps\races\soviet\buildings\md_mob\props\md_mob_tent" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="permanent" value="True" />
+					<bool name="player_owned" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<uniqueid name="id" value="1073775245" />
+					<template_reference name="spawn_attached_option" value="options\none">
+					</template_reference>
+					<list name="spawned_entity_actions">
+					</list>
+					<group name="offset">
+						<float name="x" value="15" />
+						<float name="y" value="0" />
+						<float name="z" value="-3" />
+					</group>
+				</template_reference>
+				<template_reference name="action" value="action\spawn_entity">
+					<float name="duration" value="0" />
+					<instance_reference name="entity_blueprint" value="ebps\races\soviet\buildings\md_mob\props\md_mob_crates" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="permanent" value="True" />
+					<bool name="player_owned" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<uniqueid name="id" value="1073775246" />
+					<template_reference name="spawn_attached_option" value="options\none">
+					</template_reference>
+					<list name="spawned_entity_actions">
+					</list>
+					<group name="offset">
+						<float name="x" value="-11" />
+						<float name="y" value="0" />
+						<float name="z" value="-11" />
+					</group>
+				</template_reference>
+				<template_reference name="action" value="action\spawn_entity">
+					<float name="duration" value="0" />
+					<instance_reference name="entity_blueprint" value="ebps\races\soviet\buildings\md_mob\props\md_mob_ammo_stack" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="permanent" value="True" />
+					<bool name="player_owned" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<uniqueid name="id" value="1073775247" />
+					<template_reference name="spawn_attached_option" value="options\none">
+					</template_reference>
+					<list name="spawned_entity_actions">
+					</list>
+					<group name="offset">
+						<float name="x" value="11" />
+						<float name="y" value="0" />
+						<float name="z" value="-11" />
+					</group>
+				</template_reference>
+				<template_reference name="action" value="action\spawn_entity">
+					<float name="duration" value="0" />
+					<instance_reference name="entity_blueprint" value="ebps\races\soviet\buildings\md_mob\props\md_mob_logstack" mod="489734de300f43daa2a6009a01be016a" />
+					<bool name="permanent" value="True" />
+					<bool name="player_owned" value="False" />
+					<group name="target_info">
+						<template_reference name="target_info" value="type_ability_target_type\all">
+						</template_reference>
+					</group>
+					<uniqueid name="id" value="1073775248" />
+					<template_reference name="spawn_attached_option" value="options\none">
+					</template_reference>
+					<list name="spawned_entity_actions">
+					</list>
+					<group name="offset">
+						<float name="x" value="0" />
+						<float name="y" value="0" />
+						<float name="z" value="-14" />
+					</group>
 				</template_reference>
 			</list>
 			<list name="materials">
@@ -289,14 +686,14 @@
 			<locstring name="tooltip_txt" value="0" />
 			<int name="ui_priority" value="0" />
 			<icon name="minimap_icon" value="Icons_taskbar_coh_taskbar_01_sc_icon_02" />
-			<icon name="portrait_icon_winter" value="Icons_portraits_building_common_industrial_w_portrait" />
+			<icon name="portrait_icon_winter" value="Icons_portraits_building_soviet_force_recon_w_portrait" />
 			<group name="speaker_alt">
 				<string name="code_1" value="" />
 				<string name="code_2" value="" />
 				<string name="code_3" value="" />
 			</group>
 			<float name="minimap_icon_scale" value="1" />
-			<icon name="portrait_icon_summer" value="Icons_portraits_building_common_industrial_s_portrait" />
+			<icon name="portrait_icon_summer" value="Icons_portraits_building_soviet_force_recon_s_portrait" />
 			<locstring name="brief_text" value="329" mod="489734de300f43daa2a6009a01be016a" />
 			<locstring name="extra_text" value="331" mod="489734de300f43daa2a6009a01be016a" />
 			<bool name="show_in_build_log" value="True" />
@@ -366,6 +763,7 @@
 				<instance_reference name="upgrade" value="upgrade\md\research\soviet\md_mob_reservists_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="upgrade" value="upgrade\md\research\soviet\md_mob_military_training_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="upgrade" value="upgrade\md\research\soviet\md_mob_total_mobilization_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="upgrade" value="upgrade\md\research\soviet\md_mob_mass_mobilization_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="upgrade" value="upgrade\md\research\soviet\md_mob_politruk_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="upgrade" value="upgrade\md\research\soviet\md_mob_propaganda_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="upgrade" value="upgrade\md\research\soviet\md_mob_for_the_motherland_mp" mod="489734de300f43daa2a6009a01be016a" />
@@ -386,6 +784,7 @@
 		<template_reference name="exts" value="ebpextensions\ability_ext">
 			<list name="abilities">
 				<instance_reference name="ability" value="abilities\md\soviet\md_mob_hold_at_all_costs_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="ability" value="abilities\md\soviet\md_mob_tank_conveyor_mp" mod="489734de300f43daa2a6009a01be016a" />
 			</list>
 		</template_reference>
 	</list>

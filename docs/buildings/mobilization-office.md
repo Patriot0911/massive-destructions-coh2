@@ -18,9 +18,24 @@
 | Ліміт | 1 на гравця, разом із недобудованою |
 | Де можна ставити | Своя територія з постачанням |
 | Вимога | Добудований [Apartment Block](apartment-block.md) |
-| Модель | Цегляний ангар `brick01_3x1_hangar_01`, як у [Heeres-Versuchsanstalt](heeres-versuchsanstalt.md) |
+| Модель | Казарма СРСР `armies\soviet\structures\base_building_1` (як у ванільних Barracks). Довкола — збірний пункт, див. [Збірний пункт](#збірний-пункт) |
+| Місце під будівництво | `extra_build_test_footprint` 4 (було 2), щоб декораціям вистачило місця |
 
 Основа — Heeres-Versuchsanstalt. Іконка тимчасово взята в ванільних казарм СРСР.
+
+## Збірний пункт
+
+Схема та сама, що в [Waffen-SS Kaserne](waffen-ss-kaserne.md#табір). Коли будівництво завершено, довкола казарми з'являються декорації: копії ванільних об'єктів без власника, тож укриття дають усім. Коли офіс знищено, декорації в радіусі 30 м руйнуються разом із ним.
+
+| Декорація | Модель | Зсув x, z (м) |
+|---|---|---|
+| Прапор | `armies\soviet\props\patriotic_flag` | −5, 13 |
+| Тумба з плакатами | `postercolumn_01` | 6, 13 |
+| Мішки з піском ×2 (важке укриття) | `sandbag_wall_01` | −12, 9 / 12, 9 |
+| Намети ×2 | `tent` | −15, −3 / 15, −3 |
+| Ящики | `crates_wood_l_01` | −11, −11 |
+| Штабель снарядів | `artillery_stack_m_01` | 11, −11 |
+| Колоди | `logstack_m_01` | 0, −14 |
 
 Усі дослідження належать гравцеві й лишаються після знищення будівлі. Вони діють і на наявні загони, і на нові.
 
@@ -33,6 +48,9 @@
 | 1 | Call Up the Reserves | Conscripts +1 боєць (6→7). Боєць Conscripts (і сержант) коштує ×0.85 manpower, тож підкріплення дешевше | 200 mp, 30 fuel, 60 с | — |
 | 2 | Universal Military Training | Combat Engineers 4→5, Penal Battalion 6→7. Conscripts, Engineers, Penal, Maxim і міномет наймаються за ×0.8 часу | 250 mp, 50 fuel, 75 с | рівень 1, Special Weapons Regiment |
 | 3 | Total Mobilization | Conscripts ще +1 (→8). Уся піхота підкріплюється за ×0.75 часу | 350 mp, 80 fuel, 90 с | рівень 2, Motor Pool |
+| 4 | Mass Mobilization | Розмір загонів ×2: Conscripts 8→16, Penal Battalion 7→14 (і куплені, і безкоштовні Human Wave) | 600 mp, 150 fuel, 120 с | рівень 3, Tank Depot |
+
+Mass Mobilization подвоює загони відносно розміру після рівня 3. Модифікатор `squad_size_change_modifier` у ванілі трапляється лише з `addition`, тож «×2» записано як +8 і +7, а не множенням. Наявні загони підкріплюються до нового розміру, нові з'являються повними. Combat Engineers не подвоюються навмисно, бо це будівельники, а не жива маса.
 
 Кожен боєць займає 1 одиницю ліміту армії (`personnel_pop = 1`), тож більші загони їдять ліміт. Тому лінія добре поєднується з [Apartment Block](apartment-block.md).
 
@@ -88,6 +106,23 @@
 - Та сама піхота бігає швидше (`speed_maximum ×1.2`) і швидше стріляє з основної зброї (`hardpoint_01`): пауза між пострілами ×0.75, перезарядка ×0.75.
 - Відступ для гравця вимкнено (`enable_player_issue_retreat`, як у ванільному пасиві `order227`).
 
+## Tank Conveyor
+
+Здібність будівлі, позиція 22, клавіша `X`. Доступна обом доктринам і без доктрини. Конвеєрний викид техніки для прориву або оборони.
+
+| Параметр | Значення |
+|---|---|
+| Вимога | Добудований Tank Depot |
+| Ціна | 2000 manpower, 600 палива |
+| Перезарядка | 900 с (15 хв). Стартує вже з перезарядки після будівництва офісу (`initial_recharge`), тож знесення й перебудова не обнуляє таймер |
+| Склад | 6 T-34/76, 2 T-34/85, 2 SU-85 |
+| Звідки | З краю мапи, як ванільні виклики. Їдуть до цілі з атакою по дорозі (`use_attack_move`) |
+| Ліміт армії | Не перевіряється (`minimum_pop_used = 0`). Хвиля займає 118 ліміту (10 + 14 + 15 на машину) і може вивести гравця за межу |
+
+Окремо ці 10 машин коштують 3260 manpower і 1060 палива, тож хвиля дає знижку ~40%, але раз на 15 хвилин. Поки хвиля за лімітом, нічого нового найняти не можна, доки втрати не повернуть гравця під межу.
+
+Основа — ванільний виклик Ostheer `mechanized_assault_group`.
+
 ## Як зроблено вибір доктрини
 
 Так само, як у [Heeres-Versuchsanstalt](heeres-versuchsanstalt.md#як-зроблено-вибір-доктрини): кнопка — покращення будівлі, яке додає гравцеві дослідження доктрини. Кнопка неактивна, якщо гравець уже має доктрину або друга доктрина стоїть у черзі.
@@ -106,13 +141,19 @@
 10. Штрафбат: `interval_action` у гравцевому покращенні справді повторюється кожні 120 с. Перший загін приходить одразу. Звідки він з'являється: з краю мапи чи біля будівлі, і чи йде до офісу.
 11. Штрафбат: п'ятий загін не приходить, поки живі чотири. Якщо `max_squad_cap` рахує інакше, ніж у Комісара, загонів буде 3 або 5.
 12. Штрафбат: після знищення офісу загони перестають приходити, а після будівництва нового — знову приходять.
+13. Tank Conveyor: приходять усі 10 машин, а не одна випадкова. Чи з'являються вони понад ліміт армії. Чи працює цільова здібність з будівлі (дальність ігнорується, `enable_in_building`).
+14. Tank Conveyor: новий офіс стартує з повною перезарядкою 15 хв.
+15. Mass Mobilization: загони справді мають 16 і 14 бійців, і ціна найму загону не стала вдвічі нижчою за бійця (невідомо, чи найм рахує ціну за кожного бійця). Як інтерфейс показує загін понад 10 бійців. Безкоштовний Penal перевіряє лише 8 вільного ліміту, тож може вивести за межу на 6.
+16. Збірний пункт: декорації стоять довкола казарми, а не в ній і не одна в одній. Чи прапор `patriotic_flag` показується статично (у ванілі це прапор зі здібності). Після знищення офісу декорації зникають.
+17. Офіс не плутається з ванільними Barracks: модель та сама, іконка поки теж.
 
 ## Файли
 
 - Будівля: [md_mobilization_office_mp.xml](../../instances/ebps/races/soviet/buildings/base_building/md_mobilization_office_mp.xml)
 - Дослідження й доктрини: `md_mob_*` у [instances/upgrade/md/research/soviet/](../../instances/upgrade/md/research/soviet/)
-- Здібність: [md_mob_hold_at_all_costs_mp.xml](../../instances/abilities/md/soviet/md_mob_hold_at_all_costs_mp.xml)
+- Здібності: [md_mob_hold_at_all_costs_mp.xml](../../instances/abilities/md/soviet/md_mob_hold_at_all_costs_mp.xml), [md_mob_tank_conveyor_mp.xml](../../instances/abilities/md/soviet/md_mob_tank_conveyor_mp.xml)
 - Комісар: [md_commissar_squad_mp.xml](../../instances/sbps/races/soviet/soldiers/md_mobilization_office/md_commissar_squad_mp.xml)
+- Декорації: [instances/ebps/races/soviet/buildings/md_mob/props/](../../instances/ebps/races/soviet/buildings/md_mob/props/)
 - Безкоштовний Penal: [md_penal_free_squad_mp.xml](../../instances/sbps/races/soviet/soldiers/md_mobilization_office/md_penal_free_squad_mp.xml)
 - Меню: [combat_engineer_squad_mp.xml](../../instances/sbps/races/soviet/soldiers/combat_engineer_squad/combat_engineer_squad_mp.xml)
-- Тексти: рядки 328–357, 439–440 у [english.ucs](../../locale/english/english.ucs)
+- Тексти: рядки 328–357, 439–440, 532–535 у [english.ucs](../../locale/english/english.ucs)

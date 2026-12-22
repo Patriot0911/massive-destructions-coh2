@@ -351,6 +351,9 @@
 			<list name="standard_upgrades">
 				<instance_reference name="upgrade" value="upgrade\md\research\soviet\md_apartment_1_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="upgrade" value="upgrade\md\research\soviet\md_apartment_2_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="upgrade" value="upgrade\md\research\soviet\md_apartment_communal_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="upgrade" value="upgrade\md\research\soviet\md_apartment_workshop_1_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="upgrade" value="upgrade\md\research\soviet\md_apartment_workshop_2_mp" mod="489734de300f43daa2a6009a01be016a" />
 			</list>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\demolishable_ext">
