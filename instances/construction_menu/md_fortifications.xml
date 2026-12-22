@@ -1,0 +1,12 @@
+<instance description="" template="construction_menu">
+	<group name="construction_menu_bag">
+		<int name="ui_position" value="24" />
+		<template_reference name="ui_info" value="tables\ui_info">
+			<locstring name="screen_name" value="536" mod="489734de300f43daa2a6009a01be016a" />
+			<locstring name="help_text" value="537" mod="489734de300f43daa2a6009a01be016a" />
+			<icon name="icon_name" value="Icons_commander_cmdr_west_german_heavy_fortifications" />
+			<string name="hotkey_name" value="N" />
+		</template_reference>
+	</group>
+	<uniqueid name="pbgid" value="1073775327" />
+</instance>
