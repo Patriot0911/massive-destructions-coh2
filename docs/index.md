@@ -24,6 +24,7 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 | [Mobilization Office](buildings/mobilization-office.md) | СРСР | Мобілізація (більші й швидші загони Conscripts, Engineers, Penal) і пропаганда (піхоту важче придушити). Після Tank Depot — доктрина Human Wave (кожні 2 хв безкоштовний Penal, до 4 одночасно) або Order No. 227 з Комісаром і здібністю Hold at All Costs. 1 на гравця. У розробці |
 | [Artillery Corps HQ](buildings/artillery-corps.md) | СРСР | Ендгейм-артилерія після Tank Depot: штаб ставить поруч Б-4 і МЛ-20 з розрахунками, гармати гинуть разом зі штабом. Удари до 200, вогневий вал, дим, контрбатарея лише до 150 (200 після дослідження). Ворожа далекобійна артилерія її перестрілює. Дві лінії досліджень. 1 на гравця. У розробці |
 | [OSS Headquarters](buildings/oss-headquarters.md) | США | Штаб спецпризначенців: Devil's Brigade, Jedburgh Team (лише парашутом будь-де поза ворожою базою) і Alamo Scouts. По одному загону кожного типу. Табір довкола будівлі. 1 на гравця. У розробці |
+| [Heavy Tank Battalion](buildings/heavy-tank-battalion.md) | США | Важка броня без доктрини після Major: M26 Pershing (1 одночасно; з Forward Assault Company — до 3 разом із викликом доктрини), T26E4 Super Pershing (1, ветеранство 2), Easy Eight. Applied Armor і HVAP для всіх Shermans. 1 на гравця. У розробці |
 
 ## Дослідження
 
