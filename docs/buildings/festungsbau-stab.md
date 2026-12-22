@@ -4,8 +4,6 @@
 
 Штаб фортифікаційних робіт Ostheer. Не дає загонів чи техніки. Дослідження відкривають Pioneers бетонні укріплення, а наприкінці гри на самій будівлі з'являється удар залізничної гармати.
 
-> **Тестові ціни (2026-12-22).** Зараз у XML стоять ціни для перевірки механіки: усе за 1 manpower (гармата — 1 munition), без палива; будівля й башта будуються 5 с, стіна й зуби 2 с, дослідження 5 с, перезарядження гармати 20 с. Вимоги Battle Phase лишилися. Реальні ціни — у таблицях нижче; повернути їх перед релізом.
-
 > **Стан: у розробці, у грі не перевірено.** План: [todos/festungsbau_stab.md](../../todos/festungsbau_stab.md).
 
 ## Параметри
@@ -85,6 +83,20 @@
 
 Основа — командирський бетонний дот Ostheer `concrete_bunker_commander_mp` без гарнізону. Модель — ванільна `PantherTurm` з декорацій мап.
 
+#### Blind Fire
+
+Кнопка на башті: стрільба наосліп по точці, яку вказує гравець, зокрема в туман війни.
+
+| Параметр | Значення |
+|---|---|
+| Ціна | 25 munitions |
+| Перезарядження | 45 с |
+| Дальність | 10–60 |
+| Залп | 6 фугасних снарядів із розкидом довкола точки |
+| Снаряд | Як фугасний обстріл SU-76: 80 шкоди, радіус 6, пробиття 80 |
+
+Зброя обстрілу стоїть у другому слоті башти й сама не стріляє (`enable_auto_target_search False`), лише за кнопкою. Дія — `artillery_attack` по слоту 2, як у британського Centaur. Зброя — клон ванільної `su76_zis-3sh_gun_barrage_mp` з дальністю 10–60 замість 15–80.
+
 ## Удар залізничної гармати
 
 Кнопка на будівлі після Festungsartillerie.
@@ -110,7 +122,8 @@
 7. Драконячі зуби не проходить жодна техніка, зокрема Tiger і King Tiger.
 8. Башта Panther стріляє сама. Окремо: чи повертається башта на моделі.
 9. Четверту башту збудувати не можна.
-10. Удар неможливий у тумані війни й по сектору штабу; після знищення й відбудови будівлі перезарядження починається спочатку.
+10. Blind Fire стріляє по точці в тумані війни, а друга зброя башти сама по ворогах не стріляє.
+11. Удар неможливий у тумані війни й по сектору штабу; після знищення й відбудови будівлі перезарядження починається спочатку.
 
 ## Інтерфейс
 
@@ -127,6 +140,7 @@
 | Panzerstellung | Panther | — | — |
 | Festungsartillerie | Залізнична гармата (Victory Strike) | — | — |
 | Удар залізничної гармати | Dora (командир Ostheer) | — | `R` |
+| Blind Fire (башта) | Гаубичний обстріл Ostheer | — | `B` |
 
 ## Файли
 
@@ -134,5 +148,6 @@
 - Дослідження: `md_fest_*` у [instances/upgrade/md/research/german/](../../instances/upgrade/md/research/german/)
 - Стіна, зуби, башта: [md_concrete_wall_mp.xml](../../instances/ebps/races/german/buildings/defensive_structure/md_concrete_wall_mp.xml), [md_dragon_teeth_mp.xml](../../instances/ebps/races/german/buildings/defensive_structure/md_dragon_teeth_mp.xml), [md_pantherturm_mp.xml](../../instances/ebps/races/german/buildings/defensive_structure/md_pantherturm_mp.xml)
 - Удар: [md_fest_railway_gun_mp.xml](../../instances/abilities/md/german/md_fest_railway_gun_mp.xml)
+- Blind Fire: [md_pantherturm_blind_fire_mp.xml](../../instances/abilities/md/german/md_pantherturm_blind_fire_mp.xml), зброя [md_pantherturm_blind_fire_mp.xml](../../instances/weapon/md/german/md_pantherturm_blind_fire_mp.xml)
 - Меню: [md_fortifications.xml](../../instances/construction_menu/md_fortifications.xml), [pioneer_squad_mp.xml](../../instances/sbps/races/german/soldiers/pioneer_squad/pioneer_squad_mp.xml)
-- Тексти: рядки 536–565 у [english.ucs](../../locale/english/english.ucs); також використано 310, 312, 319, 326
+- Тексти: рядки 536–567 у [english.ucs](../../locale/english/english.ucs); також використано 310, 312, 319, 326

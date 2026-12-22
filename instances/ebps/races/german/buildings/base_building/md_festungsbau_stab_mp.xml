@@ -202,12 +202,12 @@
 				<group name="cost">
 					<float name="action" value="0" />
 					<float name="command" value="0" />
-					<float name="fuel" value="0" />
-					<float name="manpower" value="1" />
+					<float name="fuel" value="60" />
+					<float name="manpower" value="300" />
 					<float name="munition" value="0" />
 					<float name="popcap" value="0" />
 				</group>
-				<float name="time_seconds" value="5" />
+				<float name="time_seconds" value="75" />
 			</group>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\impass_ext">
