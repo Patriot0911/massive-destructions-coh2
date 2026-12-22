@@ -413,8 +413,8 @@
 				</template_reference>
 				<template_reference name="required" value="requirements\required_squad">
 					<enum name="reason" value="usage" />
-					<locstring name="ui_name" value="209" mod="489734de300f43daa2a6009a01be016a" />
-					<float name="max_squad_cap" value="1" />
+					<locstring name="ui_name" value="514" mod="489734de300f43daa2a6009a01be016a" />
+					<float name="max_squad_cap" value="2" />
 					<instance_reference name="squad_name" value="sbps\races\west_german\soldiers\md_ss\md_ss_gastruppe_squad_mp" mod="489734de300f43daa2a6009a01be016a" />
 				</template_reference>
 			</list>
