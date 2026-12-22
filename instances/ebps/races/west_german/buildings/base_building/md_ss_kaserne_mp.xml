@@ -424,7 +424,10 @@
 							<float name="value" value="0.5" />
 							<instance_reference name="tooltip" value="modifier_tooltip\received_damage_modifier" />
 						</template_reference>
-						<template_reference name="action" value="action\spawn_entity">
+					</list>
+					<uniqueid name="id" value="1073770814" />
+				</template_reference>
+				<template_reference name="action" value="action\spawn_entity">
 					<float name="duration" value="0" />
 					<instance_reference name="entity_blueprint" value="ebps\races\west_german\buildings\md_ss\props\md_ss_sandbag_01" mod="489734de300f43daa2a6009a01be016a" />
 					<bool name="permanent" value="True" />
@@ -583,9 +586,6 @@
 						<float name="y" value="0" />
 						<float name="z" value="12" />
 					</group>
-				</template_reference>
-			</list>
-					<uniqueid name="id" value="1073770814" />
 				</template_reference>
 			</list>
 			<list name="materials">
