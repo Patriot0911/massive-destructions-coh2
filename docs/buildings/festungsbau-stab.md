@@ -2,7 +2,7 @@
 
 [← До переліку нововведень](../index.md)
 
-Штаб фортифікаційних робіт Ostheer. Не дає загонів чи техніки. Дослідження відкривають Pioneers бетонні укріплення, а наприкінці гри на самій будівлі з'являється удар залізничної гармати.
+Штаб фортифікаційних робіт Ostheer. Тут наймають [Festungspioniere](../units/festungspioniere.md), фортифікаційних саперів. Дослідження відкривають їм бетонні укріплення, а наприкінці гри на самій будівлі з'являється удар залізничної гармати.
 
 > **Стан: у розробці, у грі не перевірено.** План: [todos/festungsbau_stab.md](../../todos/festungsbau_stab.md).
 
@@ -21,19 +21,25 @@
 
 Основа — [Heeres-Versuchsanstalt](heeres-versuchsanstalt.md).
 
+## Загін
+
+| Поз. | Загін | Ціна | Ліміт |
+|---|---|---|---|
+| 11 | [Festungspioniere](../units/festungspioniere.md) | 240 manpower | 2 одночасно |
+
 ## Дослідження
 
 Панель покращень будівлі. Дослідження належать гравцеві й лишаються після знищення будівлі.
 
 | Поз. | Дослідження | Відкриває | Ціна, час | Вимога |
 |---|---|---|---|---|
-| 1 | Betonbau | Бетонні стіни й драконячі зуби | 150 mp, 30 fuel, 45 с | — |
-| 2 | Panzerstellung | Башту Panther | 200 mp, 60 fuel, 60 с | Betonbau, Battle Phase 3 |
+| 1 | Betonbau | Бетонні стіни й драконячі зуби для Festungspioniere | 150 mp, 30 fuel, 45 с | — |
+| 2 | Panzerstellung | Башту Panther для Festungspioniere | 200 mp, 60 fuel, 60 с | Betonbau, Battle Phase 3 |
 | 3 | Festungsartillerie | Удар залізничної гармати | 250 mp, 80 fuel, 90 с | Battle Phase 4 |
 
 ## Укріплення
 
-Нове меню Pioneers **Fortifications**, позиція 24, клавіша `N`. Без досліджень кнопки неактивні.
+Меню оборонних споруд [Festungspioniere](../units/festungspioniere.md): клітинки 31–33. Без досліджень кнопки неактивні. Pioneers ці укріплення не будують.
 
 ### Бетонна стіна
 
@@ -114,7 +120,7 @@
 ## Що перевірити в грі
 
 1. Будівлю не можна поставити до Battle Phase 2, і друга не будується.
-2. Меню Fortifications з'являється в Pioneers і не перекриває інших кнопок.
+2. Festungspioniere наймаються тут, у меню оборонних споруд є бетонні укріплення, а в Pioneers окремого меню немає.
 3. Стіна ставиться лінією й секції стикуються без щілин.
 4. Піхота не перелазить стіну й не стріляє крізь неї (і свої теж); Panzer IV проламує, 251 і M3 ні.
 5. Стрілецька зброя й кулемети не шкодять стіні та зубам, гранати й вибухівка шкодять.
@@ -131,7 +137,7 @@
 
 | Що | Іконка | Портрет, символ на мапі | Клавіша |
 |---|---|---|---|
-| Меню Fortifications | Heavy Fortifications (командир OKW) | — | `N` |
+| Меню Build Defensive Structures | Heavy Fortifications (командир OKW) | — | `B` |
 | Festungsbau-Stab | Бетонний бункер з MG | Бетонний бункер | `G` |
 | Бетонна стіна | Бетонна загорода бульдозера США | Та сама загорода | `W` |
 | Драконячі зуби | Протитанкові загородження Ostheer | Ті самі | `D` |
@@ -149,5 +155,5 @@
 - Стіна, зуби, башта: [md_concrete_wall_mp.xml](../../instances/ebps/races/german/buildings/defensive_structure/md_concrete_wall_mp.xml), [md_dragon_teeth_mp.xml](../../instances/ebps/races/german/buildings/defensive_structure/md_dragon_teeth_mp.xml), [md_pantherturm_mp.xml](../../instances/ebps/races/german/buildings/defensive_structure/md_pantherturm_mp.xml)
 - Удар: [md_fest_railway_gun_mp.xml](../../instances/abilities/md/german/md_fest_railway_gun_mp.xml)
 - Blind Fire: [md_pantherturm_blind_fire_mp.xml](../../instances/abilities/md/german/md_pantherturm_blind_fire_mp.xml), зброя [md_pantherturm_blind_fire_mp.xml](../../instances/weapon/md/german/md_pantherturm_blind_fire_mp.xml)
-- Меню: [md_fortifications.xml](../../instances/construction_menu/md_fortifications.xml), [pioneer_squad_mp.xml](../../instances/sbps/races/german/soldiers/pioneer_squad/pioneer_squad_mp.xml)
-- Тексти: рядки 536–567 у [english.ucs](../../locale/english/english.ucs); також використано 310, 312, 319, 326
+- Загін і меню: [festungspioniere.md](../units/festungspioniere.md)
+- Тексти: рядки 536–567 і 602–606 у [english.ucs](../../locale/english/english.ucs); також використано 310, 312, 319, 326

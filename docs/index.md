@@ -24,7 +24,7 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 | [Mobilization Office](buildings/mobilization-office.md) | СРСР | Мобілізація (більші й швидші загони Conscripts, Engineers, Penal; після Tank Depot — Mass Mobilization, загони Conscripts і Penal ×2) і пропаганда (піхоту важче придушити). Після Tank Depot — доктрина Human Wave (кожні 2 хв безкоштовний Penal, до 4 одночасно) або Order No. 227 з Комісаром і здібністю Hold at All Costs. Після Tank Depot — Tank Conveyor: 10 танків з краю мапи раз на 15 хв за 2000 mp і 600 палива. 1 на гравця. У розробці |
 | [Artillery Corps HQ](buildings/artillery-corps.md) | СРСР | Ендгейм-артилерія після Tank Depot: штаб ставить поруч Б-4 і МЛ-20 з розрахунками, гармати гинуть разом зі штабом. Удари до 200, вогневий вал, дим, контрбатарея лише до 150 (200 після дослідження). Ворожа далекобійна артилерія її перестрілює. Дві лінії досліджень. 1 на гравця. У розробці |
 | [OSS Headquarters](buildings/oss-headquarters.md) | США | Штаб спецпризначенців: Devil's Brigade, Jedburgh Team (лише парашутом будь-де поза ворожою базою) і Alamo Scouts. По одному загону кожного типу. Табір довкола будівлі. 1 на гравця. У розробці |
-| [Festungsbau-Stab](buildings/festungsbau-stab.md) | Ostheer | Бетонні укріплення для Pioneers: стіни по 40 mp за секцію (піхота не проходить і не стріляє крізь них, середні й важкі танки проламують, вибухи руйнують), драконячі зуби проти будь-якої техніки, до 3 башт Panther без екіпажу з кнопкою Blind Fire (6 фугасних пострілів по точці, зокрема в туман). Після Battle Phase 4 — удар 80-см залізничної гармати з будівлі по видимій цілі (300 munitions, раз на 5 хв). 1 на гравця. У розробці |
+| [Festungsbau-Stab](buildings/festungsbau-stab.md) | Ostheer | Найм Festungspioniere (до 2 загонів) і бетонні укріплення для них: стіни по 40 mp за секцію (піхота не проходить і не стріляє крізь них, середні й важкі танки проламують, вибухи руйнують), драконячі зуби проти будь-якої техніки, до 3 башт Panther без екіпажу з кнопкою Blind Fire (6 фугасних пострілів по точці, зокрема в туман). Після Battle Phase 4 — удар 80-см залізничної гармати з будівлі по видимій цілі (300 munitions, раз на 5 хв). 1 на гравця. У розробці |
 | [Führerreserve](buildings/fuhrerreserve.md) | OKW | Командні загони за munitions: Kampfgruppenführer (піхота), Panzerführer (техніка), Abteilungsführer (розрахунки) — офіцер і 2 охоронці з аурою 35 м і власною здібністю; Kommandierender General ходить сам і посилює все (аура 40 м). По одному загону кожного. Смерть офіцера — дебаф усій армії на 60 с, генерала — значно сильніший на 120 с. 1 на гравця. У розробці |
 | [Heavy Tank Battalion](buildings/heavy-tank-battalion.md) | США | Важка броня без доктрини після Major: M26 Pershing (1 одночасно; з Forward Assault Company — до 3 разом із викликом доктрини), T26E4 Super Pershing (1, ветеранство 2), Easy Eight. Applied Armor і HVAP для всіх Shermans. 1 на гравця. У розробці |
 
@@ -34,6 +34,12 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 |---|---|---|
 | [Reduce upkeep cost I–III](research/logistics.md) | Logistics Hub | Зменшує витрати на утримання армії |
 | [Increasing Manpower income I–III](research/manpower.md) | Logistics Hub | +75, +100 і +150 manpower за хвилину |
+
+## Піхота
+
+| Нововведення | Фракції | Коротко |
+|---|---|---|
+| [Festungspioniere](units/festungspioniere.md) | Ostheer | Фортифікаційні сапери з Festungsbau-Stab: власне меню оборонних споруд (базові споруди Pioneers, Observation Tower і бетонні укріплення Stab), будівництво ×1.5 без штрафу до отримуваної точності, вбудований міношукач, ремонт. 240 mp, до 2 загонів. У розробці |
 
 ## Техніка
 
