@@ -4,7 +4,7 @@
 
 Спільне ендгейм-дослідження в HQ кожної фракції. Відкриває найсерйознішу зброю фракції: атомну бомбу США, килимове бомбардування Ostheer і Tank Conveyor СРСР. Без нього ці кнопки неактивні з підказкою «Requires Total War.»
 
-> **Стан: у розробці, у грі не перевірено.** Британія й OKW поки мають дослідження без ефекту: їхню ендгейм-зброю ще не зроблено, але на неї вже є місце.
+> **Стан: у розробці, у грі не перевірено.** OKW поки має дослідження без ефекту: його ендгейм-зброю ще не зроблено, але на неї вже є місце.
 
 ## Параметри
 
@@ -28,7 +28,7 @@
 | США | `rifle_command_mp` | 2 | Викликано Major | [Атомна бомба](../buildings/research-center.md#атомна-бомба). Trinity Test теж потрібне |
 | Ostheer | `german_hq_mp` | 2 | Battle Phase 4 | [Килимове бомбардування](../buildings/luftwaffe-station.md#килимове-бомбардування). Замінило вимогу Battle Phase 4, бо саме дослідження її потребує |
 | СРСР | `hq_mp` | 5 | Добудований Tank Depot | [Tank Conveyor](../buildings/mobilization-office.md#tank-conveyor). Tank Depot для здібності теж лишається |
-| Британія | `british_hq_truck_mp` | 4 | Добудований Company Command Post (`british_building_2_mp`) | Поки нічого |
+| Британія | `british_hq_truck_mp` | 4 | Добудований Company Command Post (`british_building_2_mp`) | Лінкори в [Naval Headquarters](../buildings/naval-headquarters.md): дослідження Assign Battleship і удар Battleship Broadside |
 | OKW | `west_german_hq_mp` | 1 | Schwerer Panzer HQ (`building_3`) | Поки нічого. Це перше дослідження в HQ OKW: у ванілі панель покращень штабу порожня |
 
 ## Таймери не змінено

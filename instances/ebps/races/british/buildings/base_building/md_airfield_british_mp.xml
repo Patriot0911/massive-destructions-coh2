@@ -203,11 +203,11 @@
 					<float name="action" value="0" />
 					<float name="command" value="0" />
 					<float name="fuel" value="0" />
-					<float name="manpower" value="130" />
+					<float name="manpower" value="1" /><!-- TEST: release value 130 -->
 					<float name="munition" value="0" />
 					<float name="popcap" value="0" />
 				</group>
-				<float name="time_seconds" value="50" />
+				<float name="time_seconds" value="5" /><!-- TEST: release value 50 -->
 			</group>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\impass_ext">
@@ -316,6 +316,7 @@
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\requirement_ext">
 			<list name="requirement_table">
+				<!-- TEST: requirement disabled, restore for release
 				<template_reference name="required" value="requirements\required_not">
 					<enum name="reason" value="usage" />
 					<locstring name="ui_name" value="132" mod="489734de300f43daa2a6009a01be016a" />
@@ -330,6 +331,7 @@
 						</template_reference>
 					</list>
 				</template_reference>
+				-->
 			</list>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\ability_ext">
@@ -341,6 +343,7 @@
 				<instance_reference name="ability" value="abilities\md\air\md_air_glider_raiders_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="ability" value="abilities\md\air\md_air_glider_tank_hunters_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="ability" value="abilities\md\air\md_air_tallboy_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="ability" value="abilities\md\air\md_air_photo_recon_uk_mp" mod="489734de300f43daa2a6009a01be016a" />
 			</list>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\upgrade_ext">
@@ -351,6 +354,7 @@
 				<instance_reference name="upgrade" value="upgrade\md\air\research\md_air_ops_2_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="upgrade" value="upgrade\md\air\research\md_commando_raiders_building_mp" mod="489734de300f43daa2a6009a01be016a" />
 				<instance_reference name="upgrade" value="upgrade\md\air\research\md_commando_tank_hunters_building_mp" mod="489734de300f43daa2a6009a01be016a" />
+				<instance_reference name="upgrade" value="upgrade\md\air\research\md_air_photo_recon_mp" mod="489734de300f43daa2a6009a01be016a" />
 			</list>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\demolishable_ext">

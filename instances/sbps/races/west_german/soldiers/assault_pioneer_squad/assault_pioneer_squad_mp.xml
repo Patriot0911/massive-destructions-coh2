@@ -1103,6 +1103,16 @@
 							<instance_reference name="ebp" value="ebps\races\west_german\buildings\base_building\md_fuhrerreserve_mp" mod="489734de300f43daa2a6009a01be016a" />
 							<int name="ui_position" value="14" />
 						</group>
+						<!-- TEST: remove for release -->
+						<group name="construction_item">
+							<instance_reference name="ebp" value="ebps\races\british\buildings\base_building\md_naval_hq_british_mp" mod="489734de300f43daa2a6009a01be016a" />
+							<int name="ui_position" value="21" />
+						</group>
+						<!-- TEST: remove for release -->
+						<group name="construction_item">
+							<instance_reference name="ebp" value="ebps\races\british\buildings\base_building\md_airfield_british_mp" mod="489734de300f43daa2a6009a01be016a" />
+							<int name="ui_position" value="22" />
+						</group>
 					</list>
 					<enum name="construction_type" value="tp_construction_soviet_engineer" />
 				</group>

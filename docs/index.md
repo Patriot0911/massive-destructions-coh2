@@ -19,6 +19,7 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 | [Flak Emplacement](buildings/flak-emplacement.md) | OKW | Статична зенітка з дальністю 45, як у мобільного ППО. До 3 на гравця. У розробці |
 | [Manhattan Research Center](buildings/research-center.md) | США | Манхеттенський проєкт: 4 дорогі дослідження й [Total War](research/total-war.md) відкривають атомну бомбу (радіус 40, 3600 шкоди). Silverplate (одноразове) робить бомбардувальник недосяжним для ППО. 1 на гравця. У розробці |
 | [Forward Operating Base](buildings/forward-operating-base.md) | Британія | Передова база поза сектором штабу: найм піхоти й [RE Field Company](units/re-field-company.md), поповнення, одна спеціалізація (дохід, лікування й відступ або ремонт). Дохід лише при зв'язку зі штабом. 2 на гравця, 5 ліміту армії. У розробці |
+| [Naval Headquarters](buildings/naval-headquarters.md) | Британія | Обстріли кораблів з-за мапи: есмінці, крейсери, а після [Total War](research/total-war.md) лінкори. Кожен призначений корабель (до 3 / 2 / 2) додає власний залп до удару свого класу за ту саму ціну. Наймає [Royal Marines](units/royal-marines.md). 1 на гравця. У розробці |
 | [Waffen-SS Kaserne](buildings/waffen-ss-kaserne.md) | OKW | Еліта для кінця гри: дослідження відкривають 3 SS-загони й SS Panther без обмеження кількості. Три рівні SS-Ausbildung роблять їх сильнішими й дешевшими (до −20% ціни). Газові Goliath і газові війська з імунітетом. 1 на гравця. У розробці |
 | [Heeres-Versuchsanstalt](buildings/heeres-versuchsanstalt.md) | Ostheer | Дослідження вишколу окремих загонів піхоти. Після Battle Phase 4 — одна з двох доктрин: піхота з'являється ветеранами або танки отримують бонуси й дим. 1 на гравця. У розробці |
 | [Mobilization Office](buildings/mobilization-office.md) | СРСР | Мобілізація (більші й швидші загони Conscripts, Engineers, Penal; після Tank Depot — Mass Mobilization, загони Conscripts і Penal ×2) і пропаганда (піхоту важче придушити). Після Tank Depot — доктрина Human Wave (кожні 2 хв безкоштовний Penal, до 4 одночасно) або Order No. 227 з Комісаром і здібністю Hold at All Costs. Після [Total War](research/total-war.md) — Tank Conveyor: 10 танків з краю мапи раз на 15 хв за 2000 mp і 600 палива. 1 на гравця. У розробці |
@@ -34,7 +35,7 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 |---|---|---|
 | [Reduce upkeep cost I–III](research/logistics.md) | Logistics Hub | Зменшує витрати на утримання армії |
 | [Increasing Manpower income I–III](research/manpower.md) | Logistics Hub | +75, +100 і +150 manpower за хвилину |
-| [Total War](research/total-war.md) | HQ усіх фракцій | Ендгейм-ключ: 400 mp, 150 fuel, лише на найвищому тірі. Відкриває атомну бомбу США, килимове бомбардування Ostheer і Tank Conveyor СРСР. Британії й OKW поки нічого не дає. У розробці |
+| [Total War](research/total-war.md) | HQ усіх фракцій | Ендгейм-ключ: 400 mp, 150 fuel, лише на найвищому тірі. Відкриває атомну бомбу США, килимове бомбардування Ostheer і Tank Conveyor СРСР і лінкори Британії. OKW поки нічого не дає. У розробці |
 
 ## Піхота
 
@@ -42,6 +43,7 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 |---|---|---|
 | [Festungspioniere](units/festungspioniere.md) | Ostheer | Фортифікаційні сапери з Festungsbau-Stab: власне меню оборонних споруд (базові споруди Pioneers, Observation Tower і бетонні укріплення Stab), будівництво ×1.5 і на 30% дешевше, без штрафу до отримуваної точності, вбудований міношукач, ремонт. 240 mp, до 2 загонів. У розробці |
 | [RE Field Company](units/re-field-company.md) | Британія | Фортифікаційні сапери, наймаються лише у FOB: мішки з піском та протитанкові їжаки, а також міни, дріт, мінометна позиція, Bofors і 17-pounder на 30% дешевше й у 1.5 раза швидше, ніж у Sappers, без штрафу під час будівництва, вбудований міношукач. 250 mp, до 2 загонів. У розробці |
+| [Royal Marine Commandos](units/royal-marines.md) | Британія | Елітна штурмова піхота з Naval Headquarters після дослідження: 4 Thompson і Bren, 100 здоров'я на бійця, власний виклик залпу есмінця. 450 mp, до 2 загонів. У розробці |
 
 ## Техніка
 
