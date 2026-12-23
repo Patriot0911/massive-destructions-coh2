@@ -60,7 +60,7 @@ Build Support Structures — окрема вкладка для будівель
 | 12 | Leaflet Raid: ворожа піхота отримує більше влучань | 80 mu | 90 с | — |
 | 13 | Обстріл і ракети Typhoon | 200 mu | 240 с | Air Operations I |
 | 21 | Планер із Commandos; Raiders ★★ або PIAT ★ після доктрини | 390 mp | 60 с | Air Operations I |
-| 24 | Tallboy: 1200 шкоди, радіус 16, без розкиду | 300 mu | 240 с | Air Operations II |
+| 24 | Tallboy: 1200 шкоди, радіус 16, без розкиду. По [Anti-Tank Bunker](at-bunker.md#як-бункер-переживає-обстріл) ×2.5 | 300 mu | 240 с | Air Operations II |
 
 ## Що перевірити в грі
 

@@ -410,6 +410,7 @@
 			<list name="standard_upgrades">
 				<instance_reference name="upgrade" value="upgrade\aef\research\rifle_command_grenade_mp" />
 				<instance_reference name="upgrade" value="upgrade\aef\research\weapon_rack_upgrade_mp" />
+				<instance_reference name="upgrade" value="upgrade\md\research\aef\md_total_war_aef_mp" mod="489734de300f43daa2a6009a01be016a" />
 			</list>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\action_apply_ext">

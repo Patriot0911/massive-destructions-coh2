@@ -806,7 +806,7 @@
 					<instance_reference name="construction_menu" value="construction_menu\md_fortifications" mod="489734de300f43daa2a6009a01be016a" />
 					<list name="construction_items">
 						<group name="construction_item">
-							<instance_reference name="ebp" value="ebps\races\german\buildings\defensive_structure\bunker\bunker_mp" />
+							<instance_reference name="ebp" value="ebps\races\german\buildings\defensive_structure\bunker\md_fest_bunker_mp" mod="489734de300f43daa2a6009a01be016a" />
 							<int name="ui_position" value="11" />
 						</group>
 						<group name="construction_item">
@@ -814,11 +814,11 @@
 							<int name="ui_position" value="12" />
 						</group>
 						<group name="construction_item">
-							<instance_reference name="ebp" value="ebps\races\german\buildings\defensive_structure\teller_mine_mp" />
+							<instance_reference name="ebp" value="ebps\races\german\buildings\defensive_structure\md_fest_teller_mine_mp" mod="489734de300f43daa2a6009a01be016a" />
 							<int name="ui_position" value="13" />
 						</group>
 						<group name="construction_item">
-							<instance_reference name="ebp" value="ebps\races\german\buildings\defensive_structure\mine_field_mp" />
+							<instance_reference name="ebp" value="ebps\races\german\buildings\defensive_structure\md_fest_mine_field_mp" mod="489734de300f43daa2a6009a01be016a" />
 							<int name="ui_position" value="14" />
 						</group>
 						<group name="construction_item">
@@ -830,7 +830,7 @@
 							<int name="ui_position" value="22" />
 						</group>
 						<group name="construction_item">
-							<instance_reference name="ebp" value="ebps\races\buildings\defensive_structures\md_observation_tower_mp" mod="489734de300f43daa2a6009a01be016a" />
+							<instance_reference name="ebp" value="ebps\races\german\buildings\defensive_structure\md_fest_observation_tower_mp" mod="489734de300f43daa2a6009a01be016a" />
 							<int name="ui_position" value="23" />
 						</group>
 						<group name="construction_item">

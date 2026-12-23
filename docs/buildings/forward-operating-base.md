@@ -55,11 +55,9 @@
 |---|---|---|---|---|
 | 11 | Infantry Section | як у штабі | — | Завжди. Найм лише при з'єднанні зі штабом |
 | 12 | Sappers | як у штабі | — | Завжди. Найм лише при з'єднанні зі штабом |
-| 13 | Weapon Rack | 60 mp, 25 mu | 20 с | Завжди. Потрібне ванільне дослідження стійок у штабі |
+| 13 | [RE Field Company](../units/re-field-company.md) | 250 mp | — | Завжди. Найм лише при з'єднанні зі штабом. До 2 загонів |
 | 14 | Defensive Position | 150 mp, 50 mu | 40 с | Завжди. Ваша піхота в радіусі 25 отримує +25% броні |
 | 21 | Supply Depot | 150 mp, 25 mu | 45 с | Logistics: +30 manpower за хвилину |
-| 21 | Field Hospital | 60 mu | 25 с | Medical: 3 медики лікують піхоту поза боєм у радіусі 20 |
-| 21 | REME Workshop | 150 mp, 25 fuel, 30 mu | 30 с | Engineering: 3 ремонтні сапери лагодять техніку поза боєм у радіусі 20 |
 | 22 | Ammunition Dump | 200 mp, 20 fuel | 45 с | Logistics: +8 munitions за хвилину |
 | 22 | Forward Retreat Point | 150 mp, 30 mu | 30 с | Medical: відкриває перемикач точки відступу |
 | 23 | 25-pounder Emplacement | 250 mp, 25 fuel, 60 mu | 90 с | Artillery, модуль |
@@ -110,13 +108,27 @@ Fuel Dump і Casualty Clearing Station зроблено на основі рад
 | Спеціалізація | Що відкриває |
 |---|---|
 | Logistics | Supply Depot, Ammunition Dump (обидва можна взяти), Fuel Dump |
-| Medical | Field Hospital, Forward Retreat Point (обидва можна взяти), Casualty Clearing Station |
-| Engineering | REME Workshop, Field Repair Station. Бонус: модулі цієї бази (Mortar, Bofors, Field Repair Station) коштують на 50% менше амуніції |
+| Medical | Forward Retreat Point, Casualty Clearing Station |
+| Engineering | Field Repair Station. Бонус: модулі цієї бази (Mortar, Bofors, Field Repair Station) коштують на 50% менше амуніції |
 | Artillery | 25-pounder Emplacement; Coordinated Fire: усі ваші 25-фунтовки стріляють по точці в радіусі 120 від бази. Здібність ванільного Forward HQ (`qf_25lb_coordinated_fire_order_fwd_hq_mp`) |. Бонус: мінометна позиція в радіусі 35 від бази Artillery має +25% дальності автоматичного вогню й загороджувальних обстрілів (димових теж)
 | Anti-Tank | 17-pounder Emplacement; Lay Minefield: 6 протипіхотних мін кільцем і 2 протитанкові в центрі точки в радіусі 30 від бази, як у [Universal Carrier](../abilities/carrier-minefield.md) |. Бонус: ворожа техніка в радіусі 30 від бази рухається на 20% повільніше (аура `md_fob_at_slow_aura_mp`, у техніки з'являється значок «Anti-Tank Defences»)
 | Infantry | Vickers MG Nest. Бонус: база поповнює загони в радіусі 35 замість 20 |
 
-Weapon Rack, Defensive Position, Mortar Emplacement і Bofors доступні будь-якій базі. Усі пункти плану зроблено. Нотатки: [todos/fob_modules.md](../../todos/fob_modules.md).
+Стійки зброї, Defensive Position, Mortar Emplacement і Bofors доступні будь-якій базі.
+
+## Стійки зброї
+
+Стійки Bren і PIAT з'являються біля бази самі, щойно база пройшла перевірку відстані, а гравець має ванільне дослідження стійок у штабі (`weapon_rack_unlock_mp`, 150 mp, 15 fuel). Дослідження в штабі видає стійки всім базам одразу, і ті, що з'являться пізніше, теж їх отримують. До 2026-12-23 кожна база мала ще й власну кнопку Weapon Rack за 60 mp і 25 mu. Стійки без дослідження в штабі однаково не працюють: ванільна стійка дає зброю лише з ним, тож гравець платив двічі.
+
+## Що прибрано 2026-12-23
+
+| Що | Чому |
+|---|---|
+| Кнопка Weapon Rack | Дублювала дослідження стійок у штабі, див. вище |
+| REME Workshop (Engineering) | Робив те саме, що модуль Field Repair Station, але слабше: 3 ремонтники в радіусі 20 проти 4 у радіусі 40 |
+| Field Hospital (Medical) | Перетинався з модулем Casualty Clearing Station. CCS лікує й у бою, тож лишилася вона. Разом із Field Hospital прибрано вбудованих медиків бази (`repair_station_ext`), яких він вмикав |
+
+Позиція 21 у Medical і Engineering тепер вільна. Усі пункти плану зроблено. Нотатки: [todos/fob_modules.md](../../todos/fob_modules.md).
 
 ## Дохід лише при зв'язку зі штабом
 
@@ -138,10 +150,10 @@ Weapon Rack, Defensive Position, Mortar Emplacement і Bofors доступні �
    - після вибору (і вже коли вибір у черзі) інші 5 кнопок зникають;
    - на 21–24 з'являються лише кнопки вибраної спеціалізації, нічого не накладається;
    - друга база може вибрати іншу спеціалізацію.
-8. Field Hospital: з'являються медики й лікують піхоту.
-9. REME Workshop: з'являються ремонтні сапери й лагодять техніку.
+8. Стійки зброї: без дослідження в штабі їх немає; після нього з'являються біля всіх баз, у тому числі збудованих пізніше.
+9. RE Field Company наймається на позиції 13 і виходить із бази; третій загін не наймається.
 10. Forward Retreat Point: з'являється перемикач, і загони відступають до бази.
-11. Weapon Rack: стійки стоять на місці, не заходять у модель (зміщення 6/±4), зброю можна взяти.
+11. Стійки стоять на місці, не заходять у модель (зміщення 6/±4), зброю можна взяти.
 12. Defensive Position: піхота поруч отримує бонус.
 13. Demolish: вибух через 10 с, повертається 150 manpower, повторне натискання скасовує.
 14. Infantry Section і Sappers виходять із бази й не застрягають.

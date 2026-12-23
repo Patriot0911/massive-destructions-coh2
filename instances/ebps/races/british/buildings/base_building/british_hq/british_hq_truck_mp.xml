@@ -444,6 +444,7 @@
 				<instance_reference name="upgrade" value="upgrade\british\research\tommy_mills_bomb_mp" />
 				<instance_reference name="upgrade" value="upgrade\british\research\tech_structure_1_mp" />
 				<instance_reference name="upgrade" value="upgrade\british\research\tech_structure_2_mp" />
+				<instance_reference name="upgrade" value="upgrade\md\research\british\md_total_war_british_mp" mod="489734de300f43daa2a6009a01be016a" />
 			</list>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\repair_station_ext">

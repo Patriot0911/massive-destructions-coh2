@@ -272,6 +272,14 @@
 			</template_reference>
 			<template_reference name="required" value="requirements\required_player_upgrade">
 				<enum name="reason" value="usage" />
+				<locstring name="ui_name" value="614" mod="489734de300f43daa2a6009a01be016a" />
+				<bool name="is_present" value="True" />
+				<float name="max_completed" value="100" />
+				<float name="min_completed" value="1" />
+				<instance_reference name="upgrade_name" value="upgrade\md\research\aef\md_total_war_aef_mp" mod="489734de300f43daa2a6009a01be016a" />
+			</template_reference>
+			<template_reference name="required" value="requirements\required_player_upgrade">
+				<enum name="reason" value="usage" />
 				<locstring name="ui_name" value="11045365" />
 				<bool name="is_present" value="False" />
 				<float name="max_completed" value="100" />

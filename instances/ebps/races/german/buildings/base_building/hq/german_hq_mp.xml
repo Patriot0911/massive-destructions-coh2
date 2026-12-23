@@ -696,6 +696,7 @@
 				<instance_reference name="upgrade" value="upgrade\german\research\battle_phase_2_mp" />
 				<instance_reference name="upgrade" value="upgrade\german\research\battle_phase_3_mp" />
 				<instance_reference name="upgrade" value="upgrade\german\research\battle_phase_4_mp" />
+				<instance_reference name="upgrade" value="upgrade\md\research\german\md_total_war_german_mp" mod="489734de300f43daa2a6009a01be016a" />
 			</list>
 		</template_reference>
 		<template_reference name="exts" value="ebpextensions\demolishable_ext">

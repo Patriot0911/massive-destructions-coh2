@@ -295,13 +295,71 @@
 					<enum name="reason" value="usage" />
 					<locstring name="ui_name" value="171" mod="489734de300f43daa2a6009a01be016a" />
 					<list name="requirement_table">
-						<template_reference name="required" value="requirements\required_structure">
+						<template_reference name="required" value="requirements\required_any_in_list">
 							<enum name="reason" value="usage_and_display" />
 							<locstring name="ui_name" value="171" mod="489734de300f43daa2a6009a01be016a" />
-							<instance_reference name="structure_name" value="ebps\races\buildings\defensive_structures\md_observation_tower_mp" mod="489734de300f43daa2a6009a01be016a" />
-							<int name="required_structure_count" value="3" />
-							<bool name="check_team" value="False" />
-							<bool name="require_construction_complete" value="False" />
+							<list name="requirements">
+								<template_reference name="requirement" value="requirements\required_structure">
+									<enum name="reason" value="usage_and_display" />
+									<locstring name="ui_name" value="171" mod="489734de300f43daa2a6009a01be016a" />
+									<instance_reference name="structure_name" value="ebps\races\buildings\defensive_structures\md_observation_tower_mp" mod="489734de300f43daa2a6009a01be016a" />
+									<int name="required_structure_count" value="3" />
+									<bool name="check_team" value="False" />
+									<bool name="require_construction_complete" value="False" />
+								</template_reference>
+								<template_reference name="requirement" value="requirements\required_structure">
+									<enum name="reason" value="usage_and_display" />
+									<locstring name="ui_name" value="171" mod="489734de300f43daa2a6009a01be016a" />
+									<instance_reference name="structure_name" value="ebps\races\german\buildings\defensive_structure\md_fest_observation_tower_mp" mod="489734de300f43daa2a6009a01be016a" />
+									<int name="required_structure_count" value="3" />
+									<bool name="check_team" value="False" />
+									<bool name="require_construction_complete" value="False" />
+								</template_reference>
+								<template_reference name="requirement" value="requirements\required_all_in_list">
+									<enum name="reason" value="usage_and_display" />
+									<locstring name="ui_name" value="171" mod="489734de300f43daa2a6009a01be016a" />
+									<list name="requirements">
+										<template_reference name="requirement" value="requirements\required_structure">
+											<enum name="reason" value="usage_and_display" />
+											<locstring name="ui_name" value="171" mod="489734de300f43daa2a6009a01be016a" />
+											<instance_reference name="structure_name" value="ebps\races\buildings\defensive_structures\md_observation_tower_mp" mod="489734de300f43daa2a6009a01be016a" />
+											<int name="required_structure_count" value="2" />
+											<bool name="check_team" value="False" />
+											<bool name="require_construction_complete" value="False" />
+										</template_reference>
+										<template_reference name="requirement" value="requirements\required_structure">
+											<enum name="reason" value="usage_and_display" />
+											<locstring name="ui_name" value="171" mod="489734de300f43daa2a6009a01be016a" />
+											<instance_reference name="structure_name" value="ebps\races\german\buildings\defensive_structure\md_fest_observation_tower_mp" mod="489734de300f43daa2a6009a01be016a" />
+											<int name="required_structure_count" value="1" />
+											<bool name="check_team" value="False" />
+											<bool name="require_construction_complete" value="False" />
+										</template_reference>
+									</list>
+								</template_reference>
+								<template_reference name="requirement" value="requirements\required_all_in_list">
+									<enum name="reason" value="usage_and_display" />
+									<locstring name="ui_name" value="171" mod="489734de300f43daa2a6009a01be016a" />
+									<list name="requirements">
+										<template_reference name="requirement" value="requirements\required_structure">
+											<enum name="reason" value="usage_and_display" />
+											<locstring name="ui_name" value="171" mod="489734de300f43daa2a6009a01be016a" />
+											<instance_reference name="structure_name" value="ebps\races\buildings\defensive_structures\md_observation_tower_mp" mod="489734de300f43daa2a6009a01be016a" />
+											<int name="required_structure_count" value="1" />
+											<bool name="check_team" value="False" />
+											<bool name="require_construction_complete" value="False" />
+										</template_reference>
+										<template_reference name="requirement" value="requirements\required_structure">
+											<enum name="reason" value="usage_and_display" />
+											<locstring name="ui_name" value="171" mod="489734de300f43daa2a6009a01be016a" />
+											<instance_reference name="structure_name" value="ebps\races\german\buildings\defensive_structure\md_fest_observation_tower_mp" mod="489734de300f43daa2a6009a01be016a" />
+											<int name="required_structure_count" value="2" />
+											<bool name="check_team" value="False" />
+											<bool name="require_construction_complete" value="False" />
+										</template_reference>
+									</list>
+								</template_reference>
+							</list>
 						</template_reference>
 					</list>
 				</template_reference>

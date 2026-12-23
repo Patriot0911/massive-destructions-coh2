@@ -111,7 +111,7 @@
 				<enum name="unit_type00" value="building" />
 				<enum name="unit_type01" value="coho_raid_4" />
 				<enum name="unit_type02" value="procurement" />
-				<enum name="unit_type03" value="" />
+				<enum name="unit_type03" value="tactical_mortar_bunker" />
 				<enum name="unit_type04" value="" />
 				<enum name="unit_type05" value="" />
 				<enum name="unit_type06" value="" />
@@ -164,7 +164,7 @@
 							<string name="modifier_id" value="" />
 							<string name="target_type_name" value="" />
 							<enum name="usage_type" value="addition" />
-							<float name="value" value="35" />
+							<float name="value" value="250" />
 							<instance_reference name="tooltip" value="modifier_tooltip\armor_modifier" />
 						</template_reference>
 						<template_reference name="modifier" value="modifiers\received_damage_modifier">
@@ -173,7 +173,7 @@
 							<string name="modifier_id" value="" />
 							<string name="target_type_name" value="" />
 							<enum name="usage_type" value="multiplication" />
-							<float name="value" value="0.5" />
+							<float name="value" value="0.4" />
 							<instance_reference name="tooltip" value="modifier_tooltip\received_damage_modifier" />
 						</template_reference>
 					</list>
@@ -331,7 +331,7 @@
 							<enum name="reason" value="usage_and_display" />
 							<locstring name="ui_name" value="181" mod="489734de300f43daa2a6009a01be016a" />
 							<instance_reference name="structure_name" value="ebps\races\west_german\buildings\defensive_structures\md_at_bunker_mp" mod="489734de300f43daa2a6009a01be016a" />
-							<int name="required_structure_count" value="2" />
+							<int name="required_structure_count" value="3" />
 							<bool name="check_team" value="False" />
 							<bool name="require_construction_complete" value="False" />
 						</template_reference>

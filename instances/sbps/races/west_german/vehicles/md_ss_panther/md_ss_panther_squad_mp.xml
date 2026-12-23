@@ -464,12 +464,6 @@
 					<float name="min_completed" value="1" />
 					<instance_reference name="upgrade_name" value="upgrade\md\research\west_german\md_ss_panzerabteilung_mp" mod="489734de300f43daa2a6009a01be016a" />
 				</template_reference>
-				<template_reference name="required" value="requirements\required_squad">
-					<enum name="reason" value="usage" />
-					<locstring name="ui_name" value="209" mod="489734de300f43daa2a6009a01be016a" />
-					<float name="max_squad_cap" value="1" />
-					<instance_reference name="squad_name" value="sbps\races\west_german\vehicles\md_ss_panther\md_ss_panther_squad_mp" mod="489734de300f43daa2a6009a01be016a" />
-				</template_reference>
 			</list>
 		</template_reference>
 		<template_reference name="squadexts" value="sbpextensions\squad_upgrade_apply_ext">
