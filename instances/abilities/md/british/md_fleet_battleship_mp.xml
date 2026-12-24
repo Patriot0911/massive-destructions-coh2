@@ -144,7 +144,7 @@
 			<float name="command" value="0" />
 			<float name="fuel" value="0" />
 			<float name="manpower" value="0" />
-			<float name="munition" value="1" /><!-- TEST: release value 320 -->
+			<float name="munition" value="320" />
 			<float name="popcap" value="0" />
 		</group>
 		<string name="cursor_ghost_blueprint" value="" />
@@ -228,7 +228,6 @@
 				<float name="min_completed" value="1" />
 				<instance_reference name="upgrade_name" value="upgrade\md\research\british\md_fleet_battleship_1_mp" mod="489734de300f43daa2a6009a01be016a" />
 			</template_reference>
-			<!-- TEST: requirement disabled, restore for release
 			<template_reference name="required" value="requirements\required_player_upgrade">
 				<enum name="reason" value="usage" />
 				<locstring name="ui_name" value="614" mod="489734de300f43daa2a6009a01be016a" />
@@ -237,7 +236,6 @@
 				<float name="min_completed" value="1" />
 				<instance_reference name="upgrade_name" value="upgrade\md\research\british\md_total_war_british_mp" mod="489734de300f43daa2a6009a01be016a" />
 			</template_reference>
-			-->
 			<template_reference name="required" value="requirements\required_player_upgrade">
 				<enum name="reason" value="usage" />
 				<locstring name="ui_name" value="11045365" />

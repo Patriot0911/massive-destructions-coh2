@@ -19,12 +19,12 @@
 			<group name="cost">
 				<float name="action" value="0" />
 				<float name="command" value="0" />
-				<float name="fuel" value="0" /><!-- TEST: release value 125 -->
-				<float name="manpower" value="1" /><!-- TEST: release value 350 -->
+				<float name="fuel" value="125" />
+				<float name="manpower" value="350" />
 				<float name="munition" value="0" />
 				<float name="popcap" value="0" />
 			</group>
-			<float name="time_seconds" value="5" /><!-- TEST: release value 90 -->
+			<float name="time_seconds" value="90" />
 		</group>
 		<bool name="ui_event_cue" value="True" />
 		<enum name="ui_group" value="command_panel" />
@@ -44,7 +44,6 @@
 		<list name="actions">
 		</list>
 		<list name="requirements">
-			<!-- TEST: requirement disabled, restore for release
 			<template_reference name="required" value="requirements\required_player_upgrade">
 				<enum name="reason" value="usage" />
 				<locstring name="ui_name" value="614" mod="489734de300f43daa2a6009a01be016a" />
@@ -53,7 +52,6 @@
 				<float name="min_completed" value="1" />
 				<instance_reference name="upgrade_name" value="upgrade\md\research\british\md_total_war_british_mp" mod="489734de300f43daa2a6009a01be016a" />
 			</template_reference>
-			-->
 		</list>
 		<icon name="ui_kicker_icon_name" value="" />
 		<locstring name="ui_squad_name_override" value="0" />
