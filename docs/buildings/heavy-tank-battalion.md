@@ -14,7 +14,7 @@
 
 | Параметр | Значення |
 |---|---|
-| Хто будує | Rear Echelon, вкладка Build Support Structures, позиція 22 |
+| Хто будує | Rear Echelon або Assault Engineers, вкладка Build Support Structures, позиція 22 |
 | Ціна | 400 manpower, 120 fuel |
 | Час будівництва | 120 с |
 | Здоров'я | 2000; після завершення +35 броні й отримувана шкода ×0.5, як у ванільного Tank Depot |

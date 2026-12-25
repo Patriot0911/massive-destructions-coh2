@@ -113,7 +113,7 @@
 				<enum name="unit_type00" value="building" />
 				<enum name="unit_type01" value="defence_building" />
 				<enum name="unit_type02" value="tactical_structure" />
-				<enum name="unit_type03" value="coho_raid_4" />
+				<enum name="unit_type03" value="" />
 				<enum name="unit_type04" value="" />
 				<enum name="unit_type05" value="" />
 				<enum name="unit_type06" value="" />

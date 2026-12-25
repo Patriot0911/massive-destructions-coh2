@@ -31,7 +31,7 @@
 | 33 | Відступ до передового штабу (командир) або підрив (командир) |
 | 34 | Аптечки |
 
-Також: [Capture Bunker](../abilities/capture-bunker.md). Покращення загону: Veteran Squad Leader. Міношукач видається під час найму через `squad_upgrade_apply_ext`, так само як ванільні Guards отримують PTRS.
+Покращення загону: Veteran Squad Leader. Міношукач видається під час найму через `squad_upgrade_apply_ext`, так само як ванільні Guards отримують PTRS.
 
 Порівняно з Pioneers прибрано вогнемет, Breakthrough Package, сумку з вибухівкою, руйнування укриттів, спринт і hull down. Це наступальні або командирські кнопки, а загін створено для оборони.
 
@@ -67,7 +67,7 @@
 
 Дріт, мішки з піском і окоп і так безкоштовні. Бетонні стіни, зуби й башту Panther будують лише Festungspioniere, тож їхні ціни не змінено.
 
-Копія — та сама споруда: модель, здоров'я, покращення бункера (MG42, медпункт, командний пункт) і типи юніта для [Capture Bunker](../abilities/capture-bunker.md). Ліміт башт спільний з Pioneers, див. [Observation Tower](../buildings/observation-tower.md#варіант-festungspioniere).
+Копія — та сама споруда: модель, здоров'я, покращення бункера (MG42, медпункт, командний пункт). Ліміт башт спільний з Pioneers, див. [Observation Tower](../buildings/observation-tower.md#варіант-festungspioniere).
 
 Що копії не отримують: бонуси розвідзведень (intel bulletins) і армійських предметів, які у ванілі прив'язано саме до `bunker_mp`, `teller_mine_mp` і `mine_field_mp`, наприклад здоров'я й броня бункера Pioneers.
 

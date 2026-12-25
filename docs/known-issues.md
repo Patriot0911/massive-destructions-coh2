@@ -42,3 +42,14 @@
 
 - [british_hq_truck_mp.xml](../instances/ebps/races/british/buildings/base_building/british_hq/british_hq_truck_mp.xml) тепер збігається з ванільним, крім службових ID. Найімовірніше, його можна прибрати з мода.
 - У [todos/air.md](../todos/air.md) і [todos/destructive_trucks_todo.md](../todos/destructive_trucks_todo.md) нові тексти починаються з рядків 24 і 19, але рядки 1–73 вже зайняті. [todos/factory.md](../todos/factory.md) планує 74–82, тож решті ідей потрібні номери від 83.
+
+### Кнопки, перенесені через конфлікт позицій
+
+Кнопка меню будівництва ділить сітку зі здібностями загону. Щоб ніщо не ховало наші вкладки, дві ванільні здібності перенесено в копіях мода:
+
+| Здібність | Загін | Було | Стало | Чому |
+|---|---|---|---|---|
+| Димова граната `cover_smoke_grenades_sappers` | Сапери з Field Recovery | 23 | 24 | На 23 вкладка Build Support Structures |
+| Різання дроту `assault_pioneer_barbed_wire_cutting_ability_mp` | Assault Pioneers | 22 | 30 | На 22 вкладка Build OKW Support Structures, 24 — поповнення |
+
+Перевірте, що обидві кнопки видно. Позицію 30 у ванілі мають переважно здібності командира, а не загону. Якщо різання дроту на 30 не з'являється, треба шукати інше місце.

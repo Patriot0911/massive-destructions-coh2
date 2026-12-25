@@ -93,7 +93,7 @@ Mass Mobilization подвоює загони відносно розміру п
 
 Як зроблено: у гравцевому покращенні `md_mob_human_wave_mp` стоїть `interval_action` на 120 с. Кожен такт перевіряє ліміт (`required_squad`, `max_squad_cap = 4`, як у Комісара `1` = «не більше одного») і наявність будівлі. Потім `filter_action` знаходить офіс за міткою `pe_munitions_recharge` у його `unit_type_list` і викликає загін через `reinforcements_action`. Схему спавну взято з ванільного виклику офіцерів USF (`captain_dispatched_upgrade_mp`).
 
-`pe_munitions_recharge` — ванільний тип, який ніде не використовується. Мод уже так перепрофілює типи: `coho_raid_4` позначає бункери.
+`pe_munitions_recharge` — ванільний тип, який ніде не використовується.
 
 ### Комісар
 

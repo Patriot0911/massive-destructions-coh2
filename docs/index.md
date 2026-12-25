@@ -56,7 +56,6 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 
 | Нововведення | Фракції | Коротко |
 |---|---|---|
-| [Capture Bunker](abilities/capture-bunker.md) | усі | Інженери захоплюють порожній ворожий бункер за 30 с, бронебійний за 60 с. Лише поза боєм. У розробці |
 | [Booby-Trap Building](abilities/booby-trap-building.md) | СРСР | Combat Engineers за 60 амуніції мінують будівлю. Коли в неї заходить чужа піхота (і союзна теж), гарнізон отримує по 70 шкоди, а будівля руйнується. У розробці |
 | [Lay Minefield](abilities/carrier-minefield.md) | Британія | Universal Carrier за 26 с закладає 6 протипіхотних і 2 протитанкові міни довкола вибраної точки. 75 амуніції. У розробці |
 

@@ -21,9 +21,6 @@ The Opel Blitz supply truck is now available to every faction. Deploy it in a se
 [*]Fuel Unloading Crew / Fuel Depot Equipment: up to +4 fuel per minute.
 [/list]
 
-[b]Capture Bunker[/b] [i](WIP)[/i]
-Engineers of any faction can take over an empty enemy bunker: 30 seconds, or 60 for the Anti-Tank Bunker. The squad must stay out of combat. If enemy infantry gets inside first, the capture fails.
-
 [h2]Soviet Union[/h2]
 
 [b]Apartment Block[/b]

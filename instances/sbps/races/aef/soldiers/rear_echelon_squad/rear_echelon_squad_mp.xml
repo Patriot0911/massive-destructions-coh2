@@ -839,7 +839,6 @@
 				<instance_reference name="ability" value="abilities\aef\timed_ability\rear_echelon_volley_fire_ability_mp" />
 				<instance_reference name="ability" value="abilities\pm\aef\specializations\cover_specialization\cover_specialization_hunker_down" />
 				<instance_reference name="ability" value="abilities\aef\modal_ability\sp\refuel_tank_sp" />
-				<instance_reference name="ability" value="abilities\md\global\md_capture_bunker_mp" mod="489734de300f43daa2a6009a01be016a" />
 			</list>
 			<bool name="allow_targeted_abilities_whilst_moving" value="False" />
 		</template_reference>

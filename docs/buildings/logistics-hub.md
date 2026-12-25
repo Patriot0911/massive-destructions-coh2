@@ -27,8 +27,8 @@
 | СРСР | Combat Engineers (меню `advanced`) |
 | Ostheer | Pioneers (меню `advanced`) |
 | OKW | Assault Pioneers (меню `md_structures_okw`, позиція 11) |
-| USF | Rear Echelon (меню `md_structures`) |
-| UKF | Sappers (меню `md_structures`) |
+| USF | Rear Echelon, Assault Engineers (меню `md_structures`) |
+| UKF | Sappers, сапери з Field Recovery (меню `md_structures`) |
 
 ## Можливості
 

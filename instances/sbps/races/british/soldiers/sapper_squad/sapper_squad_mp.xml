@@ -612,7 +612,6 @@
 				<instance_reference name="ability" value="abilities\german\toggle_ability\commander_ability\ambush_camo_hold_fire_mp" />
 				<instance_reference name="ability" value="abilities\british\modal_ability\grenades\sapper_heat_grenade_mp" />
 				<instance_reference name="ability" value="abilities\british\modal_ability\salvage_ability\sapper_emplacement_tear_dwon" />
-				<instance_reference name="ability" value="abilities\md\global\md_capture_bunker_mp" mod="489734de300f43daa2a6009a01be016a" />
 			</list>
 			<bool name="allow_targeted_abilities_whilst_moving" value="False" />
 		</template_reference>

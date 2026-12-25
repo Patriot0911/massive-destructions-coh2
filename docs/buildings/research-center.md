@@ -10,7 +10,7 @@
 
 | Параметр | Значення |
 |---|---|
-| Хто будує | Rear Echelon, вкладка Build Support Structures, позиція 14 |
+| Хто будує | Rear Echelon або Assault Engineers, вкладка Build Support Structures, позиція 14 |
 | Ціна | 300 manpower, 60 fuel |
 | Час будівництва | 75 с |
 | Здоров'я | 800; після завершення +35 броні, отримувана шкода ×0.5 |
@@ -96,7 +96,7 @@
 
 ## Що перевірити в грі
 
-1. Rear Echelon будує центр із вкладки Build Support Structures, позиція 14.
+1. Rear Echelon і Assault Engineers будують центр із вкладки Build Support Structures, позиція 14.
 2. Видно всі п'ять досліджень, кожне відкривається після попереднього.
 3. До Trinity Test кнопка бомби неактивна, а після неї видно відлік 15 хв.
 4. Бомба влучає точно в точку, видно всі три ефекти. Після прольоту літака з неба круто падає одна ракета з вогняним слідом (кілька секунд). Якщо падає надто швидко чи повільно, змінити `speed`/`acceleration` у `md_atomic_bomb_projectile_mp`; висоту й кут — `source_offset_y`/`x` у `md_atomic_bomb_trigger_projectile_mp`.

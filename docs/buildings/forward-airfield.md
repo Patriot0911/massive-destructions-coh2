@@ -10,8 +10,8 @@
 
 | Фракція | Загін | Де в меню |
 |---|---|---|
-| США | Rear Echelon | Build Support Structures, позиція 12 |
-| Британія | Sappers | Build Support Structures, позиція 12 |
+| США | Rear Echelon, Assault Engineers | Build Support Structures, позиція 12 |
+| Британія | Sappers, сапери з Field Recovery | Build Support Structures, позиція 12 |
 
 Build Support Structures — окрема вкладка для будівель мода: [md_structures.xml](../../instances/construction_menu/md_structures.xml), кнопка 23, клавіша `J`. Нові будівлі мода для США й Британії додавайте туди: для США з позиції 13, для Британії з 21 (13 зайняла [Forward Operating Base](forward-operating-base.md), 14 — [Naval Headquarters](naval-headquarters.md)).
 

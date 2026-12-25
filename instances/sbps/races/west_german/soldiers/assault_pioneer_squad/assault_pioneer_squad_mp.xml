@@ -902,7 +902,6 @@
 				<instance_reference name="ability" value="abilities\west_german\toggle_ability\minesweeper_deploy_mp" />
 				<instance_reference name="ability" value="abilities\west_german\toggle_ability\minesweeper_put_away_mp" />
 				<instance_reference name="ability" value="abilities\west_german\modal_ability\flare_trap_capture_point" />
-				<instance_reference name="ability" value="abilities\md\global\md_capture_bunker_mp" mod="489734de300f43daa2a6009a01be016a" />
 			</list>
 			<bool name="allow_targeted_abilities_whilst_moving" value="False" />
 		</template_reference>

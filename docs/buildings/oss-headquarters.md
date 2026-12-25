@@ -10,7 +10,7 @@
 
 | Параметр | Значення |
 |---|---|
-| Хто будує | Rear Echelon, вкладка Build Support Structures, позиція 21 |
+| Хто будує | Rear Echelon або Assault Engineers, вкладка Build Support Structures, позиція 21 |
 | Ціна | 350 manpower, 80 fuel |
 | Час будівництва | 90 с |
 | Здоров'я | 1200; після завершення +35 броні, отримувана шкода ×0.5 |
