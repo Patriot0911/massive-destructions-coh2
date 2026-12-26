@@ -37,6 +37,7 @@
 | 11–13 | Reduce upkeep cost I–III | [Дешевше утримання армії](../research/logistics.md) |
 | 14 | Виклик вантажівки | [Supply Truck](../units/supply-truck.md), приїжджає з точки входу на карту |
 | 21–23 | Increasing Manpower income I–III | [Більший дохід manpower](../research/manpower.md) |
+| 31–33 | War Economy: Manpower / Munitions / Fuel | [Ендгейм-дохід усіх ресурсів](../research/war-economy.md), після [Total War](../research/total-war.md) |
 
 Дослідження належать гравцеві, а не будівлі. За описом у грі, вони діють і після знищення хаба.
 

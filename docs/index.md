@@ -35,7 +35,8 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 |---|---|---|
 | [Reduce upkeep cost I–III](research/logistics.md) | Logistics Hub | Зменшує витрати на утримання армії |
 | [Increasing Manpower income I–III](research/manpower.md) | Logistics Hub | +75, +100 і +150 manpower за хвилину |
-| [Total War](research/total-war.md) | HQ усіх фракцій | Ендгейм-ключ: 400 mp, 150 fuel, лише на найвищому тірі. Відкриває атомну бомбу США, килимове бомбардування Ostheer і Tank Conveyor СРСР і лінкори Британії. OKW поки нічого не дає. У розробці |
+| [War Economy](research/war-economy.md) | Logistics Hub | Після [Total War](research/total-war.md): три окремі дослідження, +150 manpower, +60 амуніції, +40 палива за хвилину. У розробці |
+| [Total War](research/total-war.md) | HQ усіх фракцій | Ендгейм-ключ: 400 mp, 150 fuel, лише на найвищому тірі. Відкриває атомну бомбу США, килимове бомбардування Ostheer, Tank Conveyor СРСР, лінкори Британії й газове килимове бомбардування OKW. У розробці |
 
 ## Піхота
 
@@ -57,6 +58,7 @@ Massive Destructions — Tuning Pack для Company of Heroes 2. Мод розш
 | Нововведення | Фракції | Коротко |
 |---|---|---|
 | [Booby-Trap Building](abilities/booby-trap-building.md) | СРСР | Combat Engineers за 60 амуніції мінують будівлю. Коли в неї заходить чужа піхота (і союзна теж), гарнізон отримує по 70 шкоди, а будівля руйнується. У розробці |
+| [Gas Carpet Bombing](abilities/gas-carpet-bombing.md) | OKW | Після [Total War](research/total-war.md), з HQ: 6 бомбардувальників, яких не можна збити, скидають ~54 газові бомби. Кожна лишає на 30 с хмару, що закриває огляд, шкодить і сповільнює піхоту (свою теж, крім SS-Gastruppe) і вимикає зброю техніки. 450 mu, 100 fuel, раз на 6 хв. У розробці |
 | [Lay Minefield](abilities/carrier-minefield.md) | Британія | Universal Carrier за 26 с закладає 6 протипіхотних і 2 протитанкові міни довкола вибраної точки. 75 амуніції. У розробці |
 
 ## Зміни фракцій

@@ -42,7 +42,7 @@
 | 1 | SS-Sturmgruppe | 300 mp, 120 mu, 20 fuel | 60 с | Штурмовий загін |
 | 2 | SS-Panzerjäger | 300 mp, 140 mu, 25 fuel | 60 с | Протитанковий загін |
 | 3 | SS-Gastruppe | 225 mp, 100 mu, 15 fuel | 45 с | Газові війська і газовий Goliath |
-| 4 | SS-Panzerabteilung | 400 mp, 150 fuel | 90 с | SS Panther. Потрібне будь-яке з досліджень 1–3 |
+| 4 | SS-Panzerabteilung | 400 mp, 150 fuel | 90 с | SS Panther. Без інших вимог |
 | 5 | SS-Ausbildung I | 200 mp, 60 mu, 20 fuel | 60 с | Перший рівень вишколу. Потрібне будь-яке з досліджень 1–4 |
 | 5 | SS-Ausbildung II | 300 mp, 100 mu, 40 fuel | 90 с | Другий рівень. Потрібне SS-Ausbildung I |
 | 5 | SS-Ausbildung III | 400 mp, 150 mu, 60 fuel | 120 с | Третій рівень. Потрібне SS-Ausbildung II |
@@ -130,7 +130,7 @@
 1. Шкода газу й сповільнення в `md_gas_dot_mp` діють лише на піхоту, яка **не** має цього класу (`required_not`).
 2. У таблиці цілей газової зброї для цього класу шкода й придушення ×0.
 
-Газ спільний з Gas Strike США, тож імунітет діє і проти нього.
+Газ спільний з Gas Strike США і [Gas Carpet Bombing](../abilities/gas-carpet-bombing.md) OKW, тож імунітет діє і проти них.
 
 ## Що перевірити в грі
 
